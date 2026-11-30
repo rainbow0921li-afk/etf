@@ -1,689 +1,679 @@
 {
-  "generated_at": "2026-11-28 01:36:27",
-  "total_scanned": 298,
+  "generated_at": "2026-12-01 04:28:04",
+  "total_scanned": 272,
   "top_count": 20,
   "top_picks": [
     {
-      "code": "0050",
-      "name": "元大台灣50",
-      "close": 92.85,
-      "change": 2.55,
-      "change_percent": 2.82,
-      "volume_lots": 242920,
+      "code": "2303",
+      "name": "聯電",
+      "close": 87.5,
+      "change": -1.3,
+      "change_percent": -1.46,
+      "volume_lots": 113449,
       "institutional": {
-        "foreign_lots": 11484,
-        "trust_lots": 2150,
-        "dealer_lots": -2764,
-        "total_lots": 10870
+        "foreign_lots": 12241,
+        "trust_lots": 19145,
+        "dealer_lots": 625,
+        "total_lots": 32012
       },
       "margin": {
-        "margin_balance": 57281,
-        "margin_change": -1728,
-        "short_balance": 485,
-        "short_margin_ratio": 0.85
+        "margin_balance": 107490,
+        "margin_change": -2136,
+        "short_balance": 2549,
+        "short_margin_ratio": 2.37
+      },
+      "valuation": {
+        "pe": 12.92,
+        "pb": 2.33,
+        "dividend_yield": 2.98
+      },
+      "score": 80.0,
+      "reasons": [
+        "投信強勢認養加碼 (+19,145 張)",
+        "外資大幅回補 (+12,241 張)",
+        "⚡ 土洋法人同步買超",
+        "散戶融資大退場 (-2,136 張，籌碼高度沉澱)",
+        "量能充沛 (成交量 113,449 張)",
+        "估值穩健 (PE: 12.9, PB: 2.33)"
+      ]
+    },
+    {
+      "code": "2330",
+      "name": "台積電",
+      "close": 2180.0,
+      "change": 35.0,
+      "change_percent": 1.63,
+      "volume_lots": 42505,
+      "institutional": {
+        "foreign_lots": 3663,
+        "trust_lots": 1292,
+        "dealer_lots": 145,
+        "total_lots": 5101
+      },
+      "margin": {
+        "margin_balance": 27790,
+        "margin_change": -401,
+        "short_balance": 43,
+        "short_margin_ratio": 0.15
+      },
+      "valuation": {
+        "pe": 22.19,
+        "pb": 8.08,
+        "dividend_yield": 1.01
+      },
+      "score": 80.0,
+      "reasons": [
+        "投信強勢認養加碼 (+1,292 張)",
+        "外資大幅回補 (+3,663 張)",
+        "⚡ 土洋法人同步買超",
+        "融資減少 (-401 張，浮額清洗)",
+        "股價強勢收紅 (+1.63%)",
+        "量能充沛 (成交量 42,505 張)"
+      ]
+    },
+    {
+      "code": "2610",
+      "name": "華航",
+      "close": 21.6,
+      "change": -0.2,
+      "change_percent": -0.92,
+      "volume_lots": 22915,
+      "institutional": {
+        "foreign_lots": 9535,
+        "trust_lots": 6411,
+        "dealer_lots": 1380,
+        "total_lots": 17326
+      },
+      "margin": {
+        "margin_balance": 30305,
+        "margin_change": -2385,
+        "short_balance": 375,
+        "short_margin_ratio": 1.24
+      },
+      "valuation": {
+        "pe": 9.04,
+        "pb": 1.27,
+        "dividend_yield": 3.75
+      },
+      "score": 80.0,
+      "reasons": [
+        "投信強勢認養加碼 (+6,411 張)",
+        "外資大幅回補 (+9,535 張)",
+        "⚡ 土洋法人同步買超",
+        "散戶融資大退場 (-2,385 張，籌碼高度沉澱)",
+        "量能充沛 (成交量 22,915 張)",
+        "估值穩健 (PE: 9.0, PB: 1.27)"
+      ]
+    },
+    {
+      "code": "2618",
+      "name": "長榮航",
+      "close": 45.45,
+      "change": -0.6,
+      "change_percent": -1.3,
+      "volume_lots": 49687,
+      "institutional": {
+        "foreign_lots": 25604,
+        "trust_lots": 11869,
+        "dealer_lots": 778,
+        "total_lots": 38252
+      },
+      "margin": {
+        "margin_balance": 11273,
+        "margin_change": -722,
+        "short_balance": 1542,
+        "short_margin_ratio": 13.68
+      },
+      "valuation": {
+        "pe": 9.24,
+        "pb": 1.67,
+        "dividend_yield": 4.4
+      },
+      "score": 80.0,
+      "reasons": [
+        "投信強勢認養加碼 (+11,869 張)",
+        "外資大幅回補 (+25,604 張)",
+        "⚡ 土洋法人同步買超",
+        "散戶融資大退場 (-722 張，籌碼高度沉澱)",
+        "量能充沛 (成交量 49,687 張)",
+        "估值穩健 (PE: 9.2, PB: 1.67)"
+      ]
+    },
+    {
+      "code": "3481",
+      "name": "群創",
+      "close": 32.55,
+      "change": -0.25,
+      "change_percent": -0.76,
+      "volume_lots": 71792,
+      "institutional": {
+        "foreign_lots": 22982,
+        "trust_lots": 1226,
+        "dealer_lots": 2232,
+        "total_lots": 26441
+      },
+      "margin": {
+        "margin_balance": 218405,
+        "margin_change": -1769,
+        "short_balance": 2335,
+        "short_margin_ratio": 1.07
+      },
+      "valuation": {
+        "pe": 18.82,
+        "pb": 1.11,
+        "dividend_yield": 3.07
+      },
+      "score": 80.0,
+      "reasons": [
+        "投信強勢認養加碼 (+1,226 張)",
+        "外資大幅回補 (+22,982 張)",
+        "⚡ 土洋法人同步買超",
+        "散戶融資大退場 (-1,769 張，籌碼高度沉澱)",
+        "量能充沛 (成交量 71,792 張)",
+        "估值穩健 (PE: 18.8, PB: 1.11)"
+      ]
+    },
+    {
+      "code": "0050",
+      "name": "元大台灣50",
+      "close": 92.4,
+      "change": -0.45,
+      "change_percent": -0.48,
+      "volume_lots": 111385,
+      "institutional": {
+        "foreign_lots": 42643,
+        "trust_lots": 5617,
+        "dealer_lots": 12274,
+        "total_lots": 60534
+      },
+      "margin": {
+        "margin_balance": 52040,
+        "margin_change": -5241,
+        "short_balance": 843,
+        "short_margin_ratio": 1.62
       },
       "valuation": {
         "pe": 0.0,
         "pb": 0.0,
         "dividend_yield": 0.0
       },
-      "score": 85.0,
+      "score": 75.0,
       "reasons": [
-        "投信強勢認養加碼 (+2,150 張)",
-        "外資大幅回補 (+11,484 張)",
+        "投信強勢認養加碼 (+5,617 張)",
+        "外資大幅回補 (+42,643 張)",
         "⚡ 土洋法人同步買超",
-        "散戶融資大退場 (-1,728 張，籌碼高度沉澱)",
-        "股價強勢收紅 (+2.82%)",
-        "量能充沛 (成交量 242,920 張)"
+        "散戶融資大退場 (-5,241 張，籌碼高度沉澱)",
+        "量能充沛 (成交量 111,385 張)"
       ]
     },
     {
-      "code": "2344",
-      "name": "華邦電",
-      "close": 103.5,
-      "change": 9.0,
-      "change_percent": 9.52,
-      "volume_lots": 55473,
+      "code": "3045",
+      "name": "台灣大",
+      "close": 123.5,
+      "change": -1.0,
+      "change_percent": -0.8,
+      "volume_lots": 9383,
       "institutional": {
-        "foreign_lots": 3937,
-        "trust_lots": 3015,
-        "dealer_lots": -166,
-        "total_lots": 6787
+        "foreign_lots": 3256,
+        "trust_lots": 1666,
+        "dealer_lots": 414,
+        "total_lots": 5337
       },
       "margin": {
-        "margin_balance": 74270,
-        "margin_change": -470,
-        "short_balance": 2495,
-        "short_margin_ratio": 3.36
+        "margin_balance": 506,
+        "margin_change": -4,
+        "short_balance": 143,
+        "short_margin_ratio": 28.26
       },
       "valuation": {
-        "pe": 6.67,
-        "pb": 2.25,
-        "dividend_yield": 0.48
-      },
-      "score": 85.0,
-      "reasons": [
-        "投信強勢認養加碼 (+3,015 張)",
-        "外資大幅回補 (+3,937 張)",
-        "⚡ 土洋法人同步買超",
-        "融資減少 (-470 張，浮額清洗)",
-        "股價強勢收紅 (+9.52%)",
-        "量能充沛 (成交量 55,473 張)",
-        "估值穩健 (PE: 6.7, PB: 2.25)"
-      ]
-    },
-    {
-      "code": "2408",
-      "name": "南亞科",
-      "close": 306.0,
-      "change": 27.5,
-      "change_percent": 9.87,
-      "volume_lots": 41211,
-      "institutional": {
-        "foreign_lots": 4582,
-        "trust_lots": 1253,
-        "dealer_lots": -189,
-        "total_lots": 5648
-      },
-      "margin": {
-        "margin_balance": 39179,
-        "margin_change": -116,
-        "short_balance": 728,
-        "short_margin_ratio": 1.86
-      },
-      "valuation": {
-        "pe": 6.03,
-        "pb": 2.57,
-        "dividend_yield": 0.44
-      },
-      "score": 85.0,
-      "reasons": [
-        "投信強勢認養加碼 (+1,253 張)",
-        "外資大幅回補 (+4,582 張)",
-        "⚡ 土洋法人同步買超",
-        "融資減少 (-116 張，浮額清洗)",
-        "股價強勢收紅 (+9.87%)",
-        "量能充沛 (成交量 41,211 張)",
-        "估值穩健 (PE: 6.0, PB: 2.57)"
-      ]
-    },
-    {
-      "code": "2317",
-      "name": "鴻海",
-      "close": 216.5,
-      "change": 10.0,
-      "change_percent": 4.84,
-      "volume_lots": 53826,
-      "institutional": {
-        "foreign_lots": 8215,
-        "trust_lots": 275,
-        "dealer_lots": 424,
-        "total_lots": 8915
-      },
-      "margin": {
-        "margin_balance": 47492,
-        "margin_change": -868,
-        "short_balance": 583,
-        "short_margin_ratio": 1.23
-      },
-      "valuation": {
-        "pe": 13.1,
-        "pb": 1.54,
-        "dividend_yield": 3.31
+        "pe": 22.45,
+        "pb": 4.25,
+        "dividend_yield": 3.84
       },
       "score": 75.0,
       "reasons": [
-        "投信偏多買超 (+275 張)",
-        "外資大幅回補 (+8,215 張)",
+        "投信強勢認養加碼 (+1,666 張)",
+        "外資大幅回補 (+3,256 張)",
         "⚡ 土洋法人同步買超",
-        "散戶融資大退場 (-868 張，籌碼高度沉澱)",
-        "股價強勢收紅 (+4.84%)",
-        "量能充沛 (成交量 53,826 張)",
-        "估值穩健 (PE: 13.1, PB: 1.54)"
-      ]
-    },
-    {
-      "code": "2301",
-      "name": "光寶科",
-      "close": 198.5,
-      "change": 9.5,
-      "change_percent": 5.03,
-      "volume_lots": 21825,
-      "institutional": {
-        "foreign_lots": 1243,
-        "trust_lots": 3315,
-        "dealer_lots": 126,
-        "total_lots": 4684
-      },
-      "margin": {
-        "margin_balance": 9122,
-        "margin_change": -12,
-        "short_balance": 80,
-        "short_margin_ratio": 0.88
-      },
-      "valuation": {
-        "pe": 20.3,
-        "pb": 4.62,
-        "dividend_yield": 2.52
-      },
-      "score": 74.0,
-      "reasons": [
-        "投信強勢認養加碼 (+3,315 張)",
-        "外資波段加碼 (+1,243 張)",
-        "⚡ 土洋法人同步買超",
-        "融資減少 (-12 張，浮額清洗)",
-        "股價強勢收紅 (+5.03%)",
-        "量能充沛 (成交量 21,825 張)"
-      ]
-    },
-    {
-      "code": "2002",
-      "name": "中鋼",
-      "close": 17.35,
-      "change": 0.25,
-      "change_percent": 1.46,
-      "volume_lots": 26349,
-      "institutional": {
-        "foreign_lots": 4728,
-        "trust_lots": 44,
-        "dealer_lots": 1070,
-        "total_lots": 5842
-      },
-      "margin": {
-        "margin_balance": 36276,
-        "margin_change": -2693,
-        "short_balance": 926,
-        "short_margin_ratio": 2.55
-      },
-      "valuation": {
-        "pe": 433.75,
-        "pb": 0.88,
-        "dividend_yield": 0.86
-      },
-      "score": 70.0,
-      "reasons": [
-        "投信偏多買超 (+44 張)",
-        "外資大幅回補 (+4,728 張)",
-        "⚡ 土洋法人同步買超",
-        "散戶融資大退場 (-2,693 張，籌碼高度沉澱)",
-        "股價強勢收紅 (+1.46%)",
-        "量能充沛 (成交量 26,349 張)"
-      ]
-    },
-    {
-      "code": "2313",
-      "name": "華通",
-      "close": 168.0,
-      "change": 15.0,
-      "change_percent": 9.8,
-      "volume_lots": 37321,
-      "institutional": {
-        "foreign_lots": 3504,
-        "trust_lots": 2423,
-        "dealer_lots": -1227,
-        "total_lots": 4701
-      },
-      "margin": {
-        "margin_balance": 27525,
-        "margin_change": 771,
-        "short_balance": 2892,
-        "short_margin_ratio": 10.51
-      },
-      "valuation": {
-        "pe": 27.81,
-        "pb": 3.47,
-        "dividend_yield": 1.67
-      },
-      "score": 70.0,
-      "reasons": [
-        "投信強勢認養加碼 (+2,423 張)",
-        "外資大幅回補 (+3,504 張)",
-        "⚡ 土洋法人同步買超",
-        "股價強勢收紅 (+9.80%)",
-        "量能充沛 (成交量 37,321 張)"
-      ]
-    },
-    {
-      "code": "3481",
-      "name": "群創",
-      "close": 32.8,
-      "change": 2.25,
-      "change_percent": 7.36,
-      "volume_lots": 92924,
-      "institutional": {
-        "foreign_lots": 2289,
-        "trust_lots": 17,
-        "dealer_lots": -292,
-        "total_lots": 2015
-      },
-      "margin": {
-        "margin_balance": 220174,
-        "margin_change": -983,
-        "short_balance": 2044,
-        "short_margin_ratio": 0.93
-      },
-      "valuation": {
-        "pe": 18.96,
-        "pb": 1.12,
-        "dividend_yield": 3.05
-      },
-      "score": 69.0,
-      "reasons": [
-        "投信偏多買超 (+17 張)",
-        "外資波段加碼 (+2,289 張)",
-        "⚡ 土洋法人同步買超",
-        "散戶融資大退場 (-983 張，籌碼高度沉澱)",
-        "股價強勢收紅 (+7.36%)",
-        "量能充沛 (成交量 92,924 張)",
-        "估值穩健 (PE: 19.0, PB: 1.12)"
-      ]
-    },
-    {
-      "code": "2027",
-      "name": "大成鋼",
-      "close": 44.0,
-      "change": 0.3,
-      "change_percent": 0.69,
-      "volume_lots": 17968,
-      "institutional": {
-        "foreign_lots": 955,
-        "trust_lots": 361,
-        "dealer_lots": 184,
-        "total_lots": 1500
-      },
-      "margin": {
-        "margin_balance": 16046,
-        "margin_change": -288,
-        "short_balance": 140,
-        "short_margin_ratio": 0.87
-      },
-      "valuation": {
-        "pe": 7.63,
-        "pb": 1.23,
-        "dividend_yield": 3.41
-      },
-      "score": 66.0,
-      "reasons": [
-        "投信積極佈局 (+361 張)",
-        "外資偏多買超 (+955 張)",
-        "⚡ 土洋法人同步買超",
-        "融資減少 (-288 張，浮額清洗)",
-        "股價強勢收紅 (+0.69%)",
-        "量能充沛 (成交量 17,968 張)",
-        "估值穩健 (PE: 7.6, PB: 1.23)"
-      ]
-    },
-    {
-      "code": "2324",
-      "name": "仁寶",
-      "close": 26.55,
-      "change": 1.5,
-      "change_percent": 5.99,
-      "volume_lots": 32961,
-      "institutional": {
-        "foreign_lots": 2982,
-        "trust_lots": 20,
-        "dealer_lots": -649,
-        "total_lots": 2353
-      },
-      "margin": {
-        "margin_balance": 43607,
-        "margin_change": -343,
-        "short_balance": 409,
-        "short_margin_ratio": 0.94
-      },
-      "valuation": {
-        "pe": 12.7,
-        "pb": 0.83,
-        "dividend_yield": 4.14
-      },
-      "score": 64.0,
-      "reasons": [
-        "投信偏多買超 (+20 張)",
-        "外資波段加碼 (+2,982 張)",
-        "⚡ 土洋法人同步買超",
-        "融資減少 (-343 張，浮額清洗)",
-        "股價強勢收紅 (+5.99%)",
-        "量能充沛 (成交量 32,961 張)",
-        "估值穩健 (PE: 12.7, PB: 0.83)"
+        "融資減少 (-4 張，浮額清洗)",
+        "🔥 券資比高達 28.3% (具潛在軋空動能)"
       ]
     },
     {
       "code": "6505",
       "name": "台塑化",
-      "close": 85.9,
-      "change": 5.3,
-      "change_percent": 6.58,
-      "volume_lots": 21651,
-      "institutional": {
-        "foreign_lots": 2456,
-        "trust_lots": 33,
-        "dealer_lots": -163,
-        "total_lots": 2326
-      },
-      "margin": {
-        "margin_balance": 4926,
-        "margin_change": -275,
-        "short_balance": 360,
-        "short_margin_ratio": 7.31
-      },
-      "valuation": {
-        "pe": 11.27,
-        "pb": 1.48,
-        "dividend_yield": 1.4
-      },
-      "score": 64.0,
-      "reasons": [
-        "投信偏多買超 (+33 張)",
-        "外資波段加碼 (+2,456 張)",
-        "⚡ 土洋法人同步買超",
-        "融資減少 (-275 張，浮額清洗)",
-        "股價強勢收紅 (+6.58%)",
-        "量能充沛 (成交量 21,651 張)",
-        "估值穩健 (PE: 11.3, PB: 1.48)"
-      ]
-    },
-    {
-      "code": "2303",
-      "name": "聯電",
-      "close": 88.8,
-      "change": 1.4,
-      "change_percent": 1.6,
-      "volume_lots": 217039,
-      "institutional": {
-        "foreign_lots": -17427,
-        "trust_lots": 18670,
-        "dealer_lots": -1103,
-        "total_lots": 141
-      },
-      "margin": {
-        "margin_balance": 109626,
-        "margin_change": -1950,
-        "short_balance": 2657,
-        "short_margin_ratio": 2.42
-      },
-      "valuation": {
-        "pe": 13.12,
-        "pb": 2.36,
-        "dividend_yield": 2.94
-      },
-      "score": 60.0,
-      "reasons": [
-        "投信強勢認養加碼 (+18,670 張)",
-        "散戶融資大退場 (-1,950 張，籌碼高度沉澱)",
-        "股價強勢收紅 (+1.60%)",
-        "量能充沛 (成交量 217,039 張)",
-        "估值穩健 (PE: 13.1, PB: 2.36)"
-      ]
-    },
-    {
-      "code": "2801",
-      "name": "彰銀",
-      "close": 25.7,
+      "close": 86.3,
       "change": 0.4,
-      "change_percent": 1.58,
-      "volume_lots": 17098,
+      "change_percent": 0.47,
+      "volume_lots": 14563,
       "institutional": {
-        "foreign_lots": 456,
-        "trust_lots": 24,
-        "dealer_lots": 403,
-        "total_lots": 883
+        "foreign_lots": 2190,
+        "trust_lots": 335,
+        "dealer_lots": 194,
+        "total_lots": 2719
       },
       "margin": {
-        "margin_balance": 6145,
-        "margin_change": -118,
-        "short_balance": 302,
-        "short_margin_ratio": 4.91
+        "margin_balance": 4820,
+        "margin_change": -106,
+        "short_balance": 353,
+        "short_margin_ratio": 7.32
       },
       "valuation": {
-        "pe": 14.77,
-        "pb": 1.34,
-        "dividend_yield": 4.09
+        "pe": 11.33,
+        "pb": 1.49,
+        "dividend_yield": 1.39
       },
-      "score": 58.0,
+      "score": 72.0,
       "reasons": [
-        "投信偏多買超 (+24 張)",
-        "外資偏多買超 (+456 張)",
+        "投信積極佈局 (+335 張)",
+        "外資波段加碼 (+2,190 張)",
         "⚡ 土洋法人同步買超",
-        "融資減少 (-118 張，浮額清洗)",
-        "股價強勢收紅 (+1.58%)",
-        "量能充沛 (成交量 17,098 張)",
-        "估值穩健 (PE: 14.8, PB: 1.34)"
+        "融資減少 (-106 張，浮額清洗)",
+        "股價強勢收紅 (+0.47%)",
+        "量能充沛 (成交量 14,563 張)",
+        "估值穩健 (PE: 11.3, PB: 1.49)"
+      ]
+    },
+    {
+      "code": "9933",
+      "name": "中鼎",
+      "close": 54.1,
+      "change": -0.8,
+      "change_percent": -1.46,
+      "volume_lots": 10720,
+      "institutional": {
+        "foreign_lots": 5178,
+        "trust_lots": 1,
+        "dealer_lots": -185,
+        "total_lots": 4994
+      },
+      "margin": {
+        "margin_balance": 11966,
+        "margin_change": -272,
+        "short_balance": 5818,
+        "short_margin_ratio": 48.62
+      },
+      "valuation": {
+        "pe": 8.09,
+        "pb": 1.99,
+        "dividend_yield": 1.76
+      },
+      "score": 70.0,
+      "reasons": [
+        "投信偏多買超 (+1 張)",
+        "外資大幅回補 (+5,178 張)",
+        "⚡ 土洋法人同步買超",
+        "融資減少 (-272 張，浮額清洗)",
+        "🔥 券資比高達 48.6% (具潛在軋空動能)",
+        "量能充沛 (成交量 10,720 張)",
+        "估值穩健 (PE: 8.1, PB: 1.99)"
       ]
     },
     {
       "code": "1101",
       "name": "台泥",
-      "close": 24.95,
-      "change": 0.55,
-      "change_percent": 2.25,
-      "volume_lots": 19763,
+      "close": 25.05,
+      "change": 0.1,
+      "change_percent": 0.4,
+      "volume_lots": 14264,
       "institutional": {
-        "foreign_lots": 4010,
-        "trust_lots": 25,
-        "dealer_lots": -99,
-        "total_lots": 3936
+        "foreign_lots": 58,
+        "trust_lots": 5029,
+        "dealer_lots": -827,
+        "total_lots": 4260
       },
       "margin": {
-        "margin_balance": 34658,
-        "margin_change": 1356,
-        "short_balance": 57,
-        "short_margin_ratio": 0.16
+        "margin_balance": 34415,
+        "margin_change": -243,
+        "short_balance": 41,
+        "short_margin_ratio": 0.12
       },
       "valuation": {
-        "pe": 71.29,
+        "pe": 71.57,
         "pb": 0.8,
-        "dividend_yield": 3.21
+        "dividend_yield": 3.19
       },
-      "score": 55.0,
+      "score": 68.0,
       "reasons": [
-        "投信偏多買超 (+25 張)",
-        "外資大幅回補 (+4,010 張)",
+        "投信強勢認養加碼 (+5,029 張)",
+        "外資偏多買超 (+58 張)",
         "⚡ 土洋法人同步買超",
-        "股價強勢收紅 (+2.25%)",
-        "量能充沛 (成交量 19,763 張)"
-      ]
-    },
-    {
-      "code": "2887",
-      "name": "台新新光金",
-      "close": 35.3,
-      "change": 1.3,
-      "change_percent": 3.82,
-      "volume_lots": 66050,
-      "institutional": {
-        "foreign_lots": 16801,
-        "trust_lots": -18579,
-        "dealer_lots": 801,
-        "total_lots": -976
-      },
-      "margin": {
-        "margin_balance": 32990,
-        "margin_change": -1040,
-        "short_balance": 1041,
-        "short_margin_ratio": 3.16
-      },
-      "valuation": {
-        "pe": 13.07,
-        "pb": 1.3,
-        "dividend_yield": 3.12
-      },
-      "score": 55.0,
-      "reasons": [
-        "外資大幅回補 (+16,801 張)",
-        "散戶融資大退場 (-1,040 張，籌碼高度沉澱)",
-        "股價強勢收紅 (+3.82%)",
-        "量能充沛 (成交量 66,050 張)",
-        "估值穩健 (PE: 13.1, PB: 1.30)"
-      ]
-    },
-    {
-      "code": "2891",
-      "name": "中信金",
-      "close": 68.9,
-      "change": 3.0,
-      "change_percent": 4.55,
-      "volume_lots": 57543,
-      "institutional": {
-        "foreign_lots": 17633,
-        "trust_lots": -14892,
-        "dealer_lots": 609,
-        "total_lots": 3350
-      },
-      "margin": {
-        "margin_balance": 3398,
-        "margin_change": -51,
-        "short_balance": 592,
-        "short_margin_ratio": 17.42
-      },
-      "valuation": {
-        "pe": 16.72,
-        "pb": 1.91,
-        "dividend_yield": 3.63
-      },
-      "score": 55.0,
-      "reasons": [
-        "外資大幅回補 (+17,633 張)",
-        "融資減少 (-51 張，浮額清洗)",
-        "券資比水位適中 (17.4%)",
-        "股價強勢收紅 (+4.55%)",
-        "量能充沛 (成交量 57,543 張)",
-        "估值穩健 (PE: 16.7, PB: 1.91)"
+        "融資減少 (-243 張，浮額清洗)",
+        "股價強勢收紅 (+0.40%)",
+        "量能充沛 (成交量 14,264 張)"
       ]
     },
     {
       "code": "2337",
       "name": "旺宏",
-      "close": 65.2,
-      "change": 4.0,
-      "change_percent": 6.54,
-      "volume_lots": 47454,
+      "close": 65.4,
+      "change": 0.2,
+      "change_percent": 0.31,
+      "volume_lots": 33829,
       "institutional": {
-        "foreign_lots": 1909,
-        "trust_lots": 9,
-        "dealer_lots": -347,
-        "total_lots": 1572
+        "foreign_lots": 1910,
+        "trust_lots": 2,
+        "dealer_lots": 415,
+        "total_lots": 2328
       },
       "margin": {
-        "margin_balance": 68840,
-        "margin_change": 70,
-        "short_balance": 1913,
-        "short_margin_ratio": 2.78
+        "margin_balance": 68575,
+        "margin_change": -265,
+        "short_balance": 1330,
+        "short_margin_ratio": 1.94
       },
       "valuation": {
-        "pe": 6.42,
-        "pb": 1.76,
+        "pe": 6.44,
+        "pb": 1.77,
         "dividend_yield": 0.0
       },
-      "score": 54.0,
-      "reasons": [
-        "投信偏多買超 (+9 張)",
-        "外資波段加碼 (+1,909 張)",
-        "⚡ 土洋法人同步買超",
-        "股價強勢收紅 (+6.54%)",
-        "量能充沛 (成交量 47,454 張)",
-        "估值穩健 (PE: 6.4, PB: 1.76)"
-      ]
-    },
-    {
-      "code": "4904",
-      "name": "遠傳",
-      "close": 104.5,
-      "change": 1.0,
-      "change_percent": 0.97,
-      "volume_lots": 5923,
-      "institutional": {
-        "foreign_lots": 1114,
-        "trust_lots": 20,
-        "dealer_lots": -576,
-        "total_lots": 558
-      },
-      "margin": {
-        "margin_balance": 1066,
-        "margin_change": -4,
-        "short_balance": 6,
-        "short_margin_ratio": 0.56
-      },
-      "valuation": {
-        "pe": 25.0,
-        "pb": 4.2,
-        "dividend_yield": 3.65
-      },
-      "score": 54.0,
-      "reasons": [
-        "投信偏多買超 (+20 張)",
-        "外資波段加碼 (+1,114 張)",
-        "⚡ 土洋法人同步買超",
-        "融資減少 (-4 張，浮額清洗)",
-        "股價強勢收紅 (+0.97%)"
-      ]
-    },
-    {
-      "code": "1513",
-      "name": "中興電",
-      "close": 138.0,
-      "change": 5.0,
-      "change_percent": 3.76,
-      "volume_lots": 1721,
-      "institutional": {
-        "foreign_lots": 130,
-        "trust_lots": 88,
-        "dealer_lots": -200,
-        "total_lots": 19
-      },
-      "margin": {
-        "margin_balance": 5518,
-        "margin_change": -18,
-        "short_balance": 30,
-        "short_margin_ratio": 0.54
-      },
-      "valuation": {
-        "pe": 15.0,
-        "pb": 3.12,
-        "dividend_yield": 4.35
-      },
-      "score": 53.0,
-      "reasons": [
-        "投信偏多買超 (+88 張)",
-        "外資偏多買超 (+130 張)",
-        "⚡ 土洋法人同步買超",
-        "融資減少 (-18 張，浮額清洗)",
-        "股價強勢收紅 (+3.76%)",
-        "估值穩健 (PE: 15.0, PB: 3.12)"
-      ]
-    },
-    {
-      "code": "2329",
-      "name": "華泰",
-      "close": 32.3,
-      "change": 1.8,
-      "change_percent": 5.9,
-      "volume_lots": 1671,
-      "institutional": {
-        "foreign_lots": 31,
-        "trust_lots": 2,
-        "dealer_lots": 10,
-        "total_lots": 44
-      },
-      "margin": {
-        "margin_balance": 9704,
-        "margin_change": -8,
-        "short_balance": 218,
-        "short_margin_ratio": 2.25
-      },
-      "valuation": {
-        "pe": 15.31,
-        "pb": 1.28,
-        "dividend_yield": 3.1
-      },
-      "score": 53.0,
+      "score": 64.0,
       "reasons": [
         "投信偏多買超 (+2 張)",
-        "外資偏多買超 (+31 張)",
+        "外資波段加碼 (+1,910 張)",
         "⚡ 土洋法人同步買超",
-        "融資減少 (-8 張，浮額清洗)",
-        "股價強勢收紅 (+5.90%)",
-        "估值穩健 (PE: 15.3, PB: 1.28)"
+        "融資減少 (-265 張，浮額清洗)",
+        "股價強勢收紅 (+0.31%)",
+        "量能充沛 (成交量 33,829 張)",
+        "估值穩健 (PE: 6.4, PB: 1.77)"
+      ]
+    },
+    {
+      "code": "2492",
+      "name": "華新科",
+      "close": 208.5,
+      "change": -1.5,
+      "change_percent": -0.71,
+      "volume_lots": 20816,
+      "institutional": {
+        "foreign_lots": 2352,
+        "trust_lots": 325,
+        "dealer_lots": -83,
+        "total_lots": 2594
+      },
+      "margin": {
+        "margin_balance": 12824,
+        "margin_change": -472,
+        "short_balance": 504,
+        "short_margin_ratio": 3.93
+      },
+      "valuation": {
+        "pe": 18.21,
+        "pb": 1.53,
+        "dividend_yield": 1.2
+      },
+      "score": 62.0,
+      "reasons": [
+        "投信積極佈局 (+325 張)",
+        "外資波段加碼 (+2,352 張)",
+        "⚡ 土洋法人同步買超",
+        "融資減少 (-472 張，浮額清洗)",
+        "量能充沛 (成交量 20,816 張)",
+        "估值穩健 (PE: 18.2, PB: 1.53)"
+      ]
+    },
+    {
+      "code": "0052",
+      "name": "富邦科技",
+      "close": 53.45,
+      "change": 0.0,
+      "change_percent": 0.0,
+      "volume_lots": 28234,
+      "institutional": {
+        "foreign_lots": 3110,
+        "trust_lots": 100,
+        "dealer_lots": 10254,
+        "total_lots": 13465
+      },
+      "margin": {
+        "margin_balance": 10700,
+        "margin_change": -311,
+        "short_balance": 37,
+        "short_margin_ratio": 0.35
+      },
+      "valuation": {
+        "pe": 0.0,
+        "pb": 0.0,
+        "dividend_yield": 0.0
+      },
+      "score": 60.0,
+      "reasons": [
+        "投信偏多買超 (+100 張)",
+        "外資大幅回補 (+3,110 張)",
+        "⚡ 土洋法人同步買超",
+        "融資減少 (-311 張，浮額清洗)",
+        "平盤抗跌守穩",
+        "量能充沛 (成交量 28,234 張)"
+      ]
+    },
+    {
+      "code": "1605",
+      "name": "華新",
+      "close": 28.95,
+      "change": -0.25,
+      "change_percent": -0.86,
+      "volume_lots": 11409,
+      "institutional": {
+        "foreign_lots": 3724,
+        "trust_lots": 3,
+        "dealer_lots": 109,
+        "total_lots": 3837
+      },
+      "margin": {
+        "margin_balance": 44704,
+        "margin_change": -290,
+        "short_balance": 425,
+        "short_margin_ratio": 0.95
+      },
+      "valuation": {
+        "pe": 5.96,
+        "pb": 0.62,
+        "dividend_yield": 1.73
+      },
+      "score": 60.0,
+      "reasons": [
+        "投信偏多買超 (+3 張)",
+        "外資大幅回補 (+3,724 張)",
+        "⚡ 土洋法人同步買超",
+        "融資減少 (-290 張，浮額清洗)",
+        "量能充沛 (成交量 11,409 張)",
+        "估值穩健 (PE: 6.0, PB: 0.62)"
+      ]
+    },
+    {
+      "code": "2002",
+      "name": "中鋼",
+      "close": 17.25,
+      "change": -0.1,
+      "change_percent": -0.58,
+      "volume_lots": 19916,
+      "institutional": {
+        "foreign_lots": 22132,
+        "trust_lots": 99,
+        "dealer_lots": -917,
+        "total_lots": 21316
+      },
+      "margin": {
+        "margin_balance": 34755,
+        "margin_change": -1521,
+        "short_balance": 2344,
+        "short_margin_ratio": 6.74
+      },
+      "valuation": {
+        "pe": 431.25,
+        "pb": 0.87,
+        "dividend_yield": 0.87
+      },
+      "score": 60.0,
+      "reasons": [
+        "投信偏多買超 (+99 張)",
+        "外資大幅回補 (+22,132 張)",
+        "⚡ 土洋法人同步買超",
+        "散戶融資大退場 (-1,521 張，籌碼高度沉澱)",
+        "量能充沛 (成交量 19,916 張)"
+      ]
+    },
+    {
+      "code": "2454",
+      "name": "聯發科",
+      "close": 3680.0,
+      "change": -25.0,
+      "change_percent": -0.67,
+      "volume_lots": 8996,
+      "institutional": {
+        "foreign_lots": 1416,
+        "trust_lots": 650,
+        "dealer_lots": -59,
+        "total_lots": 2008
+      },
+      "margin": {
+        "margin_balance": 10622,
+        "margin_change": -564,
+        "short_balance": 42,
+        "short_margin_ratio": 0.4
+      },
+      "valuation": {
+        "pe": 59.19,
+        "pb": 12.63,
+        "dividend_yield": 1.45
+      },
+      "score": 57.0,
+      "reasons": [
+        "投信積極佈局 (+650 張)",
+        "外資波段加碼 (+1,416 張)",
+        "⚡ 土洋法人同步買超",
+        "散戶融資大退場 (-564 張，籌碼高度沉澱)"
+      ]
+    },
+    {
+      "code": "2317",
+      "name": "鴻海",
+      "close": 219.0,
+      "change": 2.5,
+      "change_percent": 1.15,
+      "volume_lots": 34217,
+      "institutional": {
+        "foreign_lots": 4027,
+        "trust_lots": -615,
+        "dealer_lots": -67,
+        "total_lots": 3345
+      },
+      "margin": {
+        "margin_balance": 46969,
+        "margin_change": -523,
+        "short_balance": 635,
+        "short_margin_ratio": 1.35
+      },
+      "valuation": {
+        "pe": 13.25,
+        "pb": 1.56,
+        "dividend_yield": 3.27
+      },
+      "score": 55.0,
+      "reasons": [
+        "外資大幅回補 (+4,027 張)",
+        "散戶融資大退場 (-523 張，籌碼高度沉澱)",
+        "股價強勢收紅 (+1.15%)",
+        "量能充沛 (成交量 34,217 張)",
+        "估值穩健 (PE: 13.2, PB: 1.56)"
+      ]
+    },
+    {
+      "code": "1303",
+      "name": "南亞",
+      "close": 241.0,
+      "change": -3.0,
+      "change_percent": -1.23,
+      "volume_lots": 65609,
+      "institutional": {
+        "foreign_lots": 1831,
+        "trust_lots": 1705,
+        "dealer_lots": 410,
+        "total_lots": 3946
+      },
+      "margin": {
+        "margin_balance": 37309,
+        "margin_change": 1274,
+        "short_balance": 1569,
+        "short_margin_ratio": 4.21
+      },
+      "valuation": {
+        "pe": 22.54,
+        "pb": 3.59,
+        "dividend_yield": 0.33
+      },
+      "score": 54.0,
+      "reasons": [
+        "投信強勢認養加碼 (+1,705 張)",
+        "外資波段加碼 (+1,831 張)",
+        "⚡ 土洋法人同步買超",
+        "量能充沛 (成交量 65,609 張)"
+      ]
+    },
+    {
+      "code": "2027",
+      "name": "大成鋼",
+      "close": 43.95,
+      "change": -0.05,
+      "change_percent": -0.11,
+      "volume_lots": 4786,
+      "institutional": {
+        "foreign_lots": 2614,
+        "trust_lots": 286,
+        "dealer_lots": 129,
+        "total_lots": 3030
+      },
+      "margin": {
+        "margin_balance": 15259,
+        "margin_change": -787,
+        "short_balance": 141,
+        "short_margin_ratio": 0.92
+      },
+      "valuation": {
+        "pe": 7.62,
+        "pb": 1.23,
+        "dividend_yield": 3.41
+      },
+      "score": 54.0,
+      "reasons": [
+        "投信偏多買超 (+286 張)",
+        "外資波段加碼 (+2,614 張)",
+        "⚡ 土洋法人同步買超",
+        "散戶融資大退場 (-787 張，籌碼高度沉澱)",
+        "估值穩健 (PE: 7.6, PB: 1.23)"
+      ]
+    },
+    {
+      "code": "2449",
+      "name": "京元電子",
+      "close": 184.0,
+      "change": -4.0,
+      "change_percent": -2.13,
+      "volume_lots": 19501,
+      "institutional": {
+        "foreign_lots": 1568,
+        "trust_lots": 154,
+        "dealer_lots": 48,
+        "total_lots": 1770
+      },
+      "margin": {
+        "margin_balance": 20204,
+        "margin_change": -587,
+        "short_balance": 391,
+        "short_margin_ratio": 1.94
+      },
+      "valuation": {
+        "pe": 24.44,
+        "pb": 3.59,
+        "dividend_yield": 0.82
+      },
+      "score": 54.0,
+      "reasons": [
+        "投信偏多買超 (+154 張)",
+        "外資波段加碼 (+1,568 張)",
+        "⚡ 土洋法人同步買超",
+        "散戶融資大退場 (-587 張，籌碼高度沉澱)",
+        "量能充沛 (成交量 19,501 張)"
       ]
     }
   ]

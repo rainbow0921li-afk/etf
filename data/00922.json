@@ -12,19 +12,19 @@
     "dividend_frequency": "半年配 (通常每年 3 月及 10 月)",
     "type": "etf",
     "warning": null,
-    "updated_at": "2026-12-03 17:19:33",
-    "total_records": 904
+    "updated_at": "2026-12-05 00:18:11",
+    "total_records": 905
   },
   "quote": {
     "price": 35.9,
-    "change": 0.32,
-    "change_percent": 0.9,
-    "prev_close": 35.58,
+    "change": 0.87,
+    "change_percent": 2.48,
+    "prev_close": 35.03,
     "open": 35.0,
     "high": 35.99,
     "low": 35.0,
-    "volume_shares": 11416084,
-    "trade_value_ntd": 403514286,
+    "volume_shares": 3935593,
+    "trade_value_ntd": 140265063,
     "high_52w": 45.36,
     "low_52w": 24.5,
     "dividend_yield": 0,
@@ -39,36 +39,36 @@
     "creation_redemption_shares": 0
   },
   "institutional": {
-    "date": "2026-12-03",
-    "foreign_lots": 509,
+    "date": "2026-12-04",
+    "foreign_lots": -2767,
     "trust_lots": 0,
-    "dealer_self_lots": 4,
-    "dealer_hedge_lots": -18,
-    "dealer_total_lots": -13,
-    "total_lots": 496,
-    "foreign_shares": 509000,
+    "dealer_self_lots": 41,
+    "dealer_hedge_lots": 1668,
+    "dealer_total_lots": 1709,
+    "total_lots": -1058,
+    "foreign_shares": -2767271,
     "trust_shares": 0,
-    "dealer_total_shares": -13258,
-    "total_shares": 495742
+    "dealer_total_shares": 1708785,
+    "total_shares": -1058486
   },
   "margin": {
-    "date": "2026-12-02",
-    "margin_balance": 2024,
-    "margin_change": -16,
-    "margin_buy": 16,
-    "margin_sell": 30,
-    "short_balance": 5,
-    "short_change": 3,
-    "short_buy": 0,
-    "short_sell": 3,
-    "short_margin_ratio": 0.25
+    "date": "2026-12-04",
+    "margin_balance": 1969,
+    "margin_change": 16,
+    "margin_buy": 28,
+    "margin_sell": 12,
+    "short_balance": 2,
+    "short_change": -1,
+    "short_buy": 1,
+    "short_sell": 0,
+    "short_margin_ratio": 0.1
   },
   "returns": {
-    "1M": -1.81,
-    "3M": -10.92,
-    "6M": -5.82,
-    "1Y": 69.74,
-    "3Y": 204.75,
+    "1M": 1.56,
+    "3M": -9.59,
+    "6M": -7.69,
+    "1Y": 64.98,
+    "3Y": 203.72,
     "5Y": 222.84
   },
   "dividends": [
@@ -154,100 +154,100 @@
       "name": "台積電",
       "sector": "半導體業",
       "weight": 30.5,
-      "close": 2310.0,
-      "pe": "23.51",
+      "close": 2315.0,
+      "pe": "23.56",
       "yield": "0.95",
-      "pb": "8.56"
+      "pb": "8.58"
     },
     {
       "code": "2317",
       "name": "鴻海",
       "sector": "其他電子業",
       "weight": 6.8,
-      "close": 224.0,
-      "pe": "13.55",
-      "yield": "3.20",
-      "pb": "1.59"
+      "close": 228.0,
+      "pe": "13.79",
+      "yield": "3.14",
+      "pb": "1.62"
     },
     {
       "code": "2454",
       "name": "聯發科",
       "sector": "半導體業",
       "weight": 5.2,
-      "close": 3925.0,
-      "pe": "63.13",
-      "yield": "1.36",
-      "pb": "13.47"
+      "close": 3995.0,
+      "pe": "64.26",
+      "yield": "1.34",
+      "pb": "13.71"
     },
     {
       "code": "2382",
       "name": "廣達",
       "sector": "電腦及週邊",
       "weight": 3.8,
-      "close": 273.5,
-      "pe": "11.16",
-      "yield": "5.70",
-      "pb": "3.26"
+      "close": 278.0,
+      "pe": "11.34",
+      "yield": "5.61",
+      "pb": "3.31"
     },
     {
       "code": "2308",
       "name": "台達電",
       "sector": "電子零組件",
       "weight": 3.2,
-      "close": 1125.0,
-      "pe": "33.78",
-      "yield": "1.03",
-      "pb": "9.18"
+      "close": 1235.0,
+      "pe": "37.09",
+      "yield": "0.94",
+      "pb": "10.08"
     },
     {
       "code": "2881",
       "name": "富邦金",
       "sector": "金融保險業",
       "weight": 2.9,
-      "close": 138.0,
-      "pe": "13.69",
-      "yield": "3.08",
-      "pb": "1.61"
+      "close": 136.0,
+      "pe": "13.49",
+      "yield": "3.13",
+      "pb": "1.58"
     },
     {
       "code": "2882",
       "name": "國泰金",
       "sector": "金融保險業",
       "weight": 2.8,
-      "close": 102.0,
-      "pe": "11.97",
-      "yield": "3.43",
-      "pb": "1.45"
+      "close": 100.5,
+      "pe": "11.80",
+      "yield": "3.48",
+      "pb": "1.43"
     },
     {
       "code": "2891",
       "name": "中信金",
       "sector": "金融保險業",
       "weight": 2.6,
-      "close": 66.5,
-      "pe": "16.14",
-      "yield": "3.76",
-      "pb": "1.84"
+      "close": 65.2,
+      "pe": "15.83",
+      "yield": "3.83",
+      "pb": "1.80"
     },
     {
       "code": "2412",
       "name": "中華電",
       "sector": "通信網路業",
       "weight": 2.2,
-      "close": 161.0,
-      "pe": "29.54",
-      "yield": "3.23",
-      "pb": "3.30"
+      "close": 159.5,
+      "pe": "29.27",
+      "yield": "3.26",
+      "pb": "3.27"
     },
     {
       "code": "2886",
       "name": "兆豐金",
       "sector": "金融保險業",
       "weight": 2.1,
-      "close": 49.0,
-      "pe": "18.35",
-      "yield": "3.57",
-      "pb": "1.78"
+      "close": 48.0,
+      "pe": "17.98",
+      "yield": "3.65",
+      "pb": "1.74"
     }
   ],
   "all_constituents": [
@@ -256,112 +256,103 @@
       "name": "台積電",
       "sector": "半導體業",
       "weight": 30.5,
-      "close": 2310.0,
-      "pe": "23.51",
+      "close": 2315.0,
+      "pe": "23.56",
       "yield": "0.95",
-      "pb": "8.56"
+      "pb": "8.58"
     },
     {
       "code": "2317",
       "name": "鴻海",
       "sector": "其他電子業",
       "weight": 6.8,
-      "close": 224.0,
-      "pe": "13.55",
-      "yield": "3.20",
-      "pb": "1.59"
+      "close": 228.0,
+      "pe": "13.79",
+      "yield": "3.14",
+      "pb": "1.62"
     },
     {
       "code": "2454",
       "name": "聯發科",
       "sector": "半導體業",
       "weight": 5.2,
-      "close": 3925.0,
-      "pe": "63.13",
-      "yield": "1.36",
-      "pb": "13.47"
+      "close": 3995.0,
+      "pe": "64.26",
+      "yield": "1.34",
+      "pb": "13.71"
     },
     {
       "code": "2382",
       "name": "廣達",
       "sector": "電腦及週邊",
       "weight": 3.8,
-      "close": 273.5,
-      "pe": "11.16",
-      "yield": "5.70",
-      "pb": "3.26"
+      "close": 278.0,
+      "pe": "11.34",
+      "yield": "5.61",
+      "pb": "3.31"
     },
     {
       "code": "2308",
       "name": "台達電",
       "sector": "電子零組件",
       "weight": 3.2,
-      "close": 1125.0,
-      "pe": "33.78",
-      "yield": "1.03",
-      "pb": "9.18"
+      "close": 1235.0,
+      "pe": "37.09",
+      "yield": "0.94",
+      "pb": "10.08"
     },
     {
       "code": "2881",
       "name": "富邦金",
       "sector": "金融保險業",
       "weight": 2.9,
-      "close": 138.0,
-      "pe": "13.69",
-      "yield": "3.08",
-      "pb": "1.61"
+      "close": 136.0,
+      "pe": "13.49",
+      "yield": "3.13",
+      "pb": "1.58"
     },
     {
       "code": "2882",
       "name": "國泰金",
       "sector": "金融保險業",
       "weight": 2.8,
-      "close": 102.0,
-      "pe": "11.97",
-      "yield": "3.43",
-      "pb": "1.45"
+      "close": 100.5,
+      "pe": "11.80",
+      "yield": "3.48",
+      "pb": "1.43"
     },
     {
       "code": "2891",
       "name": "中信金",
       "sector": "金融保險業",
       "weight": 2.6,
-      "close": 66.5,
-      "pe": "16.14",
-      "yield": "3.76",
-      "pb": "1.84"
+      "close": 65.2,
+      "pe": "15.83",
+      "yield": "3.83",
+      "pb": "1.80"
     },
     {
       "code": "2412",
       "name": "中華電",
       "sector": "通信網路業",
       "weight": 2.2,
-      "close": 161.0,
-      "pe": "29.54",
-      "yield": "3.23",
-      "pb": "3.30"
+      "close": 159.5,
+      "pe": "29.27",
+      "yield": "3.26",
+      "pb": "3.27"
     },
     {
       "code": "2886",
       "name": "兆豐金",
       "sector": "金融保險業",
       "weight": 2.1,
-      "close": 49.0,
-      "pe": "18.35",
-      "yield": "3.57",
-      "pb": "1.78"
+      "close": 48.0,
+      "pe": "17.98",
+      "yield": "3.65",
+      "pb": "1.74"
     }
   ],
   "prices": [
-    {
-      "date": "2023-10-24",
-      "open": 15.3,
-      "high": 15.33,
-      "low": 15.19,
-      "close": 15.33,
-      "adj_close": 11.78,
-      "volume": 9630542
-    },
     {
       "date": "2023-10-25",
       "open": 15.38,
@@ -7149,13 +7140,22 @@
       "volume": 6936814
     },
     {
+      "date": "2026-12-02",
+      "open": 36.2,
+      "high": 36.36,
+      "low": 34.92,
+      "close": 35.03,
+      "adj_close": 35.03,
+      "volume": 11246473
+    },
+    {
       "date": "2026-12-03",
       "open": 35.0,
       "high": 35.99,
       "low": 35.0,
       "close": 35.9,
       "adj_close": 35.9,
-      "volume": 3929783
+      "volume": 3830810
     }
   ]
 }

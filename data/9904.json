@@ -12,8 +12,8 @@
     "dividend_frequency": "年配息",
     "type": "stock",
     "warning": null,
-    "updated_at": "2026-12-03 17:19:33",
-    "total_records": 1212
+    "updated_at": "2026-12-05 00:18:11",
+    "total_records": 1211
   },
   "quote": {
     "price": 24.95,
@@ -23,12 +23,12 @@
     "open": 24.95,
     "high": 25.1,
     "low": 24.75,
-    "volume_shares": 8871274,
-    "trade_value_ntd": 221346017,
+    "volume_shares": 5444419,
+    "trade_value_ntd": 135569311,
     "high_52w": 32.4,
     "low_52w": 23.3,
-    "dividend_yield": "5.22",
-    "pe": "5.28",
+    "dividend_yield": "5.21",
+    "pe": "5.29",
     "pb": "0.36",
     "nav": 24.95,
     "prev_nav": 24.95,
@@ -39,29 +39,29 @@
     "creation_redemption_shares": 0
   },
   "institutional": {
-    "date": "2026-12-03",
-    "foreign_lots": -1504,
-    "trust_lots": -13,
-    "dealer_self_lots": 13,
-    "dealer_hedge_lots": 29,
-    "dealer_total_lots": 42,
-    "total_lots": -1476,
-    "foreign_shares": -1504500,
-    "trust_shares": -13000,
-    "dealer_total_shares": 41719,
-    "total_shares": -1475781
+    "date": "2026-12-04",
+    "foreign_lots": -3922,
+    "trust_lots": -2,
+    "dealer_self_lots": -63,
+    "dealer_hedge_lots": 161,
+    "dealer_total_lots": 98,
+    "total_lots": -3826,
+    "foreign_shares": -3922000,
+    "trust_shares": -2000,
+    "dealer_total_shares": 98030,
+    "total_shares": -3825970
   },
   "margin": {
-    "date": "2026-12-02",
-    "margin_balance": 17314,
-    "margin_change": -68,
-    "margin_buy": 193,
-    "margin_sell": 260,
-    "short_balance": 6,
+    "date": "2026-12-04",
+    "margin_balance": 17580,
+    "margin_change": 96,
+    "margin_buy": 273,
+    "margin_sell": 175,
+    "short_balance": 4,
     "short_change": 0,
     "short_buy": 0,
     "short_sell": 0,
-    "short_margin_ratio": 0.03
+    "short_margin_ratio": 0.02
   },
   "returns": {
     "1M": -4.04,
@@ -69,7 +69,7 @@
     "6M": -0.68,
     "1Y": -11.08,
     "3Y": -2.5,
-    "5Y": -3.96
+    "5Y": -4.84
   },
   "dividends": [
     {
@@ -6989,7 +6989,7 @@
       "low": 24.75,
       "close": 24.95,
       "adj_close": 24.95,
-      "volume": 5439816
+      "volume": 5425603
     }
   ],
   "screener_analysis": {

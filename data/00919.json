@@ -22,26 +22,26 @@
         "提醒：切勿落入「只看高配息、忽視淨值虧損」的陷阱，請以『含息總報酬率』與『實質填息力』為核心評估指標！"
       ]
     },
-    "updated_at": "2026-12-05 00:18:11",
-    "total_records": 1004
+    "updated_at": "2026-12-08 04:56:55",
+    "total_records": 1006
   },
   "quote": {
-    "price": 28.65,
-    "change": 0.02,
-    "change_percent": 0.07,
-    "prev_close": 28.63,
-    "open": 28.53,
-    "high": 28.8,
-    "low": 28.22,
-    "volume_shares": 139956850,
-    "trade_value_ntd": 3991328295,
+    "price": 27.19,
+    "change": -0.86,
+    "change_percent": -3.07,
+    "prev_close": 28.05,
+    "open": 27.67,
+    "high": 27.67,
+    "low": 27.19,
+    "volume_shares": 195194272,
+    "trade_value_ntd": 5518036165,
     "high_52w": 33.19,
     "low_52w": 21.45,
     "dividend_yield": 0,
     "pe": null,
     "pb": null,
-    "nav": 28.65,
-    "prev_nav": 28.65,
+    "nav": 27.19,
+    "prev_nav": 27.19,
     "discount_percent": 0.0,
     "market_cap_billion_ntd": 0,
     "market_cap_display": "--",
@@ -49,37 +49,37 @@
     "creation_redemption_shares": 0
   },
   "institutional": {
-    "date": "2026-12-04",
-    "foreign_lots": -36199,
+    "date": "2026-12-07",
+    "foreign_lots": -14388,
     "trust_lots": 0,
-    "dealer_self_lots": -39,
-    "dealer_hedge_lots": -107377,
-    "dealer_total_lots": -107416,
-    "total_lots": -143615,
-    "foreign_shares": -36199142,
+    "dealer_self_lots": -523,
+    "dealer_hedge_lots": -111511,
+    "dealer_total_lots": -112034,
+    "total_lots": -126423,
+    "foreign_shares": -14388304,
     "trust_shares": 0,
-    "dealer_total_shares": -107415539,
-    "total_shares": -143614681
+    "dealer_total_shares": -112034409,
+    "total_shares": -126422713
   },
   "margin": {
-    "date": "2026-12-04",
-    "margin_balance": 22271,
-    "margin_change": 1678,
-    "margin_buy": 2035,
-    "margin_sell": 328,
-    "short_balance": 30,
-    "short_change": 18,
-    "short_buy": 1,
-    "short_sell": 19,
-    "short_margin_ratio": 0.13
+    "date": "2026-12-07",
+    "margin_balance": 22452,
+    "margin_change": 181,
+    "margin_buy": 1338,
+    "margin_sell": 1150,
+    "short_balance": 28,
+    "short_change": -2,
+    "short_buy": 2,
+    "short_sell": 0,
+    "short_margin_ratio": 0.12
   },
   "returns": {
-    "1M": -8.14,
-    "3M": -8.35,
-    "6M": -0.45,
-    "1Y": 52.23,
-    "3Y": 99.1,
-    "5Y": 185.64
+    "1M": -12.23,
+    "3M": -14.79,
+    "6M": -5.16,
+    "1Y": 44.55,
+    "3Y": 91.34,
+    "5Y": 171.09
   },
   "dividends": [
     {
@@ -217,100 +217,100 @@
       "name": "長榮",
       "sector": "航運業",
       "weight": 11.2,
-      "close": 269.5,
-      "pe": "7.34",
-      "yield": "5.94",
-      "pb": "0.96"
+      "close": 266.5,
+      "pe": "7.26",
+      "yield": "6.00",
+      "pb": "0.95"
     },
     {
       "code": "2454",
       "name": "聯發科",
       "sector": "半導體業",
       "weight": 9.5,
-      "close": 3995.0,
-      "pe": "64.26",
-      "yield": "1.34",
-      "pb": "13.71"
+      "close": 3850.0,
+      "pe": "61.93",
+      "yield": "1.39",
+      "pb": "13.21"
     },
     {
       "code": "2609",
       "name": "陽明",
       "sector": "航運業",
       "weight": 6.8,
-      "close": 58.3,
-      "pe": "7.27",
-      "yield": "3.43",
-      "pb": "0.59"
+      "close": 57.7,
+      "pe": "7.19",
+      "yield": "3.47",
+      "pb": "0.58"
     },
     {
       "code": "3034",
       "name": "聯詠",
       "sector": "半導體業",
       "weight": 5.9,
-      "close": 456.0,
-      "pe": "14.04",
-      "yield": "5.04",
-      "pb": "3.71"
+      "close": 449.0,
+      "pe": "13.82",
+      "yield": "5.12",
+      "pb": "3.65"
     },
     {
       "code": "2891",
       "name": "中信金",
       "sector": "金融保險業",
       "weight": 5.4,
-      "close": 65.2,
-      "pe": "15.83",
-      "yield": "3.83",
-      "pb": "1.80"
+      "close": 63.6,
+      "pe": "15.44",
+      "yield": "3.93",
+      "pb": "1.76"
     },
     {
       "code": "2404",
       "name": "漢唐",
       "sector": "其他電子業",
       "weight": 4.8,
-      "close": 1010.0,
-      "pe": "13.57",
-      "yield": "3.96",
-      "pb": "8.46"
+      "close": 975.0,
+      "pe": "13.10",
+      "yield": "4.10",
+      "pb": "8.17"
     },
     {
       "code": "2303",
       "name": "聯電",
       "sector": "半導體業",
       "weight": 4.5,
-      "close": 94.7,
-      "pe": "13.99",
-      "yield": "2.76",
-      "pb": "2.52"
+      "close": 91.5,
+      "pe": "13.52",
+      "yield": "2.85",
+      "pb": "2.44"
     },
     {
       "code": "3702",
       "name": "大聯大",
       "sector": "電子通路業",
       "weight": 4.2,
-      "close": 81.7,
-      "pe": "5.22",
-      "yield": "4.46",
-      "pb": "1.32"
+      "close": 80.6,
+      "pe": "5.15",
+      "yield": "4.52",
+      "pb": "1.30"
     },
     {
       "code": "5871",
       "name": "中租-KY",
       "sector": "其他業",
       "weight": 3.9,
-      "close": 98.1,
-      "pe": "9.01",
-      "yield": "6.12",
-      "pb": "0.97"
+      "close": 96.5,
+      "pe": "8.86",
+      "yield": "6.22",
+      "pb": "0.95"
     },
     {
       "code": "3044",
       "name": "健鼎",
       "sector": "電子零組件",
       "weight": 3.5,
-      "close": 536.0,
-      "pe": "18.07",
-      "yield": "2.37",
-      "pb": "4.52"
+      "close": 515.0,
+      "pe": "17.36",
+      "yield": "2.47",
+      "pb": "4.34"
     }
   ],
   "all_constituents": [
@@ -319,121 +319,103 @@
       "name": "長榮",
       "sector": "航運業",
       "weight": 11.2,
-      "close": 269.5,
-      "pe": "7.34",
-      "yield": "5.94",
-      "pb": "0.96"
+      "close": 266.5,
+      "pe": "7.26",
+      "yield": "6.00",
+      "pb": "0.95"
     },
     {
       "code": "2454",
       "name": "聯發科",
       "sector": "半導體業",
       "weight": 9.5,
-      "close": 3995.0,
-      "pe": "64.26",
-      "yield": "1.34",
-      "pb": "13.71"
+      "close": 3850.0,
+      "pe": "61.93",
+      "yield": "1.39",
+      "pb": "13.21"
     },
     {
       "code": "2609",
       "name": "陽明",
       "sector": "航運業",
       "weight": 6.8,
-      "close": 58.3,
-      "pe": "7.27",
-      "yield": "3.43",
-      "pb": "0.59"
+      "close": 57.7,
+      "pe": "7.19",
+      "yield": "3.47",
+      "pb": "0.58"
     },
     {
       "code": "3034",
       "name": "聯詠",
       "sector": "半導體業",
       "weight": 5.9,
-      "close": 456.0,
-      "pe": "14.04",
-      "yield": "5.04",
-      "pb": "3.71"
+      "close": 449.0,
+      "pe": "13.82",
+      "yield": "5.12",
+      "pb": "3.65"
     },
     {
       "code": "2891",
       "name": "中信金",
       "sector": "金融保險業",
       "weight": 5.4,
-      "close": 65.2,
-      "pe": "15.83",
-      "yield": "3.83",
-      "pb": "1.80"
+      "close": 63.6,
+      "pe": "15.44",
+      "yield": "3.93",
+      "pb": "1.76"
     },
     {
       "code": "2404",
       "name": "漢唐",
       "sector": "其他電子業",
       "weight": 4.8,
-      "close": 1010.0,
-      "pe": "13.57",
-      "yield": "3.96",
-      "pb": "8.46"
+      "close": 975.0,
+      "pe": "13.10",
+      "yield": "4.10",
+      "pb": "8.17"
     },
     {
       "code": "2303",
       "name": "聯電",
       "sector": "半導體業",
       "weight": 4.5,
-      "close": 94.7,
-      "pe": "13.99",
-      "yield": "2.76",
-      "pb": "2.52"
+      "close": 91.5,
+      "pe": "13.52",
+      "yield": "2.85",
+      "pb": "2.44"
     },
     {
       "code": "3702",
       "name": "大聯大",
       "sector": "電子通路業",
       "weight": 4.2,
-      "close": 81.7,
-      "pe": "5.22",
-      "yield": "4.46",
-      "pb": "1.32"
+      "close": 80.6,
+      "pe": "5.15",
+      "yield": "4.52",
+      "pb": "1.30"
     },
     {
       "code": "5871",
       "name": "中租-KY",
       "sector": "其他業",
       "weight": 3.9,
-      "close": 98.1,
-      "pe": "9.01",
-      "yield": "6.12",
-      "pb": "0.97"
+      "close": 96.5,
+      "pe": "8.86",
+      "yield": "6.22",
+      "pb": "0.95"
     },
     {
       "code": "3044",
       "name": "健鼎",
       "sector": "電子零組件",
       "weight": 3.5,
-      "close": 536.0,
-      "pe": "18.07",
-      "yield": "2.37",
-      "pb": "4.52"
+      "close": 515.0,
+      "pe": "17.36",
+      "yield": "2.47",
+      "pb": "4.34"
     }
   ],
   "prices": [
-    {
-      "date": "2023-10-25",
-      "open": 20.43,
-      "high": 20.5,
-      "low": 20.42,
-      "close": 20.44,
-      "adj_close": 14.39,
-      "volume": 20187453
-    },
-    {
-      "date": "2023-10-26",
-      "open": 20.2,
-      "high": 20.25,
-      "low": 20.1,
-      "close": 20.15,
-      "adj_close": 14.19,
-      "volume": 60033886
-    },
     {
       "date": "2023-10-27",
       "open": 20.23,
@@ -7219,6 +7201,24 @@
       "close": 28.65,
       "adj_close": 28.65,
       "volume": 136903466
+    },
+    {
+      "date": "2026-12-04",
+      "open": 28.55,
+      "high": 28.58,
+      "low": 28.05,
+      "close": 28.05,
+      "adj_close": 28.05,
+      "volume": 188249977
+    },
+    {
+      "date": "2026-12-07",
+      "open": 27.67,
+      "high": 27.67,
+      "low": 27.19,
+      "close": 27.19,
+      "adj_close": 27.19,
+      "volume": 201613657
     }
   ]
 }

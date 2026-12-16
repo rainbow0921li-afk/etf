@@ -12,17 +12,17 @@
     "dividend_frequency": "半年配 (通常每年 1 月及 7 月)",
     "type": "etf",
     "warning": null,
-    "updated_at": "2026-12-16 11:04:25",
+    "updated_at": "2026-12-17 02:17:11",
     "total_records": 1212
   },
   "quote": {
-    "price": 84.05,
-    "change": -3.0,
-    "change_percent": -3.45,
+    "price": 86.5,
+    "change": -0.55,
+    "change_percent": -0.63,
     "prev_close": 87.05,
-    "open": 84.1,
-    "high": 84.15,
-    "low": 82.05,
+    "open": 86.0,
+    "high": 86.05,
+    "low": 84.65,
     "volume_shares": 210794141,
     "trade_value_ntd": 17943671163,
     "high_52w": 116.6,
@@ -30,46 +30,46 @@
     "dividend_yield": 0,
     "pe": null,
     "pb": null,
-    "nav": 84.05,
-    "prev_nav": 84.05,
-    "discount_percent": 0.0,
-    "market_cap_billion_ntd": 0,
-    "market_cap_display": "--",
-    "shares_units": 0,
-    "creation_redemption_shares": 0
+    "nav": 86.28,
+    "prev_nav": 84.68,
+    "discount_percent": 0.25,
+    "market_cap_billion_ntd": 23346.51,
+    "market_cap_display": "2.33 兆",
+    "shares_units": 27059000000,
+    "creation_redemption_shares": 98000000
   },
   "institutional": {
-    "date": "2026-12-15",
-    "foreign_lots": -40506,
-    "trust_lots": -110,
-    "dealer_self_lots": 5002,
-    "dealer_hedge_lots": -66444,
-    "dealer_total_lots": -61442,
-    "total_lots": -102057,
-    "foreign_shares": -40505631,
-    "trust_shares": -110000,
-    "dealer_total_shares": -61441719,
-    "total_shares": -102057350
+    "date": "2026-12-16",
+    "foreign_lots": -21682,
+    "trust_lots": 4190,
+    "dealer_self_lots": 8661,
+    "dealer_hedge_lots": -54186,
+    "dealer_total_lots": -45525,
+    "total_lots": -63017,
+    "foreign_shares": -21682152,
+    "trust_shares": 4190266,
+    "dealer_total_shares": -45524809,
+    "total_shares": -63016695
   },
   "margin": {
-    "date": "2026-12-15",
-    "margin_balance": 52595,
-    "margin_change": 3472,
-    "margin_buy": 4190,
-    "margin_sell": 669,
-    "short_balance": 722,
-    "short_change": -68,
-    "short_buy": 96,
-    "short_sell": 28,
-    "short_margin_ratio": 1.37
+    "date": "2026-12-16",
+    "margin_balance": 56154,
+    "margin_change": 3559,
+    "margin_buy": 6109,
+    "margin_sell": 2536,
+    "short_balance": 705,
+    "short_change": -17,
+    "short_buy": 167,
+    "short_sell": 150,
+    "short_margin_ratio": 1.26
   },
   "returns": {
-    "1M": -10.59,
-    "3M": -21.38,
-    "6M": -19.65,
-    "1Y": 38.99,
-    "3Y": 184.63,
-    "5Y": 173.6
+    "1M": -9.57,
+    "3M": -20.49,
+    "6M": -18.75,
+    "1Y": 40.57,
+    "3Y": 187.84,
+    "5Y": 176.69
   },
   "dividends": [
     {
@@ -7177,13 +7177,13 @@
       "volume": 146158166
     },
     {
-      "date": "2026-12-16",
-      "open": 84.1,
-      "high": 84.15,
-      "low": 82.05,
-      "close": 84.05,
-      "adj_close": 84.05,
-      "volume": 168796553
+      "date": "2026-12-15",
+      "open": 86.0,
+      "high": 86.05,
+      "low": 84.65,
+      "close": 85.0,
+      "adj_close": 85.0,
+      "volume": 188498717
     }
   ]
 }

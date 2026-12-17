@@ -22,66 +22,73 @@
         "提醒：切勿落入「只看高配息、忽視淨值虧損」的陷阱，請以『含息總報酬率』與『實質填息力』為核心評估指標！"
       ]
     },
-    "updated_at": "2026-12-17 02:17:11",
-    "total_records": 1012
+    "updated_at": "2026-12-17 22:32:31",
+    "total_records": 1014
   },
   "quote": {
-    "price": 24.82,
-    "change": -1.68,
-    "change_percent": -6.34,
-    "prev_close": 26.5,
-    "open": 26.37,
-    "high": 26.37,
-    "low": 25.96,
-    "volume_shares": 330142282,
-    "trade_value_ntd": 8604447642,
+    "price": 25.57,
+    "change": 0.75,
+    "change_percent": 3.02,
+    "prev_close": 24.82,
+    "open": 25.1,
+    "high": 25.59,
+    "low": 25.05,
+    "volume_shares": 228789688,
+    "trade_value_ntd": 5538292023,
     "high_52w": 33.19,
-    "low_52w": 21.75,
+    "low_52w": 22.0,
     "dividend_yield": 0,
     "pe": null,
     "pb": null,
-    "nav": 24.79,
-    "prev_nav": 25.74,
-    "discount_percent": 0.12,
-    "market_cap_billion_ntd": 5334.35,
-    "market_cap_display": "5,334 億",
-    "shares_units": 21518135000,
-    "creation_redemption_shares": 174500000
+    "nav": 25.52,
+    "prev_nav": 24.8,
+    "discount_percent": 0.2,
+    "market_cap_billion_ntd": 5532.52,
+    "market_cap_display": "5,533 億",
+    "shares_units": 21679135000,
+    "creation_redemption_shares": 161000000
   },
   "institutional": {
-    "date": "2026-12-16",
-    "foreign_lots": 8315,
-    "trust_lots": 0,
-    "dealer_self_lots": 1302,
-    "dealer_hedge_lots": -83960,
-    "dealer_total_lots": -82658,
-    "total_lots": -74343,
-    "foreign_shares": 8315126,
-    "trust_shares": 0,
-    "dealer_total_shares": -82658069,
-    "total_shares": -74342943
+    "date": "2026-12-17",
+    "foreign_lots": 6842,
+    "trust_lots": -600,
+    "dealer_self_lots": 3448,
+    "dealer_hedge_lots": -7109,
+    "dealer_total_lots": -3661,
+    "total_lots": 2581,
+    "foreign_shares": 6842005,
+    "trust_shares": -600000,
+    "dealer_total_shares": -3661484,
+    "total_shares": 2580521
   },
   "margin": {
-    "date": "2026-12-16",
-    "margin_balance": 29756,
-    "margin_change": -790,
-    "margin_buy": 1422,
-    "margin_sell": 2208,
-    "short_balance": 20,
-    "short_change": 20,
-    "short_buy": 0,
-    "short_sell": 20,
-    "short_margin_ratio": 0.07
+    "date": "2026-12-17",
+    "margin_balance": 29253,
+    "margin_change": -503,
+    "margin_buy": 850,
+    "margin_sell": 1244,
+    "short_balance": 23,
+    "short_change": 3,
+    "short_buy": 3,
+    "short_sell": 6,
+    "short_margin_ratio": 0.08
   },
   "returns": {
-    "1M": -14.58,
-    "3M": -18.31,
-    "6M": -9.52,
-    "1Y": 36.13,
-    "3Y": 76.36,
-    "5Y": 158.82
+    "1M": -7.86,
+    "3M": -16.03,
+    "6M": -8.42,
+    "1Y": 39.42,
+    "3Y": 82.12,
+    "5Y": 168.03
   },
   "dividends": [
+    {
+      "date": "2026-12-16",
+      "amount": 1.25,
+      "yield": 4.82,
+      "fill_days": null,
+      "is_filled": false
+    },
     {
       "date": "2026-09-16",
       "amount": 1.1,
@@ -217,100 +224,100 @@
       "name": "長榮",
       "sector": "航運業",
       "weight": 11.2,
-      "close": 247.0,
-      "pe": "6.73",
-      "yield": "6.48",
-      "pb": "0.88"
+      "close": 243.5,
+      "pe": "6.63",
+      "yield": "6.57",
+      "pb": "0.87"
     },
     {
       "code": "2454",
       "name": "聯發科",
       "sector": "半導體業",
       "weight": 9.5,
-      "close": 3355.0,
-      "pe": "53.96",
-      "yield": "1.59",
-      "pb": "11.51"
+      "close": 3510.0,
+      "pe": "56.46",
+      "yield": "1.52",
+      "pb": "12.04"
     },
     {
       "code": "2609",
       "name": "陽明",
       "sector": "航運業",
       "weight": 6.8,
-      "close": 56.5,
-      "pe": "7.04",
-      "yield": "3.54",
-      "pb": "0.57"
+      "close": 55.7,
+      "pe": "6.95",
+      "yield": "3.59",
+      "pb": "0.56"
     },
     {
       "code": "3034",
       "name": "聯詠",
       "sector": "半導體業",
       "weight": 5.9,
-      "close": 427.0,
-      "pe": "13.15",
-      "yield": "5.39",
-      "pb": "3.47"
+      "close": 429.0,
+      "pe": "13.21",
+      "yield": "5.36",
+      "pb": "3.49"
     },
     {
       "code": "2891",
       "name": "中信金",
       "sector": "金融保險業",
       "weight": 5.4,
-      "close": 55.3,
-      "pe": "13.42",
-      "yield": "4.52",
-      "pb": "1.53"
+      "close": 54.6,
+      "pe": "13.25",
+      "yield": "4.58",
+      "pb": "1.51"
     },
     {
       "code": "2404",
       "name": "漢唐",
       "sector": "其他電子業",
       "weight": 4.8,
-      "close": 847.0,
-      "pe": "11.38",
-      "yield": "4.72",
-      "pb": "7.10"
+      "close": 862.0,
+      "pe": "11.58",
+      "yield": "4.64",
+      "pb": "7.22"
     },
     {
       "code": "2303",
       "name": "聯電",
       "sector": "半導體業",
       "weight": 4.5,
-      "close": 79.7,
-      "pe": "11.77",
-      "yield": "3.27",
-      "pb": "2.12"
+      "close": 82.6,
+      "pe": "12.20",
+      "yield": "3.16",
+      "pb": "2.20"
     },
     {
       "code": "3702",
       "name": "大聯大",
       "sector": "電子通路業",
       "weight": 4.2,
-      "close": 78.7,
-      "pe": "5.03",
-      "yield": "4.63",
-      "pb": "1.27"
+      "close": 83.2,
+      "pe": "5.32",
+      "yield": "4.38",
+      "pb": "1.34"
     },
     {
       "code": "5871",
       "name": "中租-KY",
       "sector": "其他業",
       "weight": 3.9,
-      "close": 93.9,
-      "pe": "8.62",
-      "yield": "6.39",
-      "pb": "0.93"
+      "close": 93.4,
+      "pe": "8.58",
+      "yield": "6.42",
+      "pb": "0.92"
     },
     {
       "code": "3044",
       "name": "健鼎",
       "sector": "電子零組件",
       "weight": 3.5,
-      "close": 474.5,
-      "pe": "16.00",
-      "yield": "2.68",
-      "pb": "4.00"
+      "close": 495.0,
+      "pe": "16.69",
+      "yield": "2.57",
+      "pb": "4.18"
     }
   ],
   "all_constituents": [
@@ -319,128 +326,110 @@
       "name": "長榮",
       "sector": "航運業",
       "weight": 11.2,
-      "close": 247.0,
-      "pe": "6.73",
-      "yield": "6.48",
-      "pb": "0.88"
+      "close": 243.5,
+      "pe": "6.63",
+      "yield": "6.57",
+      "pb": "0.87"
     },
     {
       "code": "2454",
       "name": "聯發科",
       "sector": "半導體業",
       "weight": 9.5,
-      "close": 3355.0,
-      "pe": "53.96",
-      "yield": "1.59",
-      "pb": "11.51"
+      "close": 3510.0,
+      "pe": "56.46",
+      "yield": "1.52",
+      "pb": "12.04"
     },
     {
       "code": "2609",
       "name": "陽明",
       "sector": "航運業",
       "weight": 6.8,
-      "close": 56.5,
-      "pe": "7.04",
-      "yield": "3.54",
-      "pb": "0.57"
+      "close": 55.7,
+      "pe": "6.95",
+      "yield": "3.59",
+      "pb": "0.56"
     },
     {
       "code": "3034",
       "name": "聯詠",
       "sector": "半導體業",
       "weight": 5.9,
-      "close": 427.0,
-      "pe": "13.15",
-      "yield": "5.39",
-      "pb": "3.47"
+      "close": 429.0,
+      "pe": "13.21",
+      "yield": "5.36",
+      "pb": "3.49"
     },
     {
       "code": "2891",
       "name": "中信金",
       "sector": "金融保險業",
       "weight": 5.4,
-      "close": 55.3,
-      "pe": "13.42",
-      "yield": "4.52",
-      "pb": "1.53"
+      "close": 54.6,
+      "pe": "13.25",
+      "yield": "4.58",
+      "pb": "1.51"
     },
     {
       "code": "2404",
       "name": "漢唐",
       "sector": "其他電子業",
       "weight": 4.8,
-      "close": 847.0,
-      "pe": "11.38",
-      "yield": "4.72",
-      "pb": "7.10"
+      "close": 862.0,
+      "pe": "11.58",
+      "yield": "4.64",
+      "pb": "7.22"
     },
     {
       "code": "2303",
       "name": "聯電",
       "sector": "半導體業",
       "weight": 4.5,
-      "close": 79.7,
-      "pe": "11.77",
-      "yield": "3.27",
-      "pb": "2.12"
+      "close": 82.6,
+      "pe": "12.20",
+      "yield": "3.16",
+      "pb": "2.20"
     },
     {
       "code": "3702",
       "name": "大聯大",
       "sector": "電子通路業",
       "weight": 4.2,
-      "close": 78.7,
-      "pe": "5.03",
-      "yield": "4.63",
-      "pb": "1.27"
+      "close": 83.2,
+      "pe": "5.32",
+      "yield": "4.38",
+      "pb": "1.34"
     },
     {
       "code": "5871",
       "name": "中租-KY",
       "sector": "其他業",
       "weight": 3.9,
-      "close": 93.9,
-      "pe": "8.62",
-      "yield": "6.39",
-      "pb": "0.93"
+      "close": 93.4,
+      "pe": "8.58",
+      "yield": "6.42",
+      "pb": "0.92"
     },
     {
       "code": "3044",
       "name": "健鼎",
       "sector": "電子零組件",
       "weight": 3.5,
-      "close": 474.5,
-      "pe": "16.00",
-      "yield": "2.68",
-      "pb": "4.00"
+      "close": 495.0,
+      "pe": "16.69",
+      "yield": "2.57",
+      "pb": "4.18"
     }
   ],
   "prices": [
-    {
-      "date": "2023-11-06",
-      "open": 20.93,
-      "high": 20.95,
-      "low": 20.83,
-      "close": 20.9,
-      "adj_close": 14.72,
-      "volume": 33131239
-    },
-    {
-      "date": "2023-11-07",
-      "open": 20.87,
-      "high": 20.93,
-      "low": 20.83,
-      "close": 20.89,
-      "adj_close": 14.71,
-      "volume": 17767880
-    },
     {
       "date": "2023-11-08",
       "open": 20.9,
       "high": 21.04,
       "low": 20.9,
       "close": 20.95,
-      "adj_close": 14.75,
+      "adj_close": 14.04,
       "volume": 25986917
     },
     {
@@ -449,7 +438,7 @@
       "high": 21.02,
       "low": 20.92,
       "close": 21.0,
-      "adj_close": 14.79,
+      "adj_close": 14.07,
       "volume": 20121982
     },
     {
@@ -458,7 +447,7 @@
       "high": 20.95,
       "low": 20.84,
       "close": 20.92,
-      "adj_close": 14.73,
+      "adj_close": 14.02,
       "volume": 26759412
     },
     {
@@ -467,7 +456,7 @@
       "high": 21.15,
       "low": 21.04,
       "close": 21.05,
-      "adj_close": 14.82,
+      "adj_close": 14.11,
       "volume": 22903186
     },
     {
@@ -476,7 +465,7 @@
       "high": 21.25,
       "low": 21.13,
       "close": 21.23,
-      "adj_close": 14.95,
+      "adj_close": 14.23,
       "volume": 37666413
     },
     {
@@ -485,7 +474,7 @@
       "high": 21.48,
       "low": 21.3,
       "close": 21.35,
-      "adj_close": 15.03,
+      "adj_close": 14.31,
       "volume": 35275871
     },
     {
@@ -494,7 +483,7 @@
       "high": 21.39,
       "low": 21.23,
       "close": 21.31,
-      "adj_close": 15.0,
+      "adj_close": 14.28,
       "volume": 27995900
     },
     {
@@ -503,7 +492,7 @@
       "high": 21.45,
       "low": 21.31,
       "close": 21.44,
-      "adj_close": 15.1,
+      "adj_close": 14.37,
       "volume": 25522295
     },
     {
@@ -512,7 +501,7 @@
       "high": 21.53,
       "low": 21.41,
       "close": 21.5,
-      "adj_close": 15.14,
+      "adj_close": 14.41,
       "volume": 32073370
     },
     {
@@ -521,7 +510,7 @@
       "high": 21.65,
       "low": 21.59,
       "close": 21.62,
-      "adj_close": 15.22,
+      "adj_close": 14.49,
       "volume": 37247467
     },
     {
@@ -530,7 +519,7 @@
       "high": 21.6,
       "low": 21.47,
       "close": 21.52,
-      "adj_close": 15.15,
+      "adj_close": 14.42,
       "volume": 45253036
     },
     {
@@ -539,7 +528,7 @@
       "high": 21.6,
       "low": 21.41,
       "close": 21.42,
-      "adj_close": 15.08,
+      "adj_close": 14.36,
       "volume": 65761623
     },
     {
@@ -548,7 +537,7 @@
       "high": 21.5,
       "low": 21.43,
       "close": 21.46,
-      "adj_close": 15.11,
+      "adj_close": 14.38,
       "volume": 27856993
     },
     {
@@ -557,7 +546,7 @@
       "high": 21.6,
       "low": 21.4,
       "close": 21.42,
-      "adj_close": 15.08,
+      "adj_close": 14.36,
       "volume": 60341457
     },
     {
@@ -566,7 +555,7 @@
       "high": 21.55,
       "low": 21.41,
       "close": 21.53,
-      "adj_close": 15.16,
+      "adj_close": 14.43,
       "volume": 31726784
     },
     {
@@ -575,7 +564,7 @@
       "high": 21.7,
       "low": 21.58,
       "close": 21.66,
-      "adj_close": 15.25,
+      "adj_close": 14.52,
       "volume": 54743186
     },
     {
@@ -584,7 +573,7 @@
       "high": 21.76,
       "low": 21.61,
       "close": 21.65,
-      "adj_close": 15.24,
+      "adj_close": 14.51,
       "volume": 45846882
     },
     {
@@ -593,7 +582,7 @@
       "high": 21.88,
       "low": 21.65,
       "close": 21.87,
-      "adj_close": 15.4,
+      "adj_close": 14.66,
       "volume": 110285011
     },
     {
@@ -602,7 +591,7 @@
       "high": 22.18,
       "low": 22.0,
       "close": 22.12,
-      "adj_close": 15.57,
+      "adj_close": 14.82,
       "volume": 115823333
     },
     {
@@ -611,7 +600,7 @@
       "high": 22.07,
       "low": 21.94,
       "close": 21.99,
-      "adj_close": 15.48,
+      "adj_close": 14.74,
       "volume": 151752524
     },
     {
@@ -620,7 +609,7 @@
       "high": 22.11,
       "low": 21.98,
       "close": 22.05,
-      "adj_close": 15.53,
+      "adj_close": 14.78,
       "volume": 79433703
     },
     {
@@ -629,7 +618,7 @@
       "high": 22.07,
       "low": 21.96,
       "close": 21.96,
-      "adj_close": 15.46,
+      "adj_close": 14.72,
       "volume": 153097441
     },
     {
@@ -638,7 +627,7 @@
       "high": 22.17,
       "low": 22.06,
       "close": 22.09,
-      "adj_close": 15.55,
+      "adj_close": 14.8,
       "volume": 94127111
     },
     {
@@ -647,7 +636,7 @@
       "high": 22.25,
       "low": 22.16,
       "close": 22.19,
-      "adj_close": 15.62,
+      "adj_close": 14.87,
       "volume": 155700491
     },
     {
@@ -656,7 +645,7 @@
       "high": 22.46,
       "low": 22.29,
       "close": 22.37,
-      "adj_close": 15.75,
+      "adj_close": 14.99,
       "volume": 175825149
     },
     {
@@ -665,7 +654,7 @@
       "high": 22.54,
       "low": 22.43,
       "close": 22.5,
-      "adj_close": 15.84,
+      "adj_close": 15.08,
       "volume": 196000704
     },
     {
@@ -674,7 +663,7 @@
       "high": 22.83,
       "low": 22.72,
       "close": 22.83,
-      "adj_close": 16.07,
+      "adj_close": 15.3,
       "volume": 199288567
     },
     {
@@ -683,7 +672,7 @@
       "high": 23.02,
       "low": 22.84,
       "close": 22.85,
-      "adj_close": 16.09,
+      "adj_close": 15.31,
       "volume": 251927545
     },
     {
@@ -692,7 +681,7 @@
       "high": 22.41,
       "low": 22.3,
       "close": 22.39,
-      "adj_close": 16.15,
+      "adj_close": 15.38,
       "volume": 188127963
     },
     {
@@ -701,7 +690,7 @@
       "high": 22.35,
       "low": 22.11,
       "close": 22.2,
-      "adj_close": 16.02,
+      "adj_close": 15.25,
       "volume": 147638721
     },
     {
@@ -710,7 +699,7 @@
       "high": 22.31,
       "low": 22.2,
       "close": 22.22,
-      "adj_close": 16.03,
+      "adj_close": 15.26,
       "volume": 91934670
     },
     {
@@ -719,7 +708,7 @@
       "high": 22.12,
       "low": 22.02,
       "close": 22.06,
-      "adj_close": 15.92,
+      "adj_close": 15.15,
       "volume": 139754510
     },
     {
@@ -728,7 +717,7 @@
       "high": 22.17,
       "low": 22.06,
       "close": 22.12,
-      "adj_close": 15.96,
+      "adj_close": 15.19,
       "volume": 63048279
     },
     {
@@ -737,7 +726,7 @@
       "high": 22.18,
       "low": 22.0,
       "close": 22.02,
-      "adj_close": 15.89,
+      "adj_close": 15.12,
       "volume": 132294718
     },
     {
@@ -746,7 +735,7 @@
       "high": 22.26,
       "low": 22.03,
       "close": 22.25,
-      "adj_close": 16.05,
+      "adj_close": 15.28,
       "volume": 61983418
     },
     {
@@ -755,7 +744,7 @@
       "high": 22.45,
       "low": 22.34,
       "close": 22.36,
-      "adj_close": 16.13,
+      "adj_close": 15.36,
       "volume": 75738963
     },
     {
@@ -764,7 +753,7 @@
       "high": 22.43,
       "low": 22.2,
       "close": 22.21,
-      "adj_close": 16.02,
+      "adj_close": 15.25,
       "volume": 95294279
     },
     {
@@ -773,7 +762,7 @@
       "high": 22.29,
       "low": 22.13,
       "close": 22.26,
-      "adj_close": 16.06,
+      "adj_close": 15.29,
       "volume": 60023156
     },
     {
@@ -782,7 +771,7 @@
       "high": 22.41,
       "low": 22.13,
       "close": 22.21,
-      "adj_close": 16.02,
+      "adj_close": 15.25,
       "volume": 84369187
     },
     {
@@ -791,7 +780,7 @@
       "high": 22.15,
       "low": 22.05,
       "close": 22.06,
-      "adj_close": 15.92,
+      "adj_close": 15.15,
       "volume": 120119801
     },
     {
@@ -800,7 +789,7 @@
       "high": 22.19,
       "low": 22.06,
       "close": 22.15,
-      "adj_close": 15.98,
+      "adj_close": 15.21,
       "volume": 51376245
     },
     {
@@ -809,7 +798,7 @@
       "high": 22.24,
       "low": 22.06,
       "close": 22.1,
-      "adj_close": 15.94,
+      "adj_close": 15.18,
       "volume": 73678558
     },
     {
@@ -818,7 +807,7 @@
       "high": 22.21,
       "low": 22.05,
       "close": 22.07,
-      "adj_close": 15.92,
+      "adj_close": 15.16,
       "volume": 75343450
     },
     {
@@ -827,7 +816,7 @@
       "high": 22.17,
       "low": 21.93,
       "close": 21.93,
-      "adj_close": 15.82,
+      "adj_close": 15.06,
       "volume": 163589695
     },
     {
@@ -836,7 +825,7 @@
       "high": 21.94,
       "low": 21.78,
       "close": 21.93,
-      "adj_close": 15.82,
+      "adj_close": 15.06,
       "volume": 82806721
     },
     {
@@ -845,7 +834,7 @@
       "high": 22.04,
       "low": 21.89,
       "close": 21.9,
-      "adj_close": 15.8,
+      "adj_close": 15.04,
       "volume": 68842393
     },
     {
@@ -854,7 +843,7 @@
       "high": 22.01,
       "low": 21.87,
       "close": 21.97,
-      "adj_close": 15.85,
+      "adj_close": 15.09,
       "volume": 48075505
     },
     {
@@ -863,7 +852,7 @@
       "high": 21.97,
       "low": 21.97,
       "close": 21.97,
-      "adj_close": 15.85,
+      "adj_close": 15.09,
       "volume": 0
     },
     {
@@ -872,7 +861,7 @@
       "high": 22.23,
       "low": 22.06,
       "close": 22.09,
-      "adj_close": 15.94,
+      "adj_close": 15.17,
       "volume": 68480064
     },
     {
@@ -881,7 +870,7 @@
       "high": 22.05,
       "low": 21.78,
       "close": 21.79,
-      "adj_close": 15.72,
+      "adj_close": 14.96,
       "volume": 176681325
     },
     {
@@ -890,7 +879,7 @@
       "high": 21.84,
       "low": 21.6,
       "close": 21.78,
-      "adj_close": 15.71,
+      "adj_close": 14.96,
       "volume": 86492073
     },
     {
@@ -899,7 +888,7 @@
       "high": 21.99,
       "low": 21.85,
       "close": 21.97,
-      "adj_close": 15.85,
+      "adj_close": 15.09,
       "volume": 42413630
     },
     {
@@ -908,7 +897,7 @@
       "high": 22.1,
       "low": 22.0,
       "close": 22.05,
-      "adj_close": 15.91,
+      "adj_close": 15.14,
       "volume": 49468325
     },
     {
@@ -917,7 +906,7 @@
       "high": 22.14,
       "low": 22.07,
       "close": 22.12,
-      "adj_close": 15.96,
+      "adj_close": 15.19,
       "volume": 35658249
     },
     {
@@ -926,7 +915,7 @@
       "high": 22.25,
       "low": 22.17,
       "close": 22.21,
-      "adj_close": 16.02,
+      "adj_close": 15.25,
       "volume": 37353019
     },
     {
@@ -935,7 +924,7 @@
       "high": 22.3,
       "low": 22.22,
       "close": 22.29,
-      "adj_close": 16.08,
+      "adj_close": 15.31,
       "volume": 50032788
     },
     {
@@ -944,7 +933,7 @@
       "high": 22.29,
       "low": 22.08,
       "close": 22.1,
-      "adj_close": 15.94,
+      "adj_close": 15.18,
       "volume": 64694841
     },
     {
@@ -953,7 +942,7 @@
       "high": 22.26,
       "low": 22.05,
       "close": 22.25,
-      "adj_close": 16.05,
+      "adj_close": 15.28,
       "volume": 36074763
     },
     {
@@ -962,7 +951,7 @@
       "high": 22.29,
       "low": 22.21,
       "close": 22.25,
-      "adj_close": 16.05,
+      "adj_close": 15.28,
       "volume": 33418441
     },
     {
@@ -971,7 +960,7 @@
       "high": 22.25,
       "low": 22.15,
       "close": 22.22,
-      "adj_close": 16.03,
+      "adj_close": 15.26,
       "volume": 32292783
     },
     {
@@ -980,7 +969,7 @@
       "high": 22.28,
       "low": 22.2,
       "close": 22.23,
-      "adj_close": 16.04,
+      "adj_close": 15.27,
       "volume": 29518151
     },
     {
@@ -989,7 +978,7 @@
       "high": 22.32,
       "low": 22.22,
       "close": 22.23,
-      "adj_close": 16.04,
+      "adj_close": 15.27,
       "volume": 46524898
     },
     {
@@ -998,7 +987,7 @@
       "high": 22.23,
       "low": 22.08,
       "close": 22.21,
-      "adj_close": 16.02,
+      "adj_close": 15.25,
       "volume": 59631880
     },
     {
@@ -1007,7 +996,7 @@
       "high": 22.42,
       "low": 22.28,
       "close": 22.41,
-      "adj_close": 16.17,
+      "adj_close": 15.39,
       "volume": 79783651
     },
     {
@@ -1016,7 +1005,7 @@
       "high": 22.6,
       "low": 22.45,
       "close": 22.54,
-      "adj_close": 16.26,
+      "adj_close": 15.48,
       "volume": 73168307
     },
     {
@@ -1025,7 +1014,7 @@
       "high": 22.64,
       "low": 22.54,
       "close": 22.61,
-      "adj_close": 16.31,
+      "adj_close": 15.53,
       "volume": 71619298
     },
     {
@@ -1034,7 +1023,7 @@
       "high": 23.03,
       "low": 22.67,
       "close": 22.97,
-      "adj_close": 16.57,
+      "adj_close": 15.77,
       "volume": 113434010
     },
     {
@@ -1043,7 +1032,7 @@
       "high": 23.17,
       "low": 22.96,
       "close": 23.06,
-      "adj_close": 16.64,
+      "adj_close": 15.84,
       "volume": 80358212
     },
     {
@@ -1052,7 +1041,7 @@
       "high": 23.64,
       "low": 23.19,
       "close": 23.62,
-      "adj_close": 17.04,
+      "adj_close": 16.22,
       "volume": 99044663
     },
     {
@@ -1061,7 +1050,7 @@
       "high": 23.97,
       "low": 23.63,
       "close": 23.63,
-      "adj_close": 17.05,
+      "adj_close": 16.23,
       "volume": 134230509
     },
     {
@@ -1070,7 +1059,7 @@
       "high": 23.85,
       "low": 23.63,
       "close": 23.83,
-      "adj_close": 17.19,
+      "adj_close": 16.36,
       "volume": 86561689
     },
     {
@@ -1079,7 +1068,7 @@
       "high": 24.17,
       "low": 23.66,
       "close": 23.9,
-      "adj_close": 17.24,
+      "adj_close": 16.41,
       "volume": 154809740
     },
     {
@@ -1088,7 +1077,7 @@
       "high": 24.1,
       "low": 23.88,
       "close": 24.03,
-      "adj_close": 17.34,
+      "adj_close": 16.5,
       "volume": 104947092
     },
     {
@@ -1097,7 +1086,7 @@
       "high": 24.44,
       "low": 24.2,
       "close": 24.25,
-      "adj_close": 17.5,
+      "adj_close": 16.65,
       "volume": 300428794
     },
     {
@@ -1106,7 +1095,7 @@
       "high": 24.63,
       "low": 24.27,
       "close": 24.61,
-      "adj_close": 17.76,
+      "adj_close": 16.9,
       "volume": 175840228
     },
     {
@@ -1115,7 +1104,7 @@
       "high": 24.87,
       "low": 24.59,
       "close": 24.85,
-      "adj_close": 17.93,
+      "adj_close": 17.07,
       "volume": 178496884
     },
     {
@@ -1124,7 +1113,7 @@
       "high": 25.37,
       "low": 24.75,
       "close": 25.22,
-      "adj_close": 18.2,
+      "adj_close": 17.32,
       "volume": 223137197
     },
     {
@@ -1133,7 +1122,7 @@
       "high": 25.87,
       "low": 25.41,
       "close": 25.86,
-      "adj_close": 18.66,
+      "adj_close": 17.76,
       "volume": 251228512
     },
     {
@@ -1142,7 +1131,7 @@
       "high": 26.59,
       "low": 25.61,
       "close": 25.95,
-      "adj_close": 18.72,
+      "adj_close": 17.82,
       "volume": 432015699
     },
     {
@@ -1151,7 +1140,7 @@
       "high": 26.14,
       "low": 25.61,
       "close": 25.81,
-      "adj_close": 18.62,
+      "adj_close": 17.72,
       "volume": 280765912
     },
     {
@@ -1160,7 +1149,7 @@
       "high": 26.38,
       "low": 25.81,
       "close": 26.38,
-      "adj_close": 19.03,
+      "adj_close": 18.12,
       "volume": 183019580
     },
     {
@@ -1169,7 +1158,7 @@
       "high": 26.97,
       "low": 26.62,
       "close": 26.92,
-      "adj_close": 19.42,
+      "adj_close": 18.49,
       "volume": 347339749
     },
     {
@@ -1178,7 +1167,7 @@
       "high": 27.01,
       "low": 26.0,
       "close": 26.09,
-      "adj_close": 18.82,
+      "adj_close": 17.92,
       "volume": 507876648
     },
     {
@@ -1187,7 +1176,7 @@
       "high": 26.02,
       "low": 25.64,
       "close": 25.83,
-      "adj_close": 18.64,
+      "adj_close": 17.74,
       "volume": 393649240
     },
     {
@@ -1196,7 +1185,7 @@
       "high": 25.47,
       "low": 25.15,
       "close": 25.46,
-      "adj_close": 18.85,
+      "adj_close": 17.94,
       "volume": 257562335
     },
     {
@@ -1205,7 +1194,7 @@
       "high": 26.25,
       "low": 25.4,
       "close": 26.16,
-      "adj_close": 19.37,
+      "adj_close": 18.44,
       "volume": 256184014
     },
     {
@@ -1214,7 +1203,7 @@
       "high": 27.01,
       "low": 26.09,
       "close": 26.13,
-      "adj_close": 19.35,
+      "adj_close": 18.41,
       "volume": 474834819
     },
     {
@@ -1223,7 +1212,7 @@
       "high": 26.59,
       "low": 25.9,
       "close": 25.96,
-      "adj_close": 19.22,
+      "adj_close": 18.29,
       "volume": 242173778
     },
     {
@@ -1232,7 +1221,7 @@
       "high": 25.99,
       "low": 25.3,
       "close": 25.4,
-      "adj_close": 18.81,
+      "adj_close": 17.9,
       "volume": 307454796
     },
     {
@@ -1241,7 +1230,7 @@
       "high": 25.61,
       "low": 25.2,
       "close": 25.3,
-      "adj_close": 18.73,
+      "adj_close": 17.83,
       "volume": 158034591
     },
     {
@@ -1250,7 +1239,7 @@
       "high": 25.48,
       "low": 24.6,
       "close": 24.99,
-      "adj_close": 18.5,
+      "adj_close": 17.61,
       "volume": 316055473
     },
     {
@@ -1259,7 +1248,7 @@
       "high": 25.64,
       "low": 24.92,
       "close": 25.51,
-      "adj_close": 18.89,
+      "adj_close": 17.98,
       "volume": 171934859
     },
     {
@@ -1268,7 +1257,7 @@
       "high": 25.78,
       "low": 25.22,
       "close": 25.32,
-      "adj_close": 18.75,
+      "adj_close": 17.84,
       "volume": 255816034
     },
     {
@@ -1277,7 +1266,7 @@
       "high": 25.45,
       "low": 25.05,
       "close": 25.35,
-      "adj_close": 18.77,
+      "adj_close": 17.86,
       "volume": 118607000
     },
     {
@@ -1286,7 +1275,7 @@
       "high": 25.38,
       "low": 25.02,
       "close": 25.04,
-      "adj_close": 18.54,
+      "adj_close": 17.65,
       "volume": 119599866
     },
     {
@@ -1295,7 +1284,7 @@
       "high": 25.23,
       "low": 25.04,
       "close": 25.21,
-      "adj_close": 18.67,
+      "adj_close": 17.77,
       "volume": 72892152
     },
     {
@@ -1304,7 +1293,7 @@
       "high": 25.33,
       "low": 25.02,
       "close": 25.19,
-      "adj_close": 18.65,
+      "adj_close": 17.75,
       "volume": 58747244
     },
     {
@@ -1313,7 +1302,7 @@
       "high": 25.26,
       "low": 25.02,
       "close": 25.17,
-      "adj_close": 18.64,
+      "adj_close": 17.74,
       "volume": 83821508
     },
     {
@@ -1322,7 +1311,7 @@
       "high": 25.24,
       "low": 25.12,
       "close": 25.2,
-      "adj_close": 18.66,
+      "adj_close": 17.76,
       "volume": 48764743
     },
     {
@@ -1331,7 +1320,7 @@
       "high": 25.45,
       "low": 25.2,
       "close": 25.3,
-      "adj_close": 18.73,
+      "adj_close": 17.83,
       "volume": 56673351
     },
     {
@@ -1340,7 +1329,7 @@
       "high": 25.31,
       "low": 25.1,
       "close": 25.25,
-      "adj_close": 18.69,
+      "adj_close": 17.79,
       "volume": 42073378
     },
     {
@@ -1349,7 +1338,7 @@
       "high": 25.41,
       "low": 25.26,
       "close": 25.35,
-      "adj_close": 18.77,
+      "adj_close": 17.86,
       "volume": 42541009
     },
     {
@@ -1358,7 +1347,7 @@
       "high": 25.3,
       "low": 25.11,
       "close": 25.22,
-      "adj_close": 18.67,
+      "adj_close": 17.77,
       "volume": 63210065
     },
     {
@@ -1367,7 +1356,7 @@
       "high": 25.05,
       "low": 24.5,
       "close": 24.54,
-      "adj_close": 18.17,
+      "adj_close": 17.29,
       "volume": 264431750
     },
     {
@@ -1376,7 +1365,7 @@
       "high": 24.84,
       "low": 24.54,
       "close": 24.8,
-      "adj_close": 18.36,
+      "adj_close": 17.48,
       "volume": 60190063
     },
     {
@@ -1385,7 +1374,7 @@
       "high": 24.8,
       "low": 24.58,
       "close": 24.73,
-      "adj_close": 18.31,
+      "adj_close": 17.43,
       "volume": 51021650
     },
     {
@@ -1394,7 +1383,7 @@
       "high": 24.55,
       "low": 23.8,
       "close": 24.15,
-      "adj_close": 17.88,
+      "adj_close": 17.02,
       "volume": 205348275
     },
     {
@@ -1403,7 +1392,7 @@
       "high": 24.15,
       "low": 23.66,
       "close": 23.67,
-      "adj_close": 17.52,
+      "adj_close": 16.68,
       "volume": 136226602
     },
     {
@@ -1412,7 +1401,7 @@
       "high": 23.99,
       "low": 23.67,
       "close": 23.74,
-      "adj_close": 17.58,
+      "adj_close": 16.73,
       "volume": 60610326
     },
     {
@@ -1421,7 +1410,7 @@
       "high": 24.51,
       "low": 23.98,
       "close": 24.46,
-      "adj_close": 18.11,
+      "adj_close": 17.24,
       "volume": 56017187
     },
     {
@@ -1430,7 +1419,7 @@
       "high": 24.45,
       "low": 24.26,
       "close": 24.28,
-      "adj_close": 17.98,
+      "adj_close": 17.11,
       "volume": 45227647
     },
     {
@@ -1439,7 +1428,7 @@
       "high": 24.5,
       "low": 24.35,
       "close": 24.45,
-      "adj_close": 18.1,
+      "adj_close": 17.23,
       "volume": 38958321
     },
     {
@@ -1448,7 +1437,7 @@
       "high": 24.89,
       "low": 24.7,
       "close": 24.82,
-      "adj_close": 18.38,
+      "adj_close": 17.49,
       "volume": 51723501
     },
     {
@@ -1457,7 +1446,7 @@
       "high": 24.87,
       "low": 24.69,
       "close": 24.72,
-      "adj_close": 18.3,
+      "adj_close": 17.42,
       "volume": 45467145
     },
     {
@@ -1466,7 +1455,7 @@
       "high": 24.7,
       "low": 24.53,
       "close": 24.57,
-      "adj_close": 18.19,
+      "adj_close": 17.32,
       "volume": 52638921
     },
     {
@@ -1475,7 +1464,7 @@
       "high": 24.86,
       "low": 24.57,
       "close": 24.57,
-      "adj_close": 18.19,
+      "adj_close": 17.32,
       "volume": 37677227
     },
     {
@@ -1484,7 +1473,7 @@
       "high": 24.85,
       "low": 24.7,
       "close": 24.73,
-      "adj_close": 18.31,
+      "adj_close": 17.43,
       "volume": 42124520
     },
     {
@@ -1493,7 +1482,7 @@
       "high": 24.89,
       "low": 24.68,
       "close": 24.77,
-      "adj_close": 18.34,
+      "adj_close": 17.46,
       "volume": 35896691
     },
     {
@@ -1502,7 +1491,7 @@
       "high": 24.8,
       "low": 24.62,
       "close": 24.73,
-      "adj_close": 18.31,
+      "adj_close": 17.43,
       "volume": 34952006
     },
     {
@@ -1511,7 +1500,7 @@
       "high": 24.86,
       "low": 24.73,
       "close": 24.74,
-      "adj_close": 18.32,
+      "adj_close": 17.44,
       "volume": 40191587
     },
     {
@@ -1520,7 +1509,7 @@
       "high": 24.9,
       "low": 24.74,
       "close": 24.8,
-      "adj_close": 18.36,
+      "adj_close": 17.48,
       "volume": 42706447
     },
     {
@@ -1529,7 +1518,7 @@
       "high": 25.16,
       "low": 24.82,
       "close": 24.88,
-      "adj_close": 18.42,
+      "adj_close": 17.53,
       "volume": 56212775
     },
     {
@@ -1538,7 +1527,7 @@
       "high": 25.16,
       "low": 24.9,
       "close": 25.05,
-      "adj_close": 18.55,
+      "adj_close": 17.65,
       "volume": 76169807
     },
     {
@@ -1547,7 +1536,7 @@
       "high": 25.1,
       "low": 24.9,
       "close": 24.92,
-      "adj_close": 18.45,
+      "adj_close": 17.56,
       "volume": 77350950
     },
     {
@@ -1556,7 +1545,7 @@
       "high": 25.28,
       "low": 25.03,
       "close": 25.28,
-      "adj_close": 18.72,
+      "adj_close": 17.82,
       "volume": 81886945
     },
     {
@@ -1565,7 +1554,7 @@
       "high": 25.35,
       "low": 25.12,
       "close": 25.2,
-      "adj_close": 18.66,
+      "adj_close": 17.76,
       "volume": 48557151
     },
     {
@@ -1574,7 +1563,7 @@
       "high": 25.42,
       "low": 25.13,
       "close": 25.34,
-      "adj_close": 18.76,
+      "adj_close": 17.86,
       "volume": 73975014
     },
     {
@@ -1583,7 +1572,7 @@
       "high": 25.38,
       "low": 25.21,
       "close": 25.25,
-      "adj_close": 18.69,
+      "adj_close": 17.79,
       "volume": 44943743
     },
     {
@@ -1592,7 +1581,7 @@
       "high": 25.49,
       "low": 25.29,
       "close": 25.47,
-      "adj_close": 18.86,
+      "adj_close": 17.95,
       "volume": 53103765
     },
     {
@@ -1601,7 +1590,7 @@
       "high": 25.59,
       "low": 25.35,
       "close": 25.49,
-      "adj_close": 18.87,
+      "adj_close": 17.96,
       "volume": 65986494
     },
     {
@@ -1610,7 +1599,7 @@
       "high": 25.59,
       "low": 25.33,
       "close": 25.54,
-      "adj_close": 18.91,
+      "adj_close": 18.0,
       "volume": 50416858
     },
     {
@@ -1619,7 +1608,7 @@
       "high": 26.03,
       "low": 25.68,
       "close": 25.9,
-      "adj_close": 19.18,
+      "adj_close": 18.25,
       "volume": 86652765
     },
     {
@@ -1628,7 +1617,7 @@
       "high": 26.05,
       "low": 25.89,
       "close": 25.94,
-      "adj_close": 19.21,
+      "adj_close": 18.28,
       "volume": 54419813
     },
     {
@@ -1637,7 +1626,7 @@
       "high": 26.09,
       "low": 25.91,
       "close": 25.94,
-      "adj_close": 19.21,
+      "adj_close": 18.28,
       "volume": 77424724
     },
     {
@@ -1646,7 +1635,7 @@
       "high": 25.95,
       "low": 25.7,
       "close": 25.93,
-      "adj_close": 19.2,
+      "adj_close": 18.27,
       "volume": 71571236
     },
     {
@@ -1655,7 +1644,7 @@
       "high": 26.06,
       "low": 25.74,
       "close": 25.74,
-      "adj_close": 19.06,
+      "adj_close": 18.14,
       "volume": 110512985
     },
     {
@@ -1664,7 +1653,7 @@
       "high": 26.04,
       "low": 25.79,
       "close": 25.83,
-      "adj_close": 19.12,
+      "adj_close": 18.2,
       "volume": 122005884
     },
     {
@@ -1673,7 +1662,7 @@
       "high": 25.86,
       "low": 25.7,
       "close": 25.73,
-      "adj_close": 19.05,
+      "adj_close": 18.13,
       "volume": 122809038
     },
     {
@@ -1682,7 +1671,7 @@
       "high": 25.9,
       "low": 25.73,
       "close": 25.83,
-      "adj_close": 19.12,
+      "adj_close": 18.2,
       "volume": 59155271
     },
     {
@@ -1691,7 +1680,7 @@
       "high": 26.05,
       "low": 25.85,
       "close": 26.0,
-      "adj_close": 19.25,
+      "adj_close": 18.32,
       "volume": 94719678
     },
     {
@@ -1700,7 +1689,7 @@
       "high": 26.15,
       "low": 26.0,
       "close": 26.13,
-      "adj_close": 19.35,
+      "adj_close": 18.41,
       "volume": 60534796
     },
     {
@@ -1709,7 +1698,7 @@
       "high": 26.25,
       "low": 25.96,
       "close": 25.98,
-      "adj_close": 19.24,
+      "adj_close": 18.31,
       "volume": 109765640
     },
     {
@@ -1718,7 +1707,7 @@
       "high": 26.01,
       "low": 25.88,
       "close": 26.01,
-      "adj_close": 19.26,
+      "adj_close": 18.33,
       "volume": 80675790
     },
     {
@@ -1727,7 +1716,7 @@
       "high": 26.44,
       "low": 26.17,
       "close": 26.23,
-      "adj_close": 19.42,
+      "adj_close": 18.49,
       "volume": 97418475
     },
     {
@@ -1736,7 +1725,7 @@
       "high": 26.27,
       "low": 26.2,
       "close": 26.27,
-      "adj_close": 19.45,
+      "adj_close": 18.51,
       "volume": 77980354
     },
     {
@@ -1745,7 +1734,7 @@
       "high": 26.45,
       "low": 26.25,
       "close": 26.4,
-      "adj_close": 19.55,
+      "adj_close": 18.6,
       "volume": 86077588
     },
     {
@@ -1754,7 +1743,7 @@
       "high": 26.7,
       "low": 26.47,
       "close": 26.7,
-      "adj_close": 19.77,
+      "adj_close": 18.82,
       "volume": 90573083
     },
     {
@@ -1763,7 +1752,7 @@
       "high": 27.0,
       "low": 26.84,
       "close": 26.98,
-      "adj_close": 19.98,
+      "adj_close": 19.01,
       "volume": 163023439
     },
     {
@@ -1772,7 +1761,7 @@
       "high": 27.09,
       "low": 27.01,
       "close": 27.08,
-      "adj_close": 20.05,
+      "adj_close": 19.08,
       "volume": 142123652
     },
     {
@@ -1781,7 +1770,7 @@
       "high": 27.0,
       "low": 26.82,
       "close": 26.94,
-      "adj_close": 19.95,
+      "adj_close": 18.99,
       "volume": 229159250
     },
     {
@@ -1790,7 +1779,7 @@
       "high": 26.2,
       "low": 25.88,
       "close": 25.9,
-      "adj_close": 19.69,
+      "adj_close": 18.74,
       "volume": 244411891
     },
     {
@@ -1799,7 +1788,7 @@
       "high": 25.87,
       "low": 25.56,
       "close": 25.72,
-      "adj_close": 19.55,
+      "adj_close": 18.61,
       "volume": 133187648
     },
     {
@@ -1808,7 +1797,7 @@
       "high": 25.95,
       "low": 25.76,
       "close": 25.89,
-      "adj_close": 19.68,
+      "adj_close": 18.73,
       "volume": 85650271
     },
     {
@@ -1817,7 +1806,7 @@
       "high": 25.93,
       "low": 25.67,
       "close": 25.8,
-      "adj_close": 19.61,
+      "adj_close": 18.67,
       "volume": 61575585
     },
     {
@@ -1826,7 +1815,7 @@
       "high": 25.95,
       "low": 25.8,
       "close": 25.85,
-      "adj_close": 19.65,
+      "adj_close": 18.7,
       "volume": 59705518
     },
     {
@@ -1835,7 +1824,7 @@
       "high": 26.27,
       "low": 25.86,
       "close": 26.14,
-      "adj_close": 19.87,
+      "adj_close": 18.91,
       "volume": 103769099
     },
     {
@@ -1844,7 +1833,7 @@
       "high": 26.21,
       "low": 25.92,
       "close": 26.0,
-      "adj_close": 19.76,
+      "adj_close": 18.81,
       "volume": 73357541
     },
     {
@@ -1853,7 +1842,7 @@
       "high": 26.17,
       "low": 26.0,
       "close": 26.02,
-      "adj_close": 19.78,
+      "adj_close": 18.83,
       "volume": 36267672
     },
     {
@@ -1862,7 +1851,7 @@
       "high": 26.17,
       "low": 26.02,
       "close": 26.03,
-      "adj_close": 19.79,
+      "adj_close": 18.83,
       "volume": 59481927
     },
     {
@@ -1871,7 +1860,7 @@
       "high": 26.14,
       "low": 26.03,
       "close": 26.04,
-      "adj_close": 19.79,
+      "adj_close": 18.84,
       "volume": 43704329
     },
     {
@@ -1880,7 +1869,7 @@
       "high": 26.11,
       "low": 25.86,
       "close": 26.03,
-      "adj_close": 19.79,
+      "adj_close": 18.83,
       "volume": 84953437
     },
     {
@@ -1889,7 +1878,7 @@
       "high": 26.23,
       "low": 25.95,
       "close": 26.06,
-      "adj_close": 19.81,
+      "adj_close": 18.86,
       "volume": 74282539
     },
     {
@@ -1898,7 +1887,7 @@
       "high": 26.14,
       "low": 26.01,
       "close": 26.06,
-      "adj_close": 19.81,
+      "adj_close": 18.86,
       "volume": 39711913
     },
     {
@@ -1907,7 +1896,7 @@
       "high": 26.2,
       "low": 26.05,
       "close": 26.05,
-      "adj_close": 19.8,
+      "adj_close": 18.85,
       "volume": 62722212
     },
     {
@@ -1916,7 +1905,7 @@
       "high": 25.98,
       "low": 25.75,
       "close": 25.79,
-      "adj_close": 19.6,
+      "adj_close": 18.66,
       "volume": 154530931
     },
     {
@@ -1925,7 +1914,7 @@
       "high": 25.9,
       "low": 25.74,
       "close": 25.78,
-      "adj_close": 19.6,
+      "adj_close": 18.65,
       "volume": 65436211
     },
     {
@@ -1934,7 +1923,7 @@
       "high": 25.86,
       "low": 25.7,
       "close": 25.7,
-      "adj_close": 19.54,
+      "adj_close": 18.59,
       "volume": 85778048
     },
     {
@@ -1943,7 +1932,7 @@
       "high": 25.77,
       "low": 25.59,
       "close": 25.6,
-      "adj_close": 19.46,
+      "adj_close": 18.52,
       "volume": 97174439
     },
     {
@@ -1952,7 +1941,7 @@
       "high": 25.44,
       "low": 25.15,
       "close": 25.39,
-      "adj_close": 19.3,
+      "adj_close": 18.37,
       "volume": 157352214
     },
     {
@@ -1961,7 +1950,7 @@
       "high": 25.3,
       "low": 24.98,
       "close": 25.0,
-      "adj_close": 19.0,
+      "adj_close": 18.09,
       "volume": 165235981
     },
     {
@@ -1970,7 +1959,7 @@
       "high": 24.97,
       "low": 24.2,
       "close": 24.44,
-      "adj_close": 18.58,
+      "adj_close": 17.68,
       "volume": 224354199
     },
     {
@@ -1979,7 +1968,7 @@
       "high": 24.8,
       "low": 24.66,
       "close": 24.78,
-      "adj_close": 18.84,
+      "adj_close": 17.93,
       "volume": 89699232
     },
     {
@@ -1988,7 +1977,7 @@
       "high": 24.48,
       "low": 24.01,
       "close": 24.48,
-      "adj_close": 18.61,
+      "adj_close": 17.71,
       "volume": 133073553
     },
     {
@@ -1997,7 +1986,7 @@
       "high": 24.85,
       "low": 24.28,
       "close": 24.3,
-      "adj_close": 18.47,
+      "adj_close": 17.58,
       "volume": 81333440
     },
     {
@@ -2006,7 +1995,7 @@
       "high": 24.38,
       "low": 24.0,
       "close": 24.37,
-      "adj_close": 18.52,
+      "adj_close": 17.63,
       "volume": 79226542
     },
     {
@@ -2015,7 +2004,7 @@
       "high": 24.4,
       "low": 24.13,
       "close": 24.36,
-      "adj_close": 18.52,
+      "adj_close": 17.63,
       "volume": 54729268
     },
     {
@@ -2024,7 +2013,7 @@
       "high": 24.78,
       "low": 24.53,
       "close": 24.64,
-      "adj_close": 18.73,
+      "adj_close": 17.83,
       "volume": 49496386
     },
     {
@@ -2033,7 +2022,7 @@
       "high": 24.3,
       "low": 24.0,
       "close": 24.05,
-      "adj_close": 18.28,
+      "adj_close": 17.4,
       "volume": 165524050
     },
     {
@@ -2042,7 +2031,7 @@
       "high": 23.55,
       "low": 22.1,
       "close": 22.26,
-      "adj_close": 16.92,
+      "adj_close": 16.11,
       "volume": 273121837
     },
     {
@@ -2051,7 +2040,7 @@
       "high": 23.15,
       "low": 22.1,
       "close": 22.83,
-      "adj_close": 17.35,
+      "adj_close": 16.52,
       "volume": 150425598
     },
     {
@@ -2060,7 +2049,7 @@
       "high": 23.63,
       "low": 22.84,
       "close": 23.57,
-      "adj_close": 17.92,
+      "adj_close": 17.05,
       "volume": 68437072
     },
     {
@@ -2069,7 +2058,7 @@
       "high": 23.49,
       "low": 23.14,
       "close": 23.27,
-      "adj_close": 17.69,
+      "adj_close": 16.84,
       "volume": 50660484
     },
     {
@@ -2078,7 +2067,7 @@
       "high": 23.9,
       "low": 23.64,
       "close": 23.67,
-      "adj_close": 17.99,
+      "adj_close": 17.13,
       "volume": 44483567
     },
     {
@@ -2087,7 +2076,7 @@
       "high": 24.2,
       "low": 23.82,
       "close": 24.13,
-      "adj_close": 18.34,
+      "adj_close": 17.46,
       "volume": 40149522
     },
     {
@@ -2096,7 +2085,7 @@
       "high": 24.3,
       "low": 24.09,
       "close": 24.1,
-      "adj_close": 18.32,
+      "adj_close": 17.44,
       "volume": 34040151
     },
     {
@@ -2105,7 +2094,7 @@
       "high": 24.47,
       "low": 24.31,
       "close": 24.42,
-      "adj_close": 18.56,
+      "adj_close": 17.67,
       "volume": 41046389
     },
     {
@@ -2114,7 +2103,7 @@
       "high": 24.52,
       "low": 24.3,
       "close": 24.34,
-      "adj_close": 18.5,
+      "adj_close": 17.61,
       "volume": 26770451
     },
     {
@@ -2123,7 +2112,7 @@
       "high": 24.81,
       "low": 24.64,
       "close": 24.7,
-      "adj_close": 18.78,
+      "adj_close": 17.87,
       "volume": 33648842
     },
     {
@@ -2132,7 +2121,7 @@
       "high": 25.0,
       "low": 24.72,
       "close": 24.94,
-      "adj_close": 18.96,
+      "adj_close": 18.04,
       "volume": 32782957
     },
     {
@@ -2141,7 +2130,7 @@
       "high": 25.18,
       "low": 24.97,
       "close": 24.98,
-      "adj_close": 18.99,
+      "adj_close": 18.07,
       "volume": 44793594
     },
     {
@@ -2150,7 +2139,7 @@
       "high": 24.96,
       "low": 24.68,
       "close": 24.72,
-      "adj_close": 18.79,
+      "adj_close": 17.89,
       "volume": 72328383
     },
     {
@@ -2159,7 +2148,7 @@
       "high": 24.84,
       "low": 24.7,
       "close": 24.72,
-      "adj_close": 18.79,
+      "adj_close": 17.89,
       "volume": 35072158
     },
     {
@@ -2168,7 +2157,7 @@
       "high": 24.74,
       "low": 24.48,
       "close": 24.7,
-      "adj_close": 18.78,
+      "adj_close": 17.87,
       "volume": 44922322
     },
     {
@@ -2177,7 +2166,7 @@
       "high": 24.95,
       "low": 24.69,
       "close": 24.73,
-      "adj_close": 18.8,
+      "adj_close": 17.89,
       "volume": 47631798
     },
     {
@@ -2186,7 +2175,7 @@
       "high": 24.68,
       "low": 24.51,
       "close": 24.58,
-      "adj_close": 18.68,
+      "adj_close": 17.78,
       "volume": 52056116
     },
     {
@@ -2195,7 +2184,7 @@
       "high": 24.7,
       "low": 24.52,
       "close": 24.65,
-      "adj_close": 18.74,
+      "adj_close": 17.84,
       "volume": 35286944
     },
     {
@@ -2204,7 +2193,7 @@
       "high": 24.84,
       "low": 24.47,
       "close": 24.8,
-      "adj_close": 18.85,
+      "adj_close": 17.94,
       "volume": 47104484
     },
     {
@@ -2213,7 +2202,7 @@
       "high": 25.0,
       "low": 24.88,
       "close": 24.9,
-      "adj_close": 18.93,
+      "adj_close": 18.02,
       "volume": 48039286
     },
     {
@@ -2222,7 +2211,7 @@
       "high": 25.1,
       "low": 24.81,
       "close": 24.83,
-      "adj_close": 18.87,
+      "adj_close": 17.97,
       "volume": 59366798
     },
     {
@@ -2231,7 +2220,7 @@
       "high": 25.02,
       "low": 24.83,
       "close": 24.86,
-      "adj_close": 18.9,
+      "adj_close": 17.99,
       "volume": 147112800
     },
     {
@@ -2240,7 +2229,7 @@
       "high": 24.45,
       "low": 23.7,
       "close": 24.23,
-      "adj_close": 18.42,
+      "adj_close": 17.53,
       "volume": 255305056
     },
     {
@@ -2249,7 +2238,7 @@
       "high": 24.42,
       "low": 24.05,
       "close": 24.09,
-      "adj_close": 18.31,
+      "adj_close": 17.43,
       "volume": 130722834
     },
     {
@@ -2258,7 +2247,7 @@
       "high": 24.29,
       "low": 23.97,
       "close": 24.2,
-      "adj_close": 18.4,
+      "adj_close": 17.51,
       "volume": 72332284
     },
     {
@@ -2267,7 +2256,7 @@
       "high": 24.04,
       "low": 23.69,
       "close": 23.92,
-      "adj_close": 18.18,
+      "adj_close": 17.31,
       "volume": 161558957
     },
     {
@@ -2276,7 +2265,7 @@
       "high": 24.13,
       "low": 23.7,
       "close": 23.78,
-      "adj_close": 18.08,
+      "adj_close": 17.21,
       "volume": 118497356
     },
     {
@@ -2285,7 +2274,7 @@
       "high": 23.93,
       "low": 23.73,
       "close": 23.85,
-      "adj_close": 18.13,
+      "adj_close": 17.26,
       "volume": 52043347
     },
     {
@@ -2294,7 +2283,7 @@
       "high": 24.34,
       "low": 24.04,
       "close": 24.05,
-      "adj_close": 18.28,
+      "adj_close": 17.4,
       "volume": 56217309
     },
     {
@@ -2303,7 +2292,7 @@
       "high": 24.16,
       "low": 24.0,
       "close": 24.03,
-      "adj_close": 18.27,
+      "adj_close": 17.39,
       "volume": 64048693
     },
     {
@@ -2312,7 +2301,7 @@
       "high": 24.11,
       "low": 24.02,
       "close": 24.09,
-      "adj_close": 18.31,
+      "adj_close": 17.43,
       "volume": 75156827
     },
     {
@@ -2321,7 +2310,7 @@
       "high": 24.23,
       "low": 24.02,
       "close": 24.02,
-      "adj_close": 18.26,
+      "adj_close": 17.38,
       "volume": 128766596
     },
     {
@@ -2330,7 +2319,7 @@
       "high": 24.18,
       "low": 24.0,
       "close": 24.13,
-      "adj_close": 18.34,
+      "adj_close": 17.46,
       "volume": 109733900
     },
     {
@@ -2339,7 +2328,7 @@
       "high": 24.38,
       "low": 24.16,
       "close": 24.18,
-      "adj_close": 18.38,
+      "adj_close": 17.5,
       "volume": 184987279
     },
     {
@@ -2348,7 +2337,7 @@
       "high": 23.68,
       "low": 23.5,
       "close": 23.61,
-      "adj_close": 18.5,
+      "adj_close": 17.61,
       "volume": 131288764
     },
     {
@@ -2357,7 +2346,7 @@
       "high": 23.75,
       "low": 23.58,
       "close": 23.74,
-      "adj_close": 18.6,
+      "adj_close": 17.7,
       "volume": 53883391
     },
     {
@@ -2366,7 +2355,7 @@
       "high": 23.99,
       "low": 23.87,
       "close": 23.95,
-      "adj_close": 18.76,
+      "adj_close": 17.86,
       "volume": 47080180
     },
     {
@@ -2375,7 +2364,7 @@
       "high": 24.17,
       "low": 24.0,
       "close": 24.03,
-      "adj_close": 18.83,
+      "adj_close": 17.92,
       "volume": 61960929
     },
     {
@@ -2384,7 +2373,7 @@
       "high": 24.19,
       "low": 24.02,
       "close": 24.03,
-      "adj_close": 18.83,
+      "adj_close": 17.92,
       "volume": 47205099
     },
     {
@@ -2393,7 +2382,7 @@
       "high": 24.01,
       "low": 23.68,
       "close": 23.68,
-      "adj_close": 18.55,
+      "adj_close": 17.66,
       "volume": 137830611
     },
     {
@@ -2402,7 +2391,7 @@
       "high": 23.76,
       "low": 23.66,
       "close": 23.67,
-      "adj_close": 18.54,
+      "adj_close": 17.65,
       "volume": 46544737
     },
     {
@@ -2411,7 +2400,7 @@
       "high": 23.58,
       "low": 23.29,
       "close": 23.34,
-      "adj_close": 18.29,
+      "adj_close": 17.41,
       "volume": 161395633
     },
     {
@@ -2420,7 +2409,7 @@
       "high": 23.5,
       "low": 23.32,
       "close": 23.35,
-      "adj_close": 18.29,
+      "adj_close": 17.41,
       "volume": 81090099
     },
     {
@@ -2429,7 +2418,7 @@
       "high": 23.32,
       "low": 23.16,
       "close": 23.23,
-      "adj_close": 18.2,
+      "adj_close": 17.32,
       "volume": 86562580
     },
     {
@@ -2438,7 +2427,7 @@
       "high": 23.43,
       "low": 23.22,
       "close": 23.25,
-      "adj_close": 18.22,
+      "adj_close": 17.34,
       "volume": 44977107
     },
     {
@@ -2447,7 +2436,7 @@
       "high": 23.43,
       "low": 23.29,
       "close": 23.36,
-      "adj_close": 18.3,
+      "adj_close": 17.42,
       "volume": 44223334
     },
     {
@@ -2456,7 +2445,7 @@
       "high": 23.48,
       "low": 23.36,
       "close": 23.46,
-      "adj_close": 18.38,
+      "adj_close": 17.5,
       "volume": 39938517
     },
     {
@@ -2465,7 +2454,7 @@
       "high": 23.7,
       "low": 23.56,
       "close": 23.6,
-      "adj_close": 18.49,
+      "adj_close": 17.6,
       "volume": 44510014
     },
     {
@@ -2474,7 +2463,7 @@
       "high": 23.67,
       "low": 23.38,
       "close": 23.59,
-      "adj_close": 18.48,
+      "adj_close": 17.59,
       "volume": 57714615
     },
     {
@@ -2483,7 +2472,7 @@
       "high": 23.78,
       "low": 23.63,
       "close": 23.74,
-      "adj_close": 18.6,
+      "adj_close": 17.7,
       "volume": 31552193
     },
     {
@@ -2492,7 +2481,7 @@
       "high": 23.91,
       "low": 23.72,
       "close": 23.73,
-      "adj_close": 18.59,
+      "adj_close": 17.7,
       "volume": 42895967
     },
     {
@@ -2501,7 +2490,7 @@
       "high": 23.89,
       "low": 23.73,
       "close": 23.83,
-      "adj_close": 18.67,
+      "adj_close": 17.77,
       "volume": 36774203
     },
     {
@@ -2510,7 +2499,7 @@
       "high": 23.87,
       "low": 23.74,
       "close": 23.84,
-      "adj_close": 18.68,
+      "adj_close": 17.78,
       "volume": 28694482
     },
     {
@@ -2519,7 +2508,7 @@
       "high": 23.91,
       "low": 23.77,
       "close": 23.82,
-      "adj_close": 18.66,
+      "adj_close": 17.76,
       "volume": 36246500
     },
     {
@@ -2528,7 +2517,7 @@
       "high": 23.82,
       "low": 23.68,
       "close": 23.7,
-      "adj_close": 18.57,
+      "adj_close": 17.67,
       "volume": 47066304
     },
     {
@@ -2537,7 +2526,7 @@
       "high": 23.8,
       "low": 23.69,
       "close": 23.74,
-      "adj_close": 18.6,
+      "adj_close": 17.7,
       "volume": 21708751
     },
     {
@@ -2546,7 +2535,7 @@
       "high": 23.86,
       "low": 23.67,
       "close": 23.7,
-      "adj_close": 18.57,
+      "adj_close": 17.67,
       "volume": 40555204
     },
     {
@@ -2555,7 +2544,7 @@
       "high": 23.67,
       "low": 23.3,
       "close": 23.31,
-      "adj_close": 18.26,
+      "adj_close": 17.38,
       "volume": 142563909
     },
     {
@@ -2564,7 +2553,7 @@
       "high": 23.44,
       "low": 23.25,
       "close": 23.26,
-      "adj_close": 18.22,
+      "adj_close": 17.35,
       "volume": 62513317
     },
     {
@@ -2573,7 +2562,7 @@
       "high": 23.26,
       "low": 22.7,
       "close": 23.22,
-      "adj_close": 18.19,
+      "adj_close": 17.32,
       "volume": 93932775
     },
     {
@@ -2582,7 +2571,7 @@
       "high": 23.31,
       "low": 23.1,
       "close": 23.13,
-      "adj_close": 18.12,
+      "adj_close": 17.25,
       "volume": 75213473
     },
     {
@@ -2591,7 +2580,7 @@
       "high": 23.16,
       "low": 23.04,
       "close": 23.07,
-      "adj_close": 18.07,
+      "adj_close": 17.2,
       "volume": 64287478
     },
     {
@@ -2600,7 +2589,7 @@
       "high": 23.22,
       "low": 23.1,
       "close": 23.14,
-      "adj_close": 18.13,
+      "adj_close": 17.26,
       "volume": 42367071
     },
     {
@@ -2609,7 +2598,7 @@
       "high": 23.38,
       "low": 23.15,
       "close": 23.3,
-      "adj_close": 18.25,
+      "adj_close": 17.38,
       "volume": 38001939
     },
     {
@@ -2618,7 +2607,7 @@
       "high": 23.51,
       "low": 23.29,
       "close": 23.33,
-      "adj_close": 18.28,
+      "adj_close": 17.4,
       "volume": 44676146
     },
     {
@@ -2627,7 +2616,7 @@
       "high": 23.42,
       "low": 23.18,
       "close": 23.33,
-      "adj_close": 18.28,
+      "adj_close": 17.4,
       "volume": 49191412
     },
     {
@@ -2636,7 +2625,7 @@
       "high": 23.3,
       "low": 23.15,
       "close": 23.18,
-      "adj_close": 18.16,
+      "adj_close": 17.29,
       "volume": 54506797
     },
     {
@@ -2645,7 +2634,7 @@
       "high": 23.25,
       "low": 23.11,
       "close": 23.16,
-      "adj_close": 18.14,
+      "adj_close": 17.27,
       "volume": 39240885
     },
     {
@@ -2654,7 +2643,7 @@
       "high": 23.21,
       "low": 23.07,
       "close": 23.07,
-      "adj_close": 18.07,
+      "adj_close": 17.2,
       "volume": 61935789
     },
     {
@@ -2663,7 +2652,7 @@
       "high": 23.39,
       "low": 23.07,
       "close": 23.34,
-      "adj_close": 18.29,
+      "adj_close": 17.41,
       "volume": 30601166
     },
     {
@@ -2672,7 +2661,7 @@
       "high": 23.35,
       "low": 23.2,
       "close": 23.21,
-      "adj_close": 18.18,
+      "adj_close": 17.31,
       "volume": 35961298
     },
     {
@@ -2681,7 +2670,7 @@
       "high": 23.48,
       "low": 23.22,
       "close": 23.43,
-      "adj_close": 18.36,
+      "adj_close": 17.47,
       "volume": 28194633
     },
     {
@@ -2690,7 +2679,7 @@
       "high": 23.48,
       "low": 23.48,
       "close": 23.48,
-      "adj_close": 18.4,
+      "adj_close": 17.51,
       "volume": 211605
     },
     {
@@ -2699,7 +2688,7 @@
       "high": 23.51,
       "low": 23.4,
       "close": 23.43,
-      "adj_close": 18.36,
+      "adj_close": 17.47,
       "volume": 38817983
     },
     {
@@ -2708,7 +2697,7 @@
       "high": 23.64,
       "low": 23.46,
       "close": 23.55,
-      "adj_close": 18.45,
+      "adj_close": 17.56,
       "volume": 30388974
     },
     {
@@ -2717,7 +2706,7 @@
       "high": 23.79,
       "low": 23.45,
       "close": 23.45,
-      "adj_close": 18.37,
+      "adj_close": 17.49,
       "volume": 56708055
     },
     {
@@ -2726,7 +2715,7 @@
       "high": 23.52,
       "low": 23.33,
       "close": 23.44,
-      "adj_close": 18.36,
+      "adj_close": 17.48,
       "volume": 37332251
     },
     {
@@ -2735,7 +2724,7 @@
       "high": 23.46,
       "low": 23.06,
       "close": 23.09,
-      "adj_close": 18.09,
+      "adj_close": 17.22,
       "volume": 124439098
     },
     {
@@ -2744,7 +2733,7 @@
       "high": 23.1,
       "low": 22.93,
       "close": 22.99,
-      "adj_close": 18.01,
+      "adj_close": 17.14,
       "volume": 115473025
     },
     {
@@ -2753,7 +2742,7 @@
       "high": 23.11,
       "low": 22.84,
       "close": 23.06,
-      "adj_close": 18.07,
+      "adj_close": 17.2,
       "volume": 61405666
     },
     {
@@ -2762,7 +2751,7 @@
       "high": 23.43,
       "low": 23.15,
       "close": 23.42,
-      "adj_close": 18.35,
+      "adj_close": 17.47,
       "volume": 30559579
     },
     {
@@ -2771,7 +2760,7 @@
       "high": 23.75,
       "low": 23.52,
       "close": 23.58,
-      "adj_close": 18.47,
+      "adj_close": 17.58,
       "volume": 213160950
     },
     {
@@ -2780,7 +2769,7 @@
       "high": 23.7,
       "low": 23.58,
       "close": 23.7,
-      "adj_close": 18.57,
+      "adj_close": 17.67,
       "volume": 77818302
     },
     {
@@ -2789,7 +2778,7 @@
       "high": 23.83,
       "low": 23.71,
       "close": 23.78,
-      "adj_close": 18.63,
+      "adj_close": 17.73,
       "volume": 63088725
     },
     {
@@ -2798,7 +2787,7 @@
       "high": 23.88,
       "low": 23.74,
       "close": 23.79,
-      "adj_close": 18.64,
+      "adj_close": 17.74,
       "volume": 70398530
     },
     {
@@ -2807,7 +2796,7 @@
       "high": 23.99,
       "low": 23.78,
       "close": 23.95,
-      "adj_close": 18.76,
+      "adj_close": 17.86,
       "volume": 67805353
     },
     {
@@ -2816,7 +2805,7 @@
       "high": 24.03,
       "low": 23.88,
       "close": 23.91,
-      "adj_close": 18.73,
+      "adj_close": 17.83,
       "volume": 59952198
     },
     {
@@ -2825,7 +2814,7 @@
       "high": 23.88,
       "low": 23.74,
       "close": 23.75,
-      "adj_close": 18.61,
+      "adj_close": 17.71,
       "volume": 86303085
     },
     {
@@ -2834,7 +2823,7 @@
       "high": 23.93,
       "low": 23.8,
       "close": 23.81,
-      "adj_close": 18.65,
+      "adj_close": 17.76,
       "volume": 44302289
     },
     {
@@ -2843,7 +2832,7 @@
       "high": 23.8,
       "low": 23.6,
       "close": 23.71,
-      "adj_close": 18.58,
+      "adj_close": 17.68,
       "volume": 82545989
     },
     {
@@ -2852,7 +2841,7 @@
       "high": 23.88,
       "low": 23.58,
       "close": 23.59,
-      "adj_close": 18.48,
+      "adj_close": 17.59,
       "volume": 96879772
     },
     {
@@ -2861,7 +2850,7 @@
       "high": 23.97,
       "low": 23.65,
       "close": 23.89,
-      "adj_close": 18.72,
+      "adj_close": 17.82,
       "volume": 73343513
     },
     {
@@ -2870,7 +2859,7 @@
       "high": 24.01,
       "low": 23.89,
       "close": 24.01,
-      "adj_close": 18.81,
+      "adj_close": 17.91,
       "volume": 79895215
     },
     {
@@ -2879,7 +2868,7 @@
       "high": 23.98,
       "low": 23.65,
       "close": 23.97,
-      "adj_close": 18.78,
+      "adj_close": 17.88,
       "volume": 102294715
     },
     {
@@ -2888,7 +2877,7 @@
       "high": 23.34,
       "low": 23.2,
       "close": 23.2,
-      "adj_close": 18.74,
+      "adj_close": 17.84,
       "volume": 111107518
     },
     {
@@ -2897,7 +2886,7 @@
       "high": 23.37,
       "low": 23.23,
       "close": 23.3,
-      "adj_close": 18.82,
+      "adj_close": 17.91,
       "volume": 45389372
     },
     {
@@ -2906,7 +2895,7 @@
       "high": 23.53,
       "low": 23.4,
       "close": 23.42,
-      "adj_close": 18.92,
+      "adj_close": 18.01,
       "volume": 41846761
     },
     {
@@ -2915,7 +2904,7 @@
       "high": 23.52,
       "low": 23.42,
       "close": 23.45,
-      "adj_close": 18.94,
+      "adj_close": 18.03,
       "volume": 27467274
     },
     {
@@ -2924,7 +2913,7 @@
       "high": 23.56,
       "low": 23.41,
       "close": 23.53,
-      "adj_close": 19.01,
+      "adj_close": 18.09,
       "volume": 33473694
     },
     {
@@ -2933,7 +2922,7 @@
       "high": 23.53,
       "low": 23.46,
       "close": 23.47,
-      "adj_close": 18.96,
+      "adj_close": 18.04,
       "volume": 21698105
     },
     {
@@ -2942,7 +2931,7 @@
       "high": 23.51,
       "low": 23.37,
       "close": 23.41,
-      "adj_close": 18.91,
+      "adj_close": 18.0,
       "volume": 27399325
     },
     {
@@ -2951,7 +2940,7 @@
       "high": 23.42,
       "low": 23.29,
       "close": 23.38,
-      "adj_close": 18.88,
+      "adj_close": 17.98,
       "volume": 31501483
     },
     {
@@ -2960,7 +2949,7 @@
       "high": 23.37,
       "low": 23.23,
       "close": 23.3,
-      "adj_close": 18.82,
+      "adj_close": 17.91,
       "volume": 42891120
     },
     {
@@ -2969,7 +2958,7 @@
       "high": 23.43,
       "low": 23.31,
       "close": 23.34,
-      "adj_close": 18.85,
+      "adj_close": 17.94,
       "volume": 20959460
     },
     {
@@ -2978,7 +2967,7 @@
       "high": 23.56,
       "low": 23.4,
       "close": 23.5,
-      "adj_close": 18.98,
+      "adj_close": 18.07,
       "volume": 46910727
     },
     {
@@ -2987,7 +2976,7 @@
       "high": 23.6,
       "low": 23.48,
       "close": 23.55,
-      "adj_close": 19.02,
+      "adj_close": 18.11,
       "volume": 38939944
     },
     {
@@ -2996,7 +2985,7 @@
       "high": 23.63,
       "low": 23.49,
       "close": 23.56,
-      "adj_close": 19.03,
+      "adj_close": 18.11,
       "volume": 28446845
     },
     {
@@ -3005,7 +2994,7 @@
       "high": 23.54,
       "low": 23.1,
       "close": 23.14,
-      "adj_close": 18.69,
+      "adj_close": 17.79,
       "volume": 102081714
     },
     {
@@ -3014,7 +3003,7 @@
       "high": 23.18,
       "low": 23.03,
       "close": 23.11,
-      "adj_close": 18.67,
+      "adj_close": 17.77,
       "volume": 57561106
     },
     {
@@ -3023,7 +3012,7 @@
       "high": 23.08,
       "low": 22.66,
       "close": 22.71,
-      "adj_close": 18.34,
+      "adj_close": 17.46,
       "volume": 183309541
     },
     {
@@ -3032,7 +3021,7 @@
       "high": 22.9,
       "low": 22.72,
       "close": 22.88,
-      "adj_close": 18.48,
+      "adj_close": 17.59,
       "volume": 42836926
     },
     {
@@ -3041,7 +3030,7 @@
       "high": 22.98,
       "low": 22.79,
       "close": 22.79,
-      "adj_close": 18.41,
+      "adj_close": 17.52,
       "volume": 48724193
     },
     {
@@ -3050,7 +3039,7 @@
       "high": 23.06,
       "low": 22.88,
       "close": 22.88,
-      "adj_close": 18.48,
+      "adj_close": 17.59,
       "volume": 31056376
     },
     {
@@ -3059,7 +3048,7 @@
       "high": 23.01,
       "low": 22.83,
       "close": 22.92,
-      "adj_close": 18.51,
+      "adj_close": 17.62,
       "volume": 23547307
     },
     {
@@ -3068,7 +3057,7 @@
       "high": 23.05,
       "low": 22.95,
       "close": 23.04,
-      "adj_close": 18.61,
+      "adj_close": 17.71,
       "volume": 22902610
     },
     {
@@ -3077,7 +3066,7 @@
       "high": 23.23,
       "low": 23.01,
       "close": 23.19,
-      "adj_close": 18.73,
+      "adj_close": 17.83,
       "volume": 22386727
     },
     {
@@ -3086,7 +3075,7 @@
       "high": 23.2,
       "low": 23.13,
       "close": 23.18,
-      "adj_close": 18.72,
+      "adj_close": 17.82,
       "volume": 29657151
     },
     {
@@ -3095,7 +3084,7 @@
       "high": 23.15,
       "low": 22.73,
       "close": 22.98,
-      "adj_close": 18.56,
+      "adj_close": 17.67,
       "volume": 92310684
     },
     {
@@ -3104,7 +3093,7 @@
       "high": 23.12,
       "low": 22.8,
       "close": 22.8,
-      "adj_close": 18.42,
+      "adj_close": 17.53,
       "volume": 91034613
     },
     {
@@ -3113,7 +3102,7 @@
       "high": 23.14,
       "low": 22.98,
       "close": 23.07,
-      "adj_close": 18.63,
+      "adj_close": 17.74,
       "volume": 29606167
     },
     {
@@ -3122,7 +3111,7 @@
       "high": 23.24,
       "low": 23.1,
       "close": 23.19,
-      "adj_close": 18.73,
+      "adj_close": 17.83,
       "volume": 29147069
     },
     {
@@ -3131,7 +3120,7 @@
       "high": 23.23,
       "low": 23.11,
       "close": 23.15,
-      "adj_close": 18.7,
+      "adj_close": 17.8,
       "volume": 33593513
     },
     {
@@ -3140,7 +3129,7 @@
       "high": 23.12,
       "low": 23.02,
       "close": 23.1,
-      "adj_close": 18.66,
+      "adj_close": 17.76,
       "volume": 36380788
     },
     {
@@ -3149,7 +3138,7 @@
       "high": 23.25,
       "low": 23.11,
       "close": 23.14,
-      "adj_close": 18.69,
+      "adj_close": 17.79,
       "volume": 23693076
     },
     {
@@ -3158,7 +3147,7 @@
       "high": 23.27,
       "low": 23.14,
       "close": 23.14,
-      "adj_close": 18.69,
+      "adj_close": 17.79,
       "volume": 38458497
     },
     {
@@ -3167,7 +3156,7 @@
       "high": 23.44,
       "low": 23.16,
       "close": 23.4,
-      "adj_close": 18.9,
+      "adj_close": 17.99,
       "volume": 48232514
     },
     {
@@ -3176,7 +3165,7 @@
       "high": 23.43,
       "low": 23.31,
       "close": 23.32,
-      "adj_close": 18.84,
+      "adj_close": 17.93,
       "volume": 36300921
     },
     {
@@ -3185,7 +3174,7 @@
       "high": 23.59,
       "low": 23.39,
       "close": 23.58,
-      "adj_close": 19.05,
+      "adj_close": 18.13,
       "volume": 47725404
     },
     {
@@ -3194,7 +3183,7 @@
       "high": 23.64,
       "low": 23.55,
       "close": 23.6,
-      "adj_close": 19.06,
+      "adj_close": 18.14,
       "volume": 29388240
     },
     {
@@ -3203,7 +3192,7 @@
       "high": 23.75,
       "low": 23.6,
       "close": 23.71,
-      "adj_close": 19.15,
+      "adj_close": 18.23,
       "volume": 40819083
     },
     {
@@ -3212,7 +3201,7 @@
       "high": 23.79,
       "low": 23.66,
       "close": 23.66,
-      "adj_close": 19.11,
+      "adj_close": 18.19,
       "volume": 42324195
     },
     {
@@ -3221,7 +3210,7 @@
       "high": 23.82,
       "low": 23.66,
       "close": 23.8,
-      "adj_close": 19.22,
+      "adj_close": 18.3,
       "volume": 35784650
     },
     {
@@ -3230,7 +3219,7 @@
       "high": 24.04,
       "low": 23.63,
       "close": 24.02,
-      "adj_close": 19.4,
+      "adj_close": 18.47,
       "volume": 65757538
     },
     {
@@ -3239,7 +3228,7 @@
       "high": 24.18,
       "low": 23.9,
       "close": 24.1,
-      "adj_close": 19.47,
+      "adj_close": 18.53,
       "volume": 62441341
     },
     {
@@ -3248,7 +3237,7 @@
       "high": 24.16,
       "low": 24.05,
       "close": 24.14,
-      "adj_close": 19.5,
+      "adj_close": 18.56,
       "volume": 44880399
     },
     {
@@ -3257,7 +3246,7 @@
       "high": 24.24,
       "low": 23.98,
       "close": 23.99,
-      "adj_close": 19.38,
+      "adj_close": 18.44,
       "volume": 71683066
     },
     {
@@ -3266,7 +3255,7 @@
       "high": 23.92,
       "low": 23.66,
       "close": 23.79,
-      "adj_close": 19.22,
+      "adj_close": 18.29,
       "volume": 110167711
     },
     {
@@ -3275,7 +3264,7 @@
       "high": 24.04,
       "low": 23.55,
       "close": 23.97,
-      "adj_close": 19.36,
+      "adj_close": 18.43,
       "volume": 130309092
     },
     {
@@ -3284,7 +3273,7 @@
       "high": 24.16,
       "low": 23.98,
       "close": 24.03,
-      "adj_close": 19.41,
+      "adj_close": 18.48,
       "volume": 91472211
     },
     {
@@ -3293,7 +3282,7 @@
       "high": 24.16,
       "low": 24.02,
       "close": 24.03,
-      "adj_close": 19.41,
+      "adj_close": 18.48,
       "volume": 81130267
     },
     {
@@ -3302,7 +3291,7 @@
       "high": 24.06,
       "low": 23.87,
       "close": 23.99,
-      "adj_close": 19.38,
+      "adj_close": 18.44,
       "volume": 86674068
     },
     {
@@ -3311,7 +3300,7 @@
       "high": 24.09,
       "low": 23.9,
       "close": 23.97,
-      "adj_close": 19.36,
+      "adj_close": 18.43,
       "volume": 109347615
     },
     {
@@ -3320,7 +3309,7 @@
       "high": 23.82,
       "low": 23.5,
       "close": 23.75,
-      "adj_close": 19.18,
+      "adj_close": 18.26,
       "volume": 256175927
     },
     {
@@ -3329,7 +3318,7 @@
       "high": 23.98,
       "low": 23.77,
       "close": 23.83,
-      "adj_close": 19.25,
+      "adj_close": 18.32,
       "volume": 94488336
     },
     {
@@ -3338,7 +3327,7 @@
       "high": 24.08,
       "low": 23.7,
       "close": 23.71,
-      "adj_close": 19.15,
+      "adj_close": 18.23,
       "volume": 176085361
     },
     {
@@ -3347,7 +3336,7 @@
       "high": 23.74,
       "low": 23.57,
       "close": 23.61,
-      "adj_close": 19.07,
+      "adj_close": 18.15,
       "volume": 219118524
     },
     {
@@ -3356,7 +3345,7 @@
       "high": 23.84,
       "low": 23.7,
       "close": 23.74,
-      "adj_close": 19.18,
+      "adj_close": 18.25,
       "volume": 227120458
     },
     {
@@ -3365,7 +3354,7 @@
       "high": 23.25,
       "low": 23.08,
       "close": 23.09,
-      "adj_close": 19.23,
+      "adj_close": 18.31,
       "volume": 230902217
     },
     {
@@ -3374,7 +3363,7 @@
       "high": 23.2,
       "low": 23.02,
       "close": 23.04,
-      "adj_close": 19.19,
+      "adj_close": 18.27,
       "volume": 101100046
     },
     {
@@ -3383,7 +3372,7 @@
       "high": 23.23,
       "low": 23.08,
       "close": 23.21,
-      "adj_close": 19.33,
+      "adj_close": 18.4,
       "volume": 48364561
     },
     {
@@ -3392,7 +3381,7 @@
       "high": 23.23,
       "low": 23.12,
       "close": 23.13,
-      "adj_close": 19.27,
+      "adj_close": 18.34,
       "volume": 57510061
     },
     {
@@ -3401,7 +3390,7 @@
       "high": 23.25,
       "low": 23.13,
       "close": 23.13,
-      "adj_close": 19.27,
+      "adj_close": 18.34,
       "volume": 47708399
     },
     {
@@ -3410,7 +3399,7 @@
       "high": 23.29,
       "low": 23.14,
       "close": 23.15,
-      "adj_close": 19.28,
+      "adj_close": 18.36,
       "volume": 42888012
     },
     {
@@ -3419,7 +3408,7 @@
       "high": 23.25,
       "low": 23.14,
       "close": 23.15,
-      "adj_close": 19.28,
+      "adj_close": 18.36,
       "volume": 49369115
     },
     {
@@ -3428,7 +3417,7 @@
       "high": 23.08,
       "low": 23.0,
       "close": 23.0,
-      "adj_close": 19.16,
+      "adj_close": 18.24,
       "volume": 128226644
     },
     {
@@ -3437,7 +3426,7 @@
       "high": 22.99,
       "low": 22.78,
       "close": 22.82,
-      "adj_close": 19.01,
+      "adj_close": 18.09,
       "volume": 235779728
     },
     {
@@ -3446,7 +3435,7 @@
       "high": 22.51,
       "low": 22.23,
       "close": 22.25,
-      "adj_close": 18.53,
+      "adj_close": 17.64,
       "volume": 316130958
     },
     {
@@ -3455,7 +3444,7 @@
       "high": 22.66,
       "low": 22.45,
       "close": 22.64,
-      "adj_close": 18.86,
+      "adj_close": 17.95,
       "volume": 72207844
     },
     {
@@ -3464,7 +3453,7 @@
       "high": 22.68,
       "low": 22.58,
       "close": 22.59,
-      "adj_close": 18.82,
+      "adj_close": 17.91,
       "volume": 73005113
     },
     {
@@ -3473,7 +3462,7 @@
       "high": 20.34,
       "low": 20.34,
       "close": 20.34,
-      "adj_close": 16.94,
+      "adj_close": 16.13,
       "volume": 90317448
     },
     {
@@ -3482,7 +3471,7 @@
       "high": 20.0,
       "low": 19.0,
       "close": 19.67,
-      "adj_close": 16.38,
+      "adj_close": 15.6,
       "volume": 412086173
     },
     {
@@ -3491,7 +3480,7 @@
       "high": 19.68,
       "low": 18.32,
       "close": 18.44,
-      "adj_close": 15.36,
+      "adj_close": 14.62,
       "volume": 406190186
     },
     {
@@ -3500,7 +3489,7 @@
       "high": 20.28,
       "low": 20.28,
       "close": 20.28,
-      "adj_close": 16.89,
+      "adj_close": 16.08,
       "volume": 35138712
     },
     {
@@ -3509,7 +3498,7 @@
       "high": 20.93,
       "low": 19.5,
       "close": 20.93,
-      "adj_close": 17.43,
+      "adj_close": 16.59,
       "volume": 208845237
     },
     {
@@ -3518,7 +3507,7 @@
       "high": 21.69,
       "low": 21.03,
       "close": 21.06,
-      "adj_close": 17.54,
+      "adj_close": 16.7,
       "volume": 142511168
     },
     {
@@ -3527,7 +3516,7 @@
       "high": 21.34,
       "low": 21.12,
       "close": 21.31,
-      "adj_close": 17.75,
+      "adj_close": 16.9,
       "volume": 66357131
     },
     {
@@ -3536,7 +3525,7 @@
       "high": 21.24,
       "low": 21.05,
       "close": 21.08,
-      "adj_close": 17.56,
+      "adj_close": 16.71,
       "volume": 79756361
     },
     {
@@ -3545,7 +3534,7 @@
       "high": 20.99,
       "low": 20.75,
       "close": 20.83,
-      "adj_close": 17.35,
+      "adj_close": 16.52,
       "volume": 83496326
     },
     {
@@ -3554,7 +3543,7 @@
       "high": 21.0,
       "low": 20.84,
       "close": 20.85,
-      "adj_close": 17.37,
+      "adj_close": 16.53,
       "volume": 39593864
     },
     {
@@ -3563,7 +3552,7 @@
       "high": 20.83,
       "low": 20.53,
       "close": 20.53,
-      "adj_close": 17.1,
+      "adj_close": 16.28,
       "volume": 63605381
     },
     {
@@ -3572,7 +3561,7 @@
       "high": 20.52,
       "low": 20.29,
       "close": 20.29,
-      "adj_close": 16.9,
+      "adj_close": 16.09,
       "volume": 62331757
     },
     {
@@ -3581,7 +3570,7 @@
       "high": 20.89,
       "low": 20.69,
       "close": 20.85,
-      "adj_close": 17.37,
+      "adj_close": 16.53,
       "volume": 48938281
     },
     {
@@ -3590,7 +3579,7 @@
       "high": 20.99,
       "low": 20.68,
       "close": 20.68,
-      "adj_close": 17.23,
+      "adj_close": 16.4,
       "volume": 43740202
     },
     {
@@ -3599,7 +3588,7 @@
       "high": 21.07,
       "low": 20.9,
       "close": 20.94,
-      "adj_close": 17.44,
+      "adj_close": 16.6,
       "volume": 44569118
     },
     {
@@ -3608,7 +3597,7 @@
       "high": 21.1,
       "low": 20.95,
       "close": 21.01,
-      "adj_close": 17.5,
+      "adj_close": 16.66,
       "volume": 36792685
     },
     {
@@ -3617,7 +3606,7 @@
       "high": 21.17,
       "low": 20.98,
       "close": 21.13,
-      "adj_close": 17.6,
+      "adj_close": 16.75,
       "volume": 33093828
     },
     {
@@ -3626,7 +3615,7 @@
       "high": 21.2,
       "low": 21.03,
       "close": 21.06,
-      "adj_close": 17.54,
+      "adj_close": 16.7,
       "volume": 38502783
     },
     {
@@ -3635,7 +3624,7 @@
       "high": 21.35,
       "low": 21.2,
       "close": 21.33,
-      "adj_close": 17.77,
+      "adj_close": 16.91,
       "volume": 45159841
     },
     {
@@ -3644,7 +3633,7 @@
       "high": 21.44,
       "low": 21.0,
       "close": 21.16,
-      "adj_close": 17.63,
+      "adj_close": 16.78,
       "volume": 66677283
     },
     {
@@ -3653,7 +3642,7 @@
       "high": 21.31,
       "low": 21.03,
       "close": 21.24,
-      "adj_close": 17.69,
+      "adj_close": 16.84,
       "volume": 42239664
     },
     {
@@ -3662,7 +3651,7 @@
       "high": 21.34,
       "low": 21.15,
       "close": 21.17,
-      "adj_close": 17.63,
+      "adj_close": 16.79,
       "volume": 34442239
     },
     {
@@ -3671,7 +3660,7 @@
       "high": 21.34,
       "low": 21.2,
       "close": 21.31,
-      "adj_close": 17.75,
+      "adj_close": 16.9,
       "volume": 25908838
     },
     {
@@ -3680,7 +3669,7 @@
       "high": 21.51,
       "low": 21.31,
       "close": 21.5,
-      "adj_close": 17.91,
+      "adj_close": 17.05,
       "volume": 30365866
     },
     {
@@ -3689,7 +3678,7 @@
       "high": 21.78,
       "low": 21.6,
       "close": 21.73,
-      "adj_close": 18.1,
+      "adj_close": 17.23,
       "volume": 45340813
     },
     {
@@ -3698,7 +3687,7 @@
       "high": 22.2,
       "low": 22.04,
       "close": 22.13,
-      "adj_close": 18.43,
+      "adj_close": 17.55,
       "volume": 49809977
     },
     {
@@ -3707,7 +3696,7 @@
       "high": 22.4,
       "low": 22.25,
       "close": 22.4,
-      "adj_close": 18.66,
+      "adj_close": 17.76,
       "volume": 47878446
     },
     {
@@ -3716,7 +3705,7 @@
       "high": 22.55,
       "low": 22.38,
       "close": 22.52,
-      "adj_close": 18.76,
+      "adj_close": 17.86,
       "volume": 47091118
     },
     {
@@ -3725,7 +3714,7 @@
       "high": 22.87,
       "low": 22.46,
       "close": 22.8,
-      "adj_close": 18.99,
+      "adj_close": 18.08,
       "volume": 67922326
     },
     {
@@ -3734,7 +3723,7 @@
       "high": 22.81,
       "low": 22.53,
       "close": 22.54,
-      "adj_close": 18.78,
+      "adj_close": 17.87,
       "volume": 76830836
     },
     {
@@ -3743,7 +3732,7 @@
       "high": 22.71,
       "low": 22.53,
       "close": 22.56,
-      "adj_close": 18.79,
+      "adj_close": 17.89,
       "volume": 39596472
     },
     {
@@ -3752,7 +3741,7 @@
       "high": 22.82,
       "low": 22.6,
       "close": 22.8,
-      "adj_close": 18.99,
+      "adj_close": 18.08,
       "volume": 45817074
     },
     {
@@ -3761,7 +3750,7 @@
       "high": 22.8,
       "low": 22.65,
       "close": 22.77,
-      "adj_close": 18.97,
+      "adj_close": 18.05,
       "volume": 46221137
     },
     {
@@ -3770,7 +3759,7 @@
       "high": 22.8,
       "low": 22.62,
       "close": 22.64,
-      "adj_close": 18.86,
+      "adj_close": 17.95,
       "volume": 55387848
     },
     {
@@ -3779,7 +3768,7 @@
       "high": 22.63,
       "low": 22.45,
       "close": 22.45,
-      "adj_close": 18.7,
+      "adj_close": 17.8,
       "volume": 76962563
     },
     {
@@ -3788,7 +3777,7 @@
       "high": 22.46,
       "low": 22.18,
       "close": 22.18,
-      "adj_close": 18.48,
+      "adj_close": 17.59,
       "volume": 85831720
     },
     {
@@ -3797,7 +3786,7 @@
       "high": 22.44,
       "low": 22.05,
       "close": 22.14,
-      "adj_close": 18.44,
+      "adj_close": 17.55,
       "volume": 61143497
     },
     {
@@ -3806,7 +3795,7 @@
       "high": 22.33,
       "low": 22.17,
       "close": 22.18,
-      "adj_close": 18.48,
+      "adj_close": 17.59,
       "volume": 48093307
     },
     {
@@ -3815,7 +3804,7 @@
       "high": 22.02,
       "low": 21.82,
       "close": 21.89,
-      "adj_close": 18.23,
+      "adj_close": 17.36,
       "volume": 160747506
     },
     {
@@ -3824,7 +3813,7 @@
       "high": 22.28,
       "low": 22.05,
       "close": 22.19,
-      "adj_close": 18.48,
+      "adj_close": 17.59,
       "volume": 142296307
     },
     {
@@ -3833,7 +3822,7 @@
       "high": 22.41,
       "low": 22.2,
       "close": 22.24,
-      "adj_close": 18.53,
+      "adj_close": 17.63,
       "volume": 177185997
     },
     {
@@ -3842,7 +3831,7 @@
       "high": 22.16,
       "low": 21.96,
       "close": 21.98,
-      "adj_close": 18.31,
+      "adj_close": 17.43,
       "volume": 306806439
     },
     {
@@ -3851,7 +3840,7 @@
       "high": 22.06,
       "low": 21.96,
       "close": 21.99,
-      "adj_close": 18.32,
+      "adj_close": 17.44,
       "volume": 120018586
     },
     {
@@ -3860,7 +3849,7 @@
       "high": 22.11,
       "low": 22.02,
       "close": 22.04,
-      "adj_close": 18.36,
+      "adj_close": 17.48,
       "volume": 131639787
     },
     {
@@ -3869,7 +3858,7 @@
       "high": 22.34,
       "low": 22.15,
       "close": 22.29,
-      "adj_close": 18.57,
+      "adj_close": 17.67,
       "volume": 135785531
     },
     {
@@ -3878,7 +3867,7 @@
       "high": 22.66,
       "low": 22.32,
       "close": 22.52,
-      "adj_close": 18.76,
+      "adj_close": 17.86,
       "volume": 137384336
     },
     {
@@ -3887,7 +3876,7 @@
       "high": 22.57,
       "low": 22.48,
       "close": 22.52,
-      "adj_close": 18.76,
+      "adj_close": 17.86,
       "volume": 174812230
     },
     {
@@ -3896,7 +3885,7 @@
       "high": 22.54,
       "low": 22.4,
       "close": 22.5,
-      "adj_close": 18.74,
+      "adj_close": 17.84,
       "volume": 210085757
     },
     {
@@ -3905,7 +3894,7 @@
       "high": 22.52,
       "low": 22.42,
       "close": 22.49,
-      "adj_close": 18.73,
+      "adj_close": 17.83,
       "volume": 323714217
     },
     {
@@ -3914,7 +3903,7 @@
       "high": 21.86,
       "low": 21.65,
       "close": 21.65,
-      "adj_close": 18.63,
+      "adj_close": 17.73,
       "volume": 383347558
     },
     {
@@ -3923,7 +3912,7 @@
       "high": 21.72,
       "low": 21.63,
       "close": 21.7,
-      "adj_close": 18.67,
+      "adj_close": 17.77,
       "volume": 88276859
     },
     {
@@ -3932,7 +3921,7 @@
       "high": 21.72,
       "low": 21.54,
       "close": 21.56,
-      "adj_close": 18.55,
+      "adj_close": 17.66,
       "volume": 110957085
     },
     {
@@ -3941,7 +3930,7 @@
       "high": 21.55,
       "low": 21.3,
       "close": 21.32,
-      "adj_close": 18.35,
+      "adj_close": 17.46,
       "volume": 123555311
     },
     {
@@ -3950,7 +3939,7 @@
       "high": 21.18,
       "low": 21.01,
       "close": 21.14,
-      "adj_close": 18.19,
+      "adj_close": 17.32,
       "volume": 125686487
     },
     {
@@ -3959,7 +3948,7 @@
       "high": 21.52,
       "low": 21.38,
       "close": 21.49,
-      "adj_close": 18.49,
+      "adj_close": 17.6,
       "volume": 44037304
     },
     {
@@ -3968,7 +3957,7 @@
       "high": 21.62,
       "low": 21.49,
       "close": 21.53,
-      "adj_close": 18.53,
+      "adj_close": 17.64,
       "volume": 59271568
     },
     {
@@ -3977,7 +3966,7 @@
       "high": 21.65,
       "low": 21.5,
       "close": 21.51,
-      "adj_close": 18.51,
+      "adj_close": 17.62,
       "volume": 66724675
     },
     {
@@ -3986,7 +3975,7 @@
       "high": 21.6,
       "low": 21.51,
       "close": 21.6,
-      "adj_close": 18.59,
+      "adj_close": 17.69,
       "volume": 49940789
     },
     {
@@ -3995,7 +3984,7 @@
       "high": 21.63,
       "low": 21.45,
       "close": 21.46,
-      "adj_close": 18.47,
+      "adj_close": 17.58,
       "volume": 64919113
     },
     {
@@ -4004,7 +3993,7 @@
       "high": 21.67,
       "low": 21.46,
       "close": 21.51,
-      "adj_close": 18.51,
+      "adj_close": 17.62,
       "volume": 56971966
     },
     {
@@ -4013,7 +4002,7 @@
       "high": 21.58,
       "low": 21.5,
       "close": 21.54,
-      "adj_close": 18.54,
+      "adj_close": 17.64,
       "volume": 25094153
     },
     {
@@ -4022,7 +4011,7 @@
       "high": 21.76,
       "low": 21.6,
       "close": 21.74,
-      "adj_close": 18.71,
+      "adj_close": 17.81,
       "volume": 63222988
     },
     {
@@ -4031,7 +4020,7 @@
       "high": 21.83,
       "low": 21.54,
       "close": 21.55,
-      "adj_close": 18.54,
+      "adj_close": 17.65,
       "volume": 56494156
     },
     {
@@ -4040,7 +4029,7 @@
       "high": 21.53,
       "low": 21.34,
       "close": 21.45,
-      "adj_close": 18.46,
+      "adj_close": 17.57,
       "volume": 62052018
     },
     {
@@ -4049,7 +4038,7 @@
       "high": 21.41,
       "low": 21.29,
       "close": 21.34,
-      "adj_close": 18.36,
+      "adj_close": 17.48,
       "volume": 71124724
     },
     {
@@ -4058,7 +4047,7 @@
       "high": 21.37,
       "low": 21.27,
       "close": 21.34,
-      "adj_close": 18.36,
+      "adj_close": 17.48,
       "volume": 48798979
     },
     {
@@ -4067,7 +4056,7 @@
       "high": 21.38,
       "low": 21.27,
       "close": 21.36,
-      "adj_close": 18.38,
+      "adj_close": 17.5,
       "volume": 49401594
     },
     {
@@ -4076,7 +4065,7 @@
       "high": 21.53,
       "low": 21.36,
       "close": 21.48,
-      "adj_close": 18.48,
+      "adj_close": 17.59,
       "volume": 45059047
     },
     {
@@ -4085,7 +4074,7 @@
       "high": 21.55,
       "low": 21.4,
       "close": 21.49,
-      "adj_close": 18.49,
+      "adj_close": 17.6,
       "volume": 50803266
     },
     {
@@ -4094,7 +4083,7 @@
       "high": 21.64,
       "low": 21.5,
       "close": 21.59,
-      "adj_close": 18.58,
+      "adj_close": 17.68,
       "volume": 46045092
     },
     {
@@ -4103,7 +4092,7 @@
       "high": 21.73,
       "low": 21.55,
       "close": 21.69,
-      "adj_close": 18.67,
+      "adj_close": 17.77,
       "volume": 58247511
     },
     {
@@ -4112,7 +4101,7 @@
       "high": 21.78,
       "low": 21.69,
       "close": 21.75,
-      "adj_close": 18.72,
+      "adj_close": 17.82,
       "volume": 41609632
     },
     {
@@ -4121,7 +4110,7 @@
       "high": 21.9,
       "low": 21.71,
       "close": 21.74,
-      "adj_close": 18.71,
+      "adj_close": 17.81,
       "volume": 57673864
     },
     {
@@ -4130,7 +4119,7 @@
       "high": 21.76,
       "low": 21.65,
       "close": 21.67,
-      "adj_close": 18.65,
+      "adj_close": 17.75,
       "volume": 62656856
     },
     {
@@ -4139,7 +4128,7 @@
       "high": 21.7,
       "low": 21.43,
       "close": 21.47,
-      "adj_close": 18.48,
+      "adj_close": 17.59,
       "volume": 84233818
     },
     {
@@ -4148,7 +4137,7 @@
       "high": 21.7,
       "low": 21.5,
       "close": 21.65,
-      "adj_close": 18.63,
+      "adj_close": 17.73,
       "volume": 41380294
     },
     {
@@ -4157,7 +4146,7 @@
       "high": 21.76,
       "low": 21.65,
       "close": 21.7,
-      "adj_close": 18.67,
+      "adj_close": 17.77,
       "volume": 39123254
     },
     {
@@ -4166,7 +4155,7 @@
       "high": 21.74,
       "low": 21.69,
       "close": 21.7,
-      "adj_close": 18.67,
+      "adj_close": 17.77,
       "volume": 38012796
     },
     {
@@ -4175,7 +4164,7 @@
       "high": 21.76,
       "low": 21.62,
       "close": 21.66,
-      "adj_close": 18.64,
+      "adj_close": 17.74,
       "volume": 50589518
     },
     {
@@ -4184,7 +4173,7 @@
       "high": 21.66,
       "low": 21.45,
       "close": 21.49,
-      "adj_close": 18.49,
+      "adj_close": 17.6,
       "volume": 91148356
     },
     {
@@ -4193,7 +4182,7 @@
       "high": 21.53,
       "low": 21.44,
       "close": 21.48,
-      "adj_close": 18.48,
+      "adj_close": 17.59,
       "volume": 50447059
     },
     {
@@ -4202,7 +4191,7 @@
       "high": 21.47,
       "low": 21.28,
       "close": 21.3,
-      "adj_close": 18.33,
+      "adj_close": 17.45,
       "volume": 129046868
     },
     {
@@ -4211,7 +4200,7 @@
       "high": 21.35,
       "low": 21.0,
       "close": 21.32,
-      "adj_close": 18.35,
+      "adj_close": 17.46,
       "volume": 86183716
     },
     {
@@ -4220,7 +4209,7 @@
       "high": 21.46,
       "low": 21.16,
       "close": 21.45,
-      "adj_close": 18.46,
+      "adj_close": 17.57,
       "volume": 62161477
     },
     {
@@ -4229,7 +4218,7 @@
       "high": 21.58,
       "low": 21.43,
       "close": 21.51,
-      "adj_close": 18.51,
+      "adj_close": 17.62,
       "volume": 51596512
     },
     {
@@ -4238,7 +4227,7 @@
       "high": 21.52,
       "low": 21.44,
       "close": 21.5,
-      "adj_close": 18.5,
+      "adj_close": 17.61,
       "volume": 40104754
     },
     {
@@ -4247,7 +4236,7 @@
       "high": 21.56,
       "low": 21.48,
       "close": 21.49,
-      "adj_close": 18.49,
+      "adj_close": 17.6,
       "volume": 68150284
     },
     {
@@ -4256,7 +4245,7 @@
       "high": 21.51,
       "low": 21.47,
       "close": 21.49,
-      "adj_close": 18.49,
+      "adj_close": 17.6,
       "volume": 56313057
     },
     {
@@ -4265,7 +4254,7 @@
       "high": 21.49,
       "low": 21.38,
       "close": 21.43,
-      "adj_close": 18.44,
+      "adj_close": 17.55,
       "volume": 68745896
     },
     {
@@ -4274,7 +4263,7 @@
       "high": 21.54,
       "low": 21.43,
       "close": 21.5,
-      "adj_close": 18.5,
+      "adj_close": 17.61,
       "volume": 61372002
     },
     {
@@ -4283,7 +4272,7 @@
       "high": 21.67,
       "low": 21.49,
       "close": 21.55,
-      "adj_close": 18.54,
+      "adj_close": 17.65,
       "volume": 62150830
     },
     {
@@ -4292,7 +4281,7 @@
       "high": 21.71,
       "low": 21.55,
       "close": 21.67,
-      "adj_close": 18.65,
+      "adj_close": 17.75,
       "volume": 66281825
     },
     {
@@ -4301,7 +4290,7 @@
       "high": 21.71,
       "low": 21.6,
       "close": 21.65,
-      "adj_close": 18.63,
+      "adj_close": 17.73,
       "volume": 39745277
     },
     {
@@ -4310,7 +4299,7 @@
       "high": 21.62,
       "low": 21.56,
       "close": 21.58,
-      "adj_close": 18.57,
+      "adj_close": 17.68,
       "volume": 63943857
     },
     {
@@ -4319,7 +4308,7 @@
       "high": 21.59,
       "low": 21.48,
       "close": 21.54,
-      "adj_close": 18.54,
+      "adj_close": 17.64,
       "volume": 53735863
     },
     {
@@ -4328,7 +4317,7 @@
       "high": 21.54,
       "low": 21.34,
       "close": 21.42,
-      "adj_close": 18.43,
+      "adj_close": 17.55,
       "volume": 118836927
     },
     {
@@ -4337,7 +4326,7 @@
       "high": 21.58,
       "low": 21.43,
       "close": 21.55,
-      "adj_close": 18.54,
+      "adj_close": 17.65,
       "volume": 32564264
     },
     {
@@ -4346,7 +4335,7 @@
       "high": 21.56,
       "low": 21.45,
       "close": 21.46,
-      "adj_close": 18.47,
+      "adj_close": 17.58,
       "volume": 44748345
     },
     {
@@ -4355,7 +4344,7 @@
       "high": 21.68,
       "low": 21.52,
       "close": 21.55,
-      "adj_close": 18.54,
+      "adj_close": 17.65,
       "volume": 51932872
     },
     {
@@ -4364,7 +4353,7 @@
       "high": 21.55,
       "low": 21.45,
       "close": 21.45,
-      "adj_close": 18.46,
+      "adj_close": 17.57,
       "volume": 65205939
     },
     {
@@ -4373,7 +4362,7 @@
       "high": 21.52,
       "low": 21.43,
       "close": 21.44,
-      "adj_close": 18.45,
+      "adj_close": 17.56,
       "volume": 71684906
     },
     {
@@ -4382,7 +4371,7 @@
       "high": 21.54,
       "low": 21.38,
       "close": 21.44,
-      "adj_close": 18.45,
+      "adj_close": 17.56,
       "volume": 69202920
     },
     {
@@ -4391,7 +4380,7 @@
       "high": 21.53,
       "low": 21.33,
       "close": 21.33,
-      "adj_close": 18.36,
+      "adj_close": 17.47,
       "volume": 172708846
     },
     {
@@ -4400,7 +4389,7 @@
       "high": 21.38,
       "low": 21.15,
       "close": 21.2,
-      "adj_close": 18.24,
+      "adj_close": 17.36,
       "volume": 155622693
     },
     {
@@ -4409,7 +4398,7 @@
       "high": 21.37,
       "low": 21.17,
       "close": 21.3,
-      "adj_close": 18.33,
+      "adj_close": 17.45,
       "volume": 109601494
     },
     {
@@ -4418,7 +4407,7 @@
       "high": 21.3,
       "low": 21.24,
       "close": 21.28,
-      "adj_close": 18.31,
+      "adj_close": 17.43,
       "volume": 75916348
     },
     {
@@ -4427,7 +4416,7 @@
       "high": 21.54,
       "low": 21.34,
       "close": 21.47,
-      "adj_close": 18.48,
+      "adj_close": 17.59,
       "volume": 60751261
     },
     {
@@ -4436,7 +4425,7 @@
       "high": 21.6,
       "low": 21.47,
       "close": 21.5,
-      "adj_close": 18.5,
+      "adj_close": 17.61,
       "volume": 60386354
     },
     {
@@ -4445,7 +4434,7 @@
       "high": 21.58,
       "low": 21.49,
       "close": 21.51,
-      "adj_close": 18.51,
+      "adj_close": 17.62,
       "volume": 82793907
     },
     {
@@ -4454,7 +4443,7 @@
       "high": 21.58,
       "low": 21.5,
       "close": 21.53,
-      "adj_close": 18.53,
+      "adj_close": 17.64,
       "volume": 76117019
     },
     {
@@ -4463,7 +4452,7 @@
       "high": 21.6,
       "low": 21.53,
       "close": 21.58,
-      "adj_close": 18.57,
+      "adj_close": 17.68,
       "volume": 99071084
     },
     {
@@ -4472,7 +4461,7 @@
       "high": 21.64,
       "low": 21.5,
       "close": 21.51,
-      "adj_close": 18.51,
+      "adj_close": 17.62,
       "volume": 122775032
     },
     {
@@ -4481,7 +4470,7 @@
       "high": 21.68,
       "low": 21.55,
       "close": 21.68,
-      "adj_close": 18.66,
+      "adj_close": 17.76,
       "volume": 101903898
     },
     {
@@ -4490,7 +4479,7 @@
       "high": 21.81,
       "low": 21.71,
       "close": 21.79,
-      "adj_close": 18.75,
+      "adj_close": 17.85,
       "volume": 177006171
     },
     {
@@ -4499,7 +4488,7 @@
       "high": 21.41,
       "low": 21.28,
       "close": 21.35,
-      "adj_close": 18.84,
+      "adj_close": 17.93,
       "volume": 116605164
     },
     {
@@ -4508,7 +4497,7 @@
       "high": 21.4,
       "low": 21.27,
       "close": 21.29,
-      "adj_close": 18.79,
+      "adj_close": 17.88,
       "volume": 92279842
     },
     {
@@ -4517,7 +4506,7 @@
       "high": 21.38,
       "low": 21.3,
       "close": 21.34,
-      "adj_close": 18.83,
+      "adj_close": 17.92,
       "volume": 52975452
     },
     {
@@ -4526,7 +4515,7 @@
       "high": 21.45,
       "low": 21.32,
       "close": 21.45,
-      "adj_close": 18.93,
+      "adj_close": 18.02,
       "volume": 71450291
     },
     {
@@ -4535,7 +4524,7 @@
       "high": 21.52,
       "low": 21.45,
       "close": 21.46,
-      "adj_close": 18.94,
+      "adj_close": 18.02,
       "volume": 66410540
     },
     {
@@ -4544,7 +4533,7 @@
       "high": 21.51,
       "low": 21.39,
       "close": 21.44,
-      "adj_close": 18.92,
+      "adj_close": 18.01,
       "volume": 81390945
     },
     {
@@ -4553,7 +4542,7 @@
       "high": 21.51,
       "low": 21.4,
       "close": 21.44,
-      "adj_close": 18.92,
+      "adj_close": 18.01,
       "volume": 63739086
     },
     {
@@ -4562,7 +4551,7 @@
       "high": 21.45,
       "low": 21.32,
       "close": 21.34,
-      "adj_close": 18.83,
+      "adj_close": 17.92,
       "volume": 88840639
     },
     {
@@ -4571,7 +4560,7 @@
       "high": 21.33,
       "low": 21.09,
       "close": 21.19,
-      "adj_close": 18.7,
+      "adj_close": 17.8,
       "volume": 174995681
     },
     {
@@ -4580,7 +4569,7 @@
       "high": 21.39,
       "low": 21.23,
       "close": 21.28,
-      "adj_close": 18.78,
+      "adj_close": 17.87,
       "volume": 57088920
     },
     {
@@ -4589,7 +4578,7 @@
       "high": 21.39,
       "low": 21.2,
       "close": 21.22,
-      "adj_close": 18.72,
+      "adj_close": 17.82,
       "volume": 54329818
     },
     {
@@ -4598,7 +4587,7 @@
       "high": 21.38,
       "low": 21.19,
       "close": 21.2,
-      "adj_close": 18.71,
+      "adj_close": 17.81,
       "volume": 81426525
     },
     {
@@ -4607,7 +4596,7 @@
       "high": 21.21,
       "low": 21.15,
       "close": 21.15,
-      "adj_close": 18.66,
+      "adj_close": 17.76,
       "volume": 84616370
     },
     {
@@ -4616,7 +4605,7 @@
       "high": 21.3,
       "low": 21.06,
       "close": 21.2,
-      "adj_close": 18.71,
+      "adj_close": 17.81,
       "volume": 164432130
     },
     {
@@ -4625,7 +4614,7 @@
       "high": 21.28,
       "low": 21.18,
       "close": 21.27,
-      "adj_close": 18.77,
+      "adj_close": 17.87,
       "volume": 73455903
     },
     {
@@ -4634,7 +4623,7 @@
       "high": 21.43,
       "low": 21.31,
       "close": 21.4,
-      "adj_close": 18.88,
+      "adj_close": 17.97,
       "volume": 99565947
     },
     {
@@ -4643,7 +4632,7 @@
       "high": 21.19,
       "low": 20.99,
       "close": 21.16,
-      "adj_close": 18.67,
+      "adj_close": 17.77,
       "volume": 151841701
     },
     {
@@ -4652,7 +4641,7 @@
       "high": 21.55,
       "low": 21.21,
       "close": 21.25,
-      "adj_close": 18.75,
+      "adj_close": 17.85,
       "volume": 142855519
     },
     {
@@ -4661,7 +4650,7 @@
       "high": 21.26,
       "low": 21.15,
       "close": 21.21,
-      "adj_close": 18.72,
+      "adj_close": 17.81,
       "volume": 72603809
     },
     {
@@ -4670,7 +4659,7 @@
       "high": 21.43,
       "low": 21.25,
       "close": 21.35,
-      "adj_close": 18.84,
+      "adj_close": 17.93,
       "volume": 73287572
     },
     {
@@ -4679,7 +4668,7 @@
       "high": 21.48,
       "low": 21.34,
       "close": 21.34,
-      "adj_close": 18.83,
+      "adj_close": 17.92,
       "volume": 71191050
     },
     {
@@ -4688,7 +4677,7 @@
       "high": 21.46,
       "low": 21.31,
       "close": 21.33,
-      "adj_close": 18.82,
+      "adj_close": 17.92,
       "volume": 59462036
     },
     {
@@ -4697,7 +4686,7 @@
       "high": 21.5,
       "low": 21.39,
       "close": 21.42,
-      "adj_close": 18.9,
+      "adj_close": 17.99,
       "volume": 116210620
     },
     {
@@ -4706,7 +4695,7 @@
       "high": 21.49,
       "low": 21.35,
       "close": 21.45,
-      "adj_close": 18.93,
+      "adj_close": 18.02,
       "volume": 68206194
     },
     {
@@ -4715,7 +4704,7 @@
       "high": 21.44,
       "low": 21.36,
       "close": 21.39,
-      "adj_close": 18.87,
+      "adj_close": 17.97,
       "volume": 38990129
     },
     {
@@ -4724,7 +4713,7 @@
       "high": 21.67,
       "low": 21.48,
       "close": 21.56,
-      "adj_close": 19.02,
+      "adj_close": 18.11,
       "volume": 118037135
     },
     {
@@ -4733,7 +4722,7 @@
       "high": 21.62,
       "low": 21.48,
       "close": 21.48,
-      "adj_close": 18.95,
+      "adj_close": 18.04,
       "volume": 44064497
     },
     {
@@ -4742,7 +4731,7 @@
       "high": 21.62,
       "low": 21.51,
       "close": 21.55,
-      "adj_close": 19.02,
+      "adj_close": 18.1,
       "volume": 87807329
     },
     {
@@ -4751,7 +4740,7 @@
       "high": 21.69,
       "low": 21.55,
       "close": 21.68,
-      "adj_close": 19.13,
+      "adj_close": 18.21,
       "volume": 100661994
     },
     {
@@ -4760,7 +4749,7 @@
       "high": 21.72,
       "low": 21.57,
       "close": 21.57,
-      "adj_close": 19.03,
+      "adj_close": 18.12,
       "volume": 50329661
     },
     {
@@ -4769,7 +4758,7 @@
       "high": 21.7,
       "low": 21.53,
       "close": 21.59,
-      "adj_close": 19.05,
+      "adj_close": 18.13,
       "volume": 55485711
     },
     {
@@ -4778,7 +4767,7 @@
       "high": 21.73,
       "low": 21.51,
       "close": 21.53,
-      "adj_close": 19.0,
+      "adj_close": 18.08,
       "volume": 60667071
     },
     {
@@ -4787,7 +4776,7 @@
       "high": 21.43,
       "low": 21.21,
       "close": 21.41,
-      "adj_close": 18.89,
+      "adj_close": 17.98,
       "volume": 99867336
     },
     {
@@ -4796,7 +4785,7 @@
       "high": 21.59,
       "low": 21.44,
       "close": 21.58,
-      "adj_close": 19.04,
+      "adj_close": 18.13,
       "volume": 54302922
     },
     {
@@ -4805,7 +4794,7 @@
       "high": 21.48,
       "low": 21.38,
       "close": 21.4,
-      "adj_close": 18.88,
+      "adj_close": 17.97,
       "volume": 47663914
     },
     {
@@ -4814,7 +4803,7 @@
       "high": 21.44,
       "low": 21.36,
       "close": 21.43,
-      "adj_close": 18.91,
+      "adj_close": 18.0,
       "volume": 40035751
     },
     {
@@ -4823,7 +4812,7 @@
       "high": 21.65,
       "low": 21.49,
       "close": 21.5,
-      "adj_close": 18.97,
+      "adj_close": 18.06,
       "volume": 64768731
     },
     {
@@ -4832,7 +4821,7 @@
       "high": 21.74,
       "low": 21.56,
       "close": 21.66,
-      "adj_close": 19.11,
+      "adj_close": 18.19,
       "volume": 109413197
     },
     {
@@ -4841,7 +4830,7 @@
       "high": 21.85,
       "low": 21.7,
       "close": 21.75,
-      "adj_close": 19.19,
+      "adj_close": 18.27,
       "volume": 93414711
     },
     {
@@ -4850,7 +4839,7 @@
       "high": 21.73,
       "low": 21.46,
       "close": 21.58,
-      "adj_close": 19.04,
+      "adj_close": 18.13,
       "volume": 61622215
     },
     {
@@ -4859,7 +4848,7 @@
       "high": 21.58,
       "low": 21.45,
       "close": 21.46,
-      "adj_close": 18.94,
+      "adj_close": 18.02,
       "volume": 49570423
     },
     {
@@ -4868,7 +4857,7 @@
       "high": 21.44,
       "low": 21.23,
       "close": 21.24,
-      "adj_close": 18.74,
+      "adj_close": 17.84,
       "volume": 119801113
     },
     {
@@ -4877,7 +4866,7 @@
       "high": 21.33,
       "low": 21.14,
       "close": 21.16,
-      "adj_close": 18.67,
+      "adj_close": 17.77,
       "volume": 78805077
     },
     {
@@ -4886,7 +4875,7 @@
       "high": 21.51,
       "low": 21.24,
       "close": 21.33,
-      "adj_close": 18.82,
+      "adj_close": 17.92,
       "volume": 44194679
     },
     {
@@ -4895,7 +4884,7 @@
       "high": 21.24,
       "low": 21.06,
       "close": 21.13,
-      "adj_close": 18.65,
+      "adj_close": 17.75,
       "volume": 126020353
     },
     {
@@ -4904,7 +4893,7 @@
       "high": 21.33,
       "low": 21.14,
       "close": 21.32,
-      "adj_close": 18.81,
+      "adj_close": 17.91,
       "volume": 46934641
     },
     {
@@ -4913,7 +4902,7 @@
       "high": 21.49,
       "low": 21.34,
       "close": 21.37,
-      "adj_close": 18.86,
+      "adj_close": 17.95,
       "volume": 42188568
     },
     {
@@ -4922,7 +4911,7 @@
       "high": 21.53,
       "low": 21.37,
       "close": 21.41,
-      "adj_close": 18.89,
+      "adj_close": 17.98,
       "volume": 42184560
     },
     {
@@ -4931,7 +4920,7 @@
       "high": 21.55,
       "low": 21.37,
       "close": 21.54,
-      "adj_close": 19.01,
+      "adj_close": 18.09,
       "volume": 47273028
     },
     {
@@ -4940,7 +4929,7 @@
       "high": 21.54,
       "low": 21.46,
       "close": 21.47,
-      "adj_close": 18.95,
+      "adj_close": 18.03,
       "volume": 36979489
     },
     {
@@ -4949,7 +4938,7 @@
       "high": 21.57,
       "low": 21.42,
       "close": 21.45,
-      "adj_close": 18.93,
+      "adj_close": 18.02,
       "volume": 42609522
     },
     {
@@ -4958,7 +4947,7 @@
       "high": 21.63,
       "low": 21.52,
       "close": 21.61,
-      "adj_close": 19.07,
+      "adj_close": 18.15,
       "volume": 49217301
     },
     {
@@ -4967,7 +4956,7 @@
       "high": 21.72,
       "low": 21.63,
       "close": 21.68,
-      "adj_close": 19.13,
+      "adj_close": 18.21,
       "volume": 52405024
     },
     {
@@ -4976,7 +4965,7 @@
       "high": 21.88,
       "low": 21.73,
       "close": 21.83,
-      "adj_close": 19.26,
+      "adj_close": 18.34,
       "volume": 73588013
     },
     {
@@ -4985,7 +4974,7 @@
       "high": 21.87,
       "low": 21.79,
       "close": 21.84,
-      "adj_close": 19.27,
+      "adj_close": 18.34,
       "volume": 57839432
     },
     {
@@ -4994,7 +4983,7 @@
       "high": 21.92,
       "low": 21.84,
       "close": 21.91,
-      "adj_close": 19.33,
+      "adj_close": 18.4,
       "volume": 74343365
     },
     {
@@ -5003,7 +4992,7 @@
       "high": 21.98,
       "low": 21.9,
       "close": 21.94,
-      "adj_close": 19.36,
+      "adj_close": 18.43,
       "volume": 46731646
     },
     {
@@ -5012,7 +5001,7 @@
       "high": 21.99,
       "low": 21.9,
       "close": 21.93,
-      "adj_close": 19.35,
+      "adj_close": 18.42,
       "volume": 67714481
     },
     {
@@ -5021,7 +5010,7 @@
       "high": 22.01,
       "low": 21.9,
       "close": 21.96,
-      "adj_close": 19.38,
+      "adj_close": 18.44,
       "volume": 78714880
     },
     {
@@ -5030,7 +5019,7 @@
       "high": 22.25,
       "low": 22.04,
       "close": 22.17,
-      "adj_close": 19.56,
+      "adj_close": 18.62,
       "volume": 138176513
     },
     {
@@ -5039,7 +5028,7 @@
       "high": 22.2,
       "low": 21.91,
       "close": 22.19,
-      "adj_close": 19.58,
+      "adj_close": 18.64,
       "volume": 142300295
     },
     {
@@ -5048,7 +5037,7 @@
       "high": 21.67,
       "low": 21.45,
       "close": 21.64,
-      "adj_close": 19.57,
+      "adj_close": 18.63,
       "volume": 151401797
     },
     {
@@ -5057,7 +5046,7 @@
       "high": 22.2,
       "low": 21.75,
       "close": 22.1,
-      "adj_close": 19.99,
+      "adj_close": 19.03,
       "volume": 208304120
     },
     {
@@ -5066,7 +5055,7 @@
       "high": 22.24,
       "low": 22.05,
       "close": 22.15,
-      "adj_close": 20.03,
+      "adj_close": 19.07,
       "volume": 83831189
     },
     {
@@ -5075,7 +5064,7 @@
       "high": 22.32,
       "low": 22.15,
       "close": 22.31,
-      "adj_close": 20.18,
+      "adj_close": 19.21,
       "volume": 109612209
     },
     {
@@ -5084,7 +5073,7 @@
       "high": 22.55,
       "low": 22.41,
       "close": 22.54,
-      "adj_close": 20.39,
+      "adj_close": 19.4,
       "volume": 94117184
     },
     {
@@ -5093,7 +5082,7 @@
       "high": 22.58,
       "low": 22.38,
       "close": 22.46,
-      "adj_close": 20.31,
+      "adj_close": 19.34,
       "volume": 65025326
     },
     {
@@ -5102,7 +5091,7 @@
       "high": 22.62,
       "low": 22.46,
       "close": 22.5,
-      "adj_close": 20.35,
+      "adj_close": 19.37,
       "volume": 63016450
     },
     {
@@ -5111,7 +5100,7 @@
       "high": 22.58,
       "low": 22.43,
       "close": 22.48,
-      "adj_close": 20.33,
+      "adj_close": 19.35,
       "volume": 41327343
     },
     {
@@ -5120,7 +5109,7 @@
       "high": 22.57,
       "low": 22.41,
       "close": 22.49,
-      "adj_close": 20.34,
+      "adj_close": 19.36,
       "volume": 75204552
     },
     {
@@ -5129,7 +5118,7 @@
       "high": 22.48,
       "low": 22.4,
       "close": 22.48,
-      "adj_close": 20.33,
+      "adj_close": 19.35,
       "volume": 47127136
     },
     {
@@ -5138,7 +5127,7 @@
       "high": 22.5,
       "low": 22.34,
       "close": 22.4,
-      "adj_close": 20.26,
+      "adj_close": 19.28,
       "volume": 58766619
     },
     {
@@ -5147,7 +5136,7 @@
       "high": 22.5,
       "low": 22.39,
       "close": 22.4,
-      "adj_close": 20.26,
+      "adj_close": 19.28,
       "volume": 67521161
     },
     {
@@ -5156,7 +5145,7 @@
       "high": 22.5,
       "low": 22.31,
       "close": 22.42,
-      "adj_close": 20.28,
+      "adj_close": 19.3,
       "volume": 146300746
     },
     {
@@ -5165,7 +5154,7 @@
       "high": 22.56,
       "low": 22.42,
       "close": 22.53,
-      "adj_close": 20.38,
+      "adj_close": 19.4,
       "volume": 96352996
     },
     {
@@ -5174,7 +5163,7 @@
       "high": 22.93,
       "low": 22.59,
       "close": 22.92,
-      "adj_close": 20.73,
+      "adj_close": 19.73,
       "volume": 181607582
     },
     {
@@ -5183,7 +5172,7 @@
       "high": 23.17,
       "low": 22.91,
       "close": 22.93,
-      "adj_close": 20.74,
+      "adj_close": 19.74,
       "volume": 116202929
     },
     {
@@ -5192,7 +5181,7 @@
       "high": 23.05,
       "low": 22.79,
       "close": 22.94,
-      "adj_close": 20.75,
+      "adj_close": 19.75,
       "volume": 65890211
     },
     {
@@ -5201,7 +5190,7 @@
       "high": 23.15,
       "low": 23.03,
       "close": 23.13,
-      "adj_close": 20.92,
+      "adj_close": 19.91,
       "volume": 92993024
     },
     {
@@ -5210,7 +5199,7 @@
       "high": 23.26,
       "low": 23.01,
       "close": 23.17,
-      "adj_close": 20.96,
+      "adj_close": 19.95,
       "volume": 91260356
     },
     {
@@ -5219,7 +5208,7 @@
       "high": 23.34,
       "low": 23.23,
       "close": 23.25,
-      "adj_close": 21.03,
+      "adj_close": 20.02,
       "volume": 70463863
     },
     {
@@ -5228,7 +5217,7 @@
       "high": 23.38,
       "low": 23.27,
       "close": 23.35,
-      "adj_close": 21.12,
+      "adj_close": 20.1,
       "volume": 72767429
     },
     {
@@ -5237,7 +5226,7 @@
       "high": 23.58,
       "low": 23.36,
       "close": 23.54,
-      "adj_close": 21.29,
+      "adj_close": 20.26,
       "volume": 109581697
     },
     {
@@ -5246,7 +5235,7 @@
       "high": 23.96,
       "low": 23.54,
       "close": 23.85,
-      "adj_close": 21.57,
+      "adj_close": 20.53,
       "volume": 115643756
     },
     {
@@ -5255,7 +5244,7 @@
       "high": 24.09,
       "low": 23.73,
       "close": 23.98,
-      "adj_close": 21.69,
+      "adj_close": 20.64,
       "volume": 102773290
     },
     {
@@ -5264,7 +5253,7 @@
       "high": 24.08,
       "low": 23.72,
       "close": 23.76,
-      "adj_close": 21.49,
+      "adj_close": 20.45,
       "volume": 122045170
     },
     {
@@ -5273,7 +5262,7 @@
       "high": 24.12,
       "low": 23.82,
       "close": 23.85,
-      "adj_close": 21.57,
+      "adj_close": 20.53,
       "volume": 72292107
     },
     {
@@ -5282,7 +5271,7 @@
       "high": 23.95,
       "low": 23.63,
       "close": 23.72,
-      "adj_close": 21.45,
+      "adj_close": 20.42,
       "volume": 68648081
     },
     {
@@ -5291,7 +5280,7 @@
       "high": 24.0,
       "low": 23.65,
       "close": 23.93,
-      "adj_close": 21.64,
+      "adj_close": 20.6,
       "volume": 81376529
     },
     {
@@ -5300,7 +5289,7 @@
       "high": 24.32,
       "low": 24.09,
       "close": 24.26,
-      "adj_close": 21.94,
+      "adj_close": 20.88,
       "volume": 166907654
     },
     {
@@ -5309,7 +5298,7 @@
       "high": 24.49,
       "low": 24.23,
       "close": 24.3,
-      "adj_close": 21.98,
+      "adj_close": 20.92,
       "volume": 72961630
     },
     {
@@ -5318,7 +5307,7 @@
       "high": 24.16,
       "low": 23.93,
       "close": 23.99,
-      "adj_close": 21.7,
+      "adj_close": 20.65,
       "volume": 102850649
     },
     {
@@ -5327,7 +5316,7 @@
       "high": 23.82,
       "low": 23.36,
       "close": 23.44,
-      "adj_close": 21.2,
+      "adj_close": 20.18,
       "volume": 117931032
     },
     {
@@ -5336,7 +5325,7 @@
       "high": 23.28,
       "low": 22.93,
       "close": 23.08,
-      "adj_close": 20.87,
+      "adj_close": 19.87,
       "volume": 120781484
     },
     {
@@ -5345,7 +5334,7 @@
       "high": 23.5,
       "low": 23.21,
       "close": 23.32,
-      "adj_close": 21.09,
+      "adj_close": 20.08,
       "volume": 46900174
     },
     {
@@ -5354,7 +5343,7 @@
       "high": 23.52,
       "low": 23.18,
       "close": 23.42,
-      "adj_close": 21.18,
+      "adj_close": 20.16,
       "volume": 44512320
     },
     {
@@ -5363,7 +5352,7 @@
       "high": 23.43,
       "low": 23.24,
       "close": 23.31,
-      "adj_close": 21.08,
+      "adj_close": 20.07,
       "volume": 55634593
     },
     {
@@ -5372,7 +5361,7 @@
       "high": 23.3,
       "low": 22.98,
       "close": 23.26,
-      "adj_close": 21.04,
+      "adj_close": 20.02,
       "volume": 48142628
     },
     {
@@ -5381,7 +5370,7 @@
       "high": 23.63,
       "low": 23.46,
       "close": 23.5,
-      "adj_close": 21.25,
+      "adj_close": 20.23,
       "volume": 59175655
     },
     {
@@ -5390,7 +5379,7 @@
       "high": 23.63,
       "low": 23.55,
       "close": 23.61,
-      "adj_close": 21.35,
+      "adj_close": 20.33,
       "volume": 63319059
     },
     {
@@ -5399,7 +5388,7 @@
       "high": 23.76,
       "low": 23.59,
       "close": 23.72,
-      "adj_close": 21.45,
+      "adj_close": 20.42,
       "volume": 98872360
     },
     {
@@ -5408,7 +5397,7 @@
       "high": 24.27,
       "low": 23.97,
       "close": 24.12,
-      "adj_close": 21.81,
+      "adj_close": 20.76,
       "volume": 167450842
     },
     {
@@ -5417,7 +5406,7 @@
       "high": 24.35,
       "low": 24.15,
       "close": 24.3,
-      "adj_close": 21.98,
+      "adj_close": 20.92,
       "volume": 127469958
     },
     {
@@ -5426,7 +5415,7 @@
       "high": 24.38,
       "low": 24.2,
       "close": 24.27,
-      "adj_close": 21.95,
+      "adj_close": 20.89,
       "volume": 138678080
     },
     {
@@ -5435,7 +5424,7 @@
       "high": 24.64,
       "low": 24.28,
       "close": 24.6,
-      "adj_close": 22.25,
+      "adj_close": 21.18,
       "volume": 159640482
     },
     {
@@ -5444,7 +5433,7 @@
       "high": 24.45,
       "low": 24.2,
       "close": 24.34,
-      "adj_close": 22.01,
+      "adj_close": 20.95,
       "volume": 133777479
     },
     {
@@ -5453,7 +5442,7 @@
       "high": 24.68,
       "low": 24.21,
       "close": 24.31,
-      "adj_close": 21.99,
+      "adj_close": 20.93,
       "volume": 348313443
     },
     {
@@ -5462,7 +5451,7 @@
       "high": 24.11,
       "low": 23.45,
       "close": 23.45,
-      "adj_close": 21.21,
+      "adj_close": 20.19,
       "volume": 505529414
     },
     {
@@ -5471,7 +5460,7 @@
       "high": 24.06,
       "low": 23.52,
       "close": 23.71,
-      "adj_close": 21.44,
+      "adj_close": 20.41,
       "volume": 244091290
     },
     {
@@ -5480,7 +5469,7 @@
       "high": 23.82,
       "low": 23.49,
       "close": 23.71,
-      "adj_close": 21.44,
+      "adj_close": 20.41,
       "volume": 139242482
     },
     {
@@ -5489,7 +5478,7 @@
       "high": 23.07,
       "low": 22.56,
       "close": 23.04,
-      "adj_close": 20.84,
+      "adj_close": 19.83,
       "volume": 420888017
     },
     {
@@ -5498,7 +5487,7 @@
       "high": 23.66,
       "low": 23.09,
       "close": 23.24,
-      "adj_close": 21.02,
+      "adj_close": 20.01,
       "volume": 174019829
     },
     {
@@ -5507,7 +5496,7 @@
       "high": 23.82,
       "low": 23.55,
       "close": 23.79,
-      "adj_close": 21.52,
+      "adj_close": 20.48,
       "volume": 113139495
     },
     {
@@ -5516,7 +5505,7 @@
       "high": 23.8,
       "low": 23.57,
       "close": 23.7,
-      "adj_close": 21.43,
+      "adj_close": 20.4,
       "volume": 174161903
     },
     {
@@ -5525,7 +5514,7 @@
       "high": 23.7,
       "low": 23.41,
       "close": 23.65,
-      "adj_close": 21.39,
+      "adj_close": 20.36,
       "volume": 239083236
     },
     {
@@ -5534,7 +5523,7 @@
       "high": 24.0,
       "low": 23.74,
       "close": 23.91,
-      "adj_close": 21.62,
+      "adj_close": 20.58,
       "volume": 298717072
     },
     {
@@ -5543,7 +5532,7 @@
       "high": 23.45,
       "low": 23.22,
       "close": 23.27,
-      "adj_close": 21.76,
+      "adj_close": 20.71,
       "volume": 149748077
     },
     {
@@ -5552,7 +5541,7 @@
       "high": 23.49,
       "low": 23.29,
       "close": 23.36,
-      "adj_close": 21.84,
+      "adj_close": 20.79,
       "volume": 95905277
     },
     {
@@ -5561,7 +5550,7 @@
       "high": 23.2,
       "low": 23.0,
       "close": 23.0,
-      "adj_close": 21.5,
+      "adj_close": 20.47,
       "volume": 175759270
     },
     {
@@ -5570,7 +5559,7 @@
       "high": 23.09,
       "low": 22.82,
       "close": 22.97,
-      "adj_close": 21.47,
+      "adj_close": 20.44,
       "volume": 125526113
     },
     {
@@ -5579,7 +5568,7 @@
       "high": 22.53,
       "low": 22.38,
       "close": 22.44,
-      "adj_close": 20.98,
+      "adj_close": 19.97,
       "volume": 277330387
     },
     {
@@ -5588,7 +5577,7 @@
       "high": 22.64,
       "low": 22.26,
       "close": 22.41,
-      "adj_close": 20.95,
+      "adj_close": 19.94,
       "volume": 130950452
     },
     {
@@ -5597,7 +5586,7 @@
       "high": 22.86,
       "low": 22.69,
       "close": 22.85,
-      "adj_close": 21.36,
+      "adj_close": 20.33,
       "volume": 82527539
     },
     {
@@ -5606,7 +5595,7 @@
       "high": 22.91,
       "low": 22.63,
       "close": 22.63,
-      "adj_close": 21.16,
+      "adj_close": 20.14,
       "volume": 89717292
     },
     {
@@ -5615,7 +5604,7 @@
       "high": 22.59,
       "low": 22.38,
       "close": 22.52,
-      "adj_close": 21.05,
+      "adj_close": 20.04,
       "volume": 91815289
     },
     {
@@ -5624,7 +5613,7 @@
       "high": 22.38,
       "low": 22.06,
       "close": 22.3,
-      "adj_close": 20.85,
+      "adj_close": 19.84,
       "volume": 115381226
     },
     {
@@ -5633,7 +5622,7 @@
       "high": 22.27,
       "low": 22.0,
       "close": 22.02,
-      "adj_close": 20.59,
+      "adj_close": 19.6,
       "volume": 169145169
     },
     {
@@ -5642,7 +5631,7 @@
       "high": 22.55,
       "low": 22.35,
       "close": 22.5,
-      "adj_close": 21.04,
+      "adj_close": 20.02,
       "volume": 63484959
     },
     {
@@ -5651,7 +5640,7 @@
       "high": 22.69,
       "low": 22.24,
       "close": 22.3,
-      "adj_close": 20.85,
+      "adj_close": 19.84,
       "volume": 77763471
     },
     {
@@ -5660,7 +5649,7 @@
       "high": 22.64,
       "low": 22.4,
       "close": 22.62,
-      "adj_close": 21.15,
+      "adj_close": 20.13,
       "volume": 61380677
     },
     {
@@ -5669,7 +5658,7 @@
       "high": 23.0,
       "low": 22.83,
       "close": 23.0,
-      "adj_close": 21.5,
+      "adj_close": 20.47,
       "volume": 99285181
     },
     {
@@ -5678,7 +5667,7 @@
       "high": 23.01,
       "low": 22.81,
       "close": 22.86,
-      "adj_close": 21.37,
+      "adj_close": 20.34,
       "volume": 65406640
     },
     {
@@ -5687,7 +5676,7 @@
       "high": 23.0,
       "low": 22.9,
       "close": 22.93,
-      "adj_close": 21.44,
+      "adj_close": 20.41,
       "volume": 58759575
     },
     {
@@ -5696,7 +5685,7 @@
       "high": 22.85,
       "low": 22.7,
       "close": 22.81,
-      "adj_close": 21.33,
+      "adj_close": 20.3,
       "volume": 93876449
     },
     {
@@ -5705,7 +5694,7 @@
       "high": 22.99,
       "low": 22.88,
       "close": 22.91,
-      "adj_close": 21.42,
+      "adj_close": 20.39,
       "volume": 85898204
     },
     {
@@ -5714,7 +5703,7 @@
       "high": 23.04,
       "low": 22.94,
       "close": 22.97,
-      "adj_close": 21.47,
+      "adj_close": 20.44,
       "volume": 117421235
     },
     {
@@ -5723,7 +5712,7 @@
       "high": 23.39,
       "low": 23.23,
       "close": 23.3,
-      "adj_close": 21.78,
+      "adj_close": 20.73,
       "volume": 120877192
     },
     {
@@ -5732,7 +5721,7 @@
       "high": 23.44,
       "low": 23.29,
       "close": 23.43,
-      "adj_close": 21.91,
+      "adj_close": 20.85,
       "volume": 119221471
     },
     {
@@ -5741,7 +5730,7 @@
       "high": 23.75,
       "low": 23.62,
       "close": 23.67,
-      "adj_close": 22.13,
+      "adj_close": 21.06,
       "volume": 159307667
     },
     {
@@ -5750,7 +5739,7 @@
       "high": 23.72,
       "low": 23.53,
       "close": 23.64,
-      "adj_close": 22.1,
+      "adj_close": 21.04,
       "volume": 108498095
     },
     {
@@ -5759,7 +5748,7 @@
       "high": 23.95,
       "low": 23.72,
       "close": 23.94,
-      "adj_close": 22.38,
+      "adj_close": 21.3,
       "volume": 186700810
     },
     {
@@ -5768,7 +5757,7 @@
       "high": 24.01,
       "low": 23.3,
       "close": 23.45,
-      "adj_close": 21.92,
+      "adj_close": 20.87,
       "volume": 184719651
     },
     {
@@ -5777,7 +5766,7 @@
       "high": 23.66,
       "low": 23.36,
       "close": 23.5,
-      "adj_close": 21.97,
+      "adj_close": 20.91,
       "volume": 97340493
     },
     {
@@ -5786,7 +5775,7 @@
       "high": 23.5,
       "low": 23.29,
       "close": 23.33,
-      "adj_close": 21.81,
+      "adj_close": 20.76,
       "volume": 160504001
     },
     {
@@ -5795,7 +5784,7 @@
       "high": 23.61,
       "low": 23.36,
       "close": 23.5,
-      "adj_close": 21.97,
+      "adj_close": 20.91,
       "volume": 133685352
     },
     {
@@ -5804,7 +5793,7 @@
       "high": 23.76,
       "low": 23.59,
       "close": 23.65,
-      "adj_close": 22.11,
+      "adj_close": 21.05,
       "volume": 113701783
     },
     {
@@ -5813,7 +5802,7 @@
       "high": 23.84,
       "low": 23.6,
       "close": 23.65,
-      "adj_close": 22.11,
+      "adj_close": 21.05,
       "volume": 103224977
     },
     {
@@ -5822,7 +5811,7 @@
       "high": 24.07,
       "low": 23.8,
       "close": 23.96,
-      "adj_close": 22.4,
+      "adj_close": 21.32,
       "volume": 191435926
     },
     {
@@ -5831,7 +5820,7 @@
       "high": 24.25,
       "low": 23.89,
       "close": 24.2,
-      "adj_close": 22.62,
+      "adj_close": 21.54,
       "volume": 190997242
     },
     {
@@ -5840,7 +5829,7 @@
       "high": 24.96,
       "low": 24.61,
       "close": 24.91,
-      "adj_close": 23.29,
+      "adj_close": 22.17,
       "volume": 296063277
     },
     {
@@ -5849,7 +5838,7 @@
       "high": 25.44,
       "low": 24.98,
       "close": 25.43,
-      "adj_close": 23.77,
+      "adj_close": 22.63,
       "volume": 228259468
     },
     {
@@ -5858,7 +5847,7 @@
       "high": 25.72,
       "low": 25.31,
       "close": 25.47,
-      "adj_close": 23.81,
+      "adj_close": 22.67,
       "volume": 207161777
     },
     {
@@ -5867,7 +5856,7 @@
       "high": 25.77,
       "low": 25.51,
       "close": 25.75,
-      "adj_close": 24.07,
+      "adj_close": 22.91,
       "volume": 131042562
     },
     {
@@ -5876,7 +5865,7 @@
       "high": 25.88,
       "low": 25.33,
       "close": 25.73,
-      "adj_close": 24.06,
+      "adj_close": 22.9,
       "volume": 199814599
     },
     {
@@ -5885,7 +5874,7 @@
       "high": 25.58,
       "low": 25.3,
       "close": 25.55,
-      "adj_close": 23.89,
+      "adj_close": 22.74,
       "volume": 144492455
     },
     {
@@ -5894,7 +5883,7 @@
       "high": 25.94,
       "low": 25.62,
       "close": 25.89,
-      "adj_close": 24.2,
+      "adj_close": 23.04,
       "volume": 144090072
     },
     {
@@ -5903,7 +5892,7 @@
       "high": 26.37,
       "low": 25.66,
       "close": 25.76,
-      "adj_close": 24.08,
+      "adj_close": 22.92,
       "volume": 144655191
     },
     {
@@ -5912,7 +5901,7 @@
       "high": 25.74,
       "low": 25.25,
       "close": 25.64,
-      "adj_close": 23.97,
+      "adj_close": 22.82,
       "volume": 101498301
     },
     {
@@ -5921,7 +5910,7 @@
       "high": 26.3,
       "low": 25.65,
       "close": 25.76,
-      "adj_close": 24.08,
+      "adj_close": 22.92,
       "volume": 106168256
     },
     {
@@ -5930,7 +5919,7 @@
       "high": 26.15,
       "low": 25.85,
       "close": 25.98,
-      "adj_close": 24.29,
+      "adj_close": 23.12,
       "volume": 76511629
     },
     {
@@ -5939,7 +5928,7 @@
       "high": 26.56,
       "low": 26.24,
       "close": 26.53,
-      "adj_close": 24.8,
+      "adj_close": 23.61,
       "volume": 125202395
     },
     {
@@ -5948,7 +5937,7 @@
       "high": 26.74,
       "low": 26.53,
       "close": 26.73,
-      "adj_close": 24.99,
+      "adj_close": 23.79,
       "volume": 80075238
     },
     {
@@ -5957,7 +5946,7 @@
       "high": 27.49,
       "low": 26.9,
       "close": 27.47,
-      "adj_close": 25.68,
+      "adj_close": 24.45,
       "volume": 144811406
     },
     {
@@ -5966,7 +5955,7 @@
       "high": 28.03,
       "low": 27.75,
       "close": 27.93,
-      "adj_close": 26.11,
+      "adj_close": 24.85,
       "volume": 111535303
     },
     {
@@ -5975,7 +5964,7 @@
       "high": 28.92,
       "low": 28.3,
       "close": 28.85,
-      "adj_close": 26.97,
+      "adj_close": 25.67,
       "volume": 163857905
     },
     {
@@ -5984,7 +5973,7 @@
       "high": 29.16,
       "low": 28.34,
       "close": 28.41,
-      "adj_close": 26.56,
+      "adj_close": 25.28,
       "volume": 187295118
     },
     {
@@ -5993,7 +5982,7 @@
       "high": 29.02,
       "low": 28.65,
       "close": 29.01,
-      "adj_close": 27.12,
+      "adj_close": 25.82,
       "volume": 103380949
     },
     {
@@ -6002,7 +5991,7 @@
       "high": 30.1,
       "low": 29.33,
       "close": 30.0,
-      "adj_close": 28.05,
+      "adj_close": 26.7,
       "volume": 154353699
     },
     {
@@ -6011,7 +6000,7 @@
       "high": 30.5,
       "low": 29.85,
       "close": 30.3,
-      "adj_close": 28.33,
+      "adj_close": 26.96,
       "volume": 255440764
     },
     {
@@ -6020,7 +6009,7 @@
       "high": 30.8,
       "low": 30.32,
       "close": 30.78,
-      "adj_close": 28.78,
+      "adj_close": 27.39,
       "volume": 158111054
     },
     {
@@ -6029,7 +6018,7 @@
       "high": 30.67,
       "low": 30.25,
       "close": 30.52,
-      "adj_close": 28.53,
+      "adj_close": 27.16,
       "volume": 182170705
     },
     {
@@ -6038,7 +6027,7 @@
       "high": 30.7,
       "low": 29.95,
       "close": 30.67,
-      "adj_close": 28.67,
+      "adj_close": 27.29,
       "volume": 161436796
     },
     {
@@ -6047,7 +6036,7 @@
       "high": 29.65,
       "low": 28.66,
       "close": 29.48,
-      "adj_close": 27.56,
+      "adj_close": 26.23,
       "volume": 281258810
     },
     {
@@ -6056,7 +6045,7 @@
       "high": 30.84,
       "low": 29.71,
       "close": 30.72,
-      "adj_close": 28.72,
+      "adj_close": 27.34,
       "volume": 142476622
     },
     {
@@ -6065,7 +6054,7 @@
       "high": 30.63,
       "low": 30.16,
       "close": 30.24,
-      "adj_close": 28.27,
+      "adj_close": 26.91,
       "volume": 186950781
     },
     {
@@ -6074,7 +6063,7 @@
       "high": 30.33,
       "low": 29.81,
       "close": 30.19,
-      "adj_close": 28.23,
+      "adj_close": 26.87,
       "volume": 158823996
     },
     {
@@ -6083,7 +6072,7 @@
       "high": 30.96,
       "low": 30.16,
       "close": 30.19,
-      "adj_close": 28.23,
+      "adj_close": 26.87,
       "volume": 175425966
     },
     {
@@ -6092,7 +6081,7 @@
       "high": 30.9,
       "low": 30.56,
       "close": 30.69,
-      "adj_close": 28.69,
+      "adj_close": 27.31,
       "volume": 267336348
     },
     {
@@ -6101,7 +6090,7 @@
       "high": 30.05,
       "low": 29.69,
       "close": 29.97,
-      "adj_close": 28.96,
+      "adj_close": 27.57,
       "volume": 176722174
     },
     {
@@ -6110,7 +6099,7 @@
       "high": 30.52,
       "low": 29.84,
       "close": 30.35,
-      "adj_close": 29.33,
+      "adj_close": 27.92,
       "volume": 138146849
     },
     {
@@ -6119,7 +6108,7 @@
       "high": 30.94,
       "low": 30.51,
       "close": 30.81,
-      "adj_close": 29.77,
+      "adj_close": 28.34,
       "volume": 171829701
     },
     {
@@ -6128,7 +6117,7 @@
       "high": 31.04,
       "low": 30.65,
       "close": 30.8,
-      "adj_close": 29.77,
+      "adj_close": 28.33,
       "volume": 155769377
     },
     {
@@ -6137,7 +6126,7 @@
       "high": 31.04,
       "low": 30.56,
       "close": 30.58,
-      "adj_close": 29.55,
+      "adj_close": 28.13,
       "volume": 123849134
     },
     {
@@ -6146,7 +6135,7 @@
       "high": 30.5,
       "low": 30.05,
       "close": 30.21,
-      "adj_close": 29.2,
+      "adj_close": 27.79,
       "volume": 103602097
     },
     {
@@ -6155,7 +6144,7 @@
       "high": 30.41,
       "low": 30.1,
       "close": 30.26,
-      "adj_close": 29.24,
+      "adj_close": 27.84,
       "volume": 70734832
     },
     {
@@ -6164,7 +6153,7 @@
       "high": 30.06,
       "low": 29.55,
       "close": 29.56,
-      "adj_close": 28.57,
+      "adj_close": 27.19,
       "volume": 176842614
     },
     {
@@ -6173,7 +6162,7 @@
       "high": 29.97,
       "low": 29.37,
       "close": 29.46,
-      "adj_close": 28.47,
+      "adj_close": 27.1,
       "volume": 101805117
     },
     {
@@ -6182,7 +6171,7 @@
       "high": 29.73,
       "low": 29.29,
       "close": 29.5,
-      "adj_close": 28.51,
+      "adj_close": 27.14,
       "volume": 108191412
     },
     {
@@ -6191,7 +6180,7 @@
       "high": 30.01,
       "low": 29.29,
       "close": 29.37,
-      "adj_close": 28.38,
+      "adj_close": 27.02,
       "volume": 84880015
     },
     {
@@ -6200,7 +6189,7 @@
       "high": 29.37,
       "low": 29.15,
       "close": 29.2,
-      "adj_close": 28.22,
+      "adj_close": 26.86,
       "volume": 85117287
     },
     {
@@ -6209,7 +6198,7 @@
       "high": 29.6,
       "low": 29.17,
       "close": 29.53,
-      "adj_close": 28.54,
+      "adj_close": 27.16,
       "volume": 53272073
     },
     {
@@ -6218,7 +6207,7 @@
       "high": 30.02,
       "low": 29.68,
       "close": 29.76,
-      "adj_close": 28.76,
+      "adj_close": 27.38,
       "volume": 61782371
     },
     {
@@ -6227,7 +6216,7 @@
       "high": 30.02,
       "low": 29.6,
       "close": 29.62,
-      "adj_close": 28.62,
+      "adj_close": 27.25,
       "volume": 67397918
     },
     {
@@ -6236,7 +6225,7 @@
       "high": 30.0,
       "low": 29.62,
       "close": 29.94,
-      "adj_close": 28.93,
+      "adj_close": 27.54,
       "volume": 69755020
     },
     {
@@ -6245,7 +6234,7 @@
       "high": 30.1,
       "low": 29.68,
       "close": 29.97,
-      "adj_close": 28.96,
+      "adj_close": 27.57,
       "volume": 60550935
     },
     {
@@ -6254,7 +6243,7 @@
       "high": 30.17,
       "low": 29.64,
       "close": 29.71,
-      "adj_close": 28.71,
+      "adj_close": 27.33,
       "volume": 76789086
     },
     {
@@ -6263,7 +6252,7 @@
       "high": 29.74,
       "low": 29.05,
       "close": 29.42,
-      "adj_close": 28.43,
+      "adj_close": 27.06,
       "volume": 112755343
     },
     {
@@ -6272,7 +6261,7 @@
       "high": 29.85,
       "low": 29.52,
       "close": 29.77,
-      "adj_close": 28.77,
+      "adj_close": 27.38,
       "volume": 42508765
     },
     {
@@ -6281,7 +6270,7 @@
       "high": 29.6,
       "low": 29.29,
       "close": 29.55,
-      "adj_close": 28.56,
+      "adj_close": 27.18,
       "volume": 53028074
     },
     {
@@ -6290,7 +6279,7 @@
       "high": 29.35,
       "low": 28.9,
       "close": 28.93,
-      "adj_close": 27.96,
+      "adj_close": 26.61,
       "volume": 139118925
     },
     {
@@ -6299,7 +6288,7 @@
       "high": 29.17,
       "low": 28.41,
       "close": 28.55,
-      "adj_close": 27.59,
+      "adj_close": 26.26,
       "volume": 105155036
     },
     {
@@ -6308,7 +6297,7 @@
       "high": 29.03,
       "low": 28.69,
       "close": 29.0,
-      "adj_close": 28.03,
+      "adj_close": 26.68,
       "volume": 40820178
     },
     {
@@ -6317,7 +6306,7 @@
       "high": 29.75,
       "low": 29.4,
       "close": 29.46,
-      "adj_close": 28.47,
+      "adj_close": 27.1,
       "volume": 51520374
     },
     {
@@ -6326,7 +6315,7 @@
       "high": 29.85,
       "low": 29.29,
       "close": 29.5,
-      "adj_close": 28.51,
+      "adj_close": 27.14,
       "volume": 31204951
     },
     {
@@ -6335,7 +6324,7 @@
       "high": 29.6,
       "low": 29.3,
       "close": 29.49,
-      "adj_close": 28.5,
+      "adj_close": 27.13,
       "volume": 35267311
     },
     {
@@ -6344,7 +6333,7 @@
       "high": 29.6,
       "low": 29.38,
       "close": 29.59,
-      "adj_close": 28.6,
+      "adj_close": 27.22,
       "volume": 36077772
     },
     {
@@ -6353,7 +6342,7 @@
       "high": 29.3,
       "low": 28.85,
       "close": 28.89,
-      "adj_close": 27.92,
+      "adj_close": 26.58,
       "volume": 99147502
     },
     {
@@ -6362,7 +6351,7 @@
       "high": 29.39,
       "low": 28.02,
       "close": 28.5,
-      "adj_close": 27.54,
+      "adj_close": 26.22,
       "volume": 128549865
     },
     {
@@ -6371,7 +6360,7 @@
       "high": 28.5,
       "low": 27.95,
       "close": 28.25,
-      "adj_close": 27.3,
+      "adj_close": 25.99,
       "volume": 93110483
     },
     {
@@ -6380,7 +6369,7 @@
       "high": 29.63,
       "low": 29.2,
       "close": 29.57,
-      "adj_close": 28.58,
+      "adj_close": 27.2,
       "volume": 82874128
     },
     {
@@ -6389,7 +6378,7 @@
       "high": 29.59,
       "low": 29.06,
       "close": 29.45,
-      "adj_close": 28.46,
+      "adj_close": 27.09,
       "volume": 56099180
     },
     {
@@ -6398,7 +6387,7 @@
       "high": 29.67,
       "low": 29.26,
       "close": 29.51,
-      "adj_close": 28.52,
+      "adj_close": 27.15,
       "volume": 43077931
     },
     {
@@ -6407,7 +6396,7 @@
       "high": 30.2,
       "low": 29.9,
       "close": 29.94,
-      "adj_close": 28.93,
+      "adj_close": 27.54,
       "volume": 60875081
     },
     {
@@ -6416,7 +6405,7 @@
       "high": 29.9,
       "low": 29.54,
       "close": 29.6,
-      "adj_close": 28.61,
+      "adj_close": 27.23,
       "volume": 52297395
     },
     {
@@ -6425,7 +6414,7 @@
       "high": 29.79,
       "low": 29.57,
       "close": 29.74,
-      "adj_close": 28.74,
+      "adj_close": 27.36,
       "volume": 31781636
     },
     {
@@ -6434,7 +6423,7 @@
       "high": 30.04,
       "low": 29.68,
       "close": 30.03,
-      "adj_close": 29.02,
+      "adj_close": 27.62,
       "volume": 55384645
     },
     {
@@ -6443,7 +6432,7 @@
       "high": 30.19,
       "low": 30.01,
       "close": 30.12,
-      "adj_close": 29.11,
+      "adj_close": 27.71,
       "volume": 43884650
     },
     {
@@ -6452,7 +6441,7 @@
       "high": 30.5,
       "low": 30.12,
       "close": 30.19,
-      "adj_close": 29.18,
+      "adj_close": 27.77,
       "volume": 41705442
     },
     {
@@ -6461,7 +6450,7 @@
       "high": 30.52,
       "low": 30.32,
       "close": 30.41,
-      "adj_close": 29.39,
+      "adj_close": 27.97,
       "volume": 48931946
     },
     {
@@ -6470,7 +6459,7 @@
       "high": 30.8,
       "low": 30.51,
       "close": 30.57,
-      "adj_close": 29.54,
+      "adj_close": 28.12,
       "volume": 65002959
     },
     {
@@ -6479,7 +6468,7 @@
       "high": 30.52,
       "low": 30.2,
       "close": 30.34,
-      "adj_close": 29.32,
+      "adj_close": 27.91,
       "volume": 53958472
     },
     {
@@ -6488,7 +6477,7 @@
       "high": 30.38,
       "low": 30.14,
       "close": 30.34,
-      "adj_close": 29.32,
+      "adj_close": 27.91,
       "volume": 40951510
     },
     {
@@ -6497,7 +6486,7 @@
       "high": 30.44,
       "low": 30.05,
       "close": 30.39,
-      "adj_close": 29.37,
+      "adj_close": 27.95,
       "volume": 39434504
     },
     {
@@ -6506,7 +6495,7 @@
       "high": 30.47,
       "low": 30.09,
       "close": 30.31,
-      "adj_close": 29.29,
+      "adj_close": 27.88,
       "volume": 39730578
     },
     {
@@ -6515,7 +6504,7 @@
       "high": 30.83,
       "low": 30.23,
       "close": 30.8,
-      "adj_close": 29.77,
+      "adj_close": 28.33,
       "volume": 66142560
     },
     {
@@ -6524,7 +6513,7 @@
       "high": 30.87,
       "low": 30.59,
       "close": 30.65,
-      "adj_close": 29.62,
+      "adj_close": 28.19,
       "volume": 44490920
     },
     {
@@ -6533,7 +6522,7 @@
       "high": 31.08,
       "low": 30.65,
       "close": 31.07,
-      "adj_close": 30.03,
+      "adj_close": 28.58,
       "volume": 84600611
     },
     {
@@ -6542,7 +6531,7 @@
       "high": 31.42,
       "low": 30.98,
       "close": 31.21,
-      "adj_close": 30.16,
+      "adj_close": 28.71,
       "volume": 58683399
     },
     {
@@ -6551,7 +6540,7 @@
       "high": 31.52,
       "low": 31.27,
       "close": 31.31,
-      "adj_close": 30.26,
+      "adj_close": 28.8,
       "volume": 55386044
     },
     {
@@ -6560,7 +6549,7 @@
       "high": 31.45,
       "low": 31.29,
       "close": 31.44,
-      "adj_close": 30.38,
+      "adj_close": 28.92,
       "volume": 45640593
     },
     {
@@ -6569,7 +6558,7 @@
       "high": 31.96,
       "low": 31.35,
       "close": 31.96,
-      "adj_close": 30.89,
+      "adj_close": 29.4,
       "volume": 77119678
     },
     {
@@ -6578,7 +6567,7 @@
       "high": 32.33,
       "low": 32.06,
       "close": 32.31,
-      "adj_close": 31.22,
+      "adj_close": 29.72,
       "volume": 118379918
     },
     {
@@ -6587,7 +6576,7 @@
       "high": 32.36,
       "low": 32.18,
       "close": 32.35,
-      "adj_close": 31.26,
+      "adj_close": 29.76,
       "volume": 102605011
     },
     {
@@ -6596,7 +6585,7 @@
       "high": 32.87,
       "low": 32.4,
       "close": 32.52,
-      "adj_close": 31.43,
+      "adj_close": 29.91,
       "volume": 98133446
     },
     {
@@ -6605,7 +6594,7 @@
       "high": 33.02,
       "low": 32.66,
       "close": 33.02,
-      "adj_close": 31.91,
+      "adj_close": 30.37,
       "volume": 78235632
     },
     {
@@ -6614,7 +6603,7 @@
       "high": 33.19,
       "low": 32.75,
       "close": 32.91,
-      "adj_close": 31.8,
+      "adj_close": 30.27,
       "volume": 157634900
     },
     {
@@ -6623,7 +6612,7 @@
       "high": 32.89,
       "low": 32.66,
       "close": 32.71,
-      "adj_close": 31.61,
+      "adj_close": 30.09,
       "volume": 103756869
     },
     {
@@ -6632,7 +6621,7 @@
       "high": 32.77,
       "low": 32.47,
       "close": 32.58,
-      "adj_close": 31.49,
+      "adj_close": 29.97,
       "volume": 124581195
     },
     {
@@ -6641,7 +6630,7 @@
       "high": 32.62,
       "low": 32.46,
       "close": 32.55,
-      "adj_close": 31.46,
+      "adj_close": 29.94,
       "volume": 86136402
     },
     {
@@ -6650,7 +6639,7 @@
       "high": 32.62,
       "low": 32.16,
       "close": 32.48,
-      "adj_close": 31.39,
+      "adj_close": 29.88,
       "volume": 112658866
     },
     {
@@ -6659,7 +6648,7 @@
       "high": 33.0,
       "low": 32.24,
       "close": 32.89,
-      "adj_close": 31.78,
+      "adj_close": 30.25,
       "volume": 132795494
     },
     {
@@ -6668,7 +6657,7 @@
       "high": 32.97,
       "low": 32.65,
       "close": 32.74,
-      "adj_close": 31.64,
+      "adj_close": 30.12,
       "volume": 215072484
     },
     {
@@ -6677,7 +6666,7 @@
       "high": 32.0,
       "low": 31.73,
       "close": 31.99,
-      "adj_close": 31.99,
+      "adj_close": 30.45,
       "volume": 119393248
     },
     {
@@ -6686,7 +6675,7 @@
       "high": 32.32,
       "low": 31.99,
       "close": 32.11,
-      "adj_close": 32.11,
+      "adj_close": 30.56,
       "volume": 86330826
     },
     {
@@ -6695,7 +6684,7 @@
       "high": 32.25,
       "low": 31.78,
       "close": 31.96,
-      "adj_close": 31.96,
+      "adj_close": 30.42,
       "volume": 115790142
     },
     {
@@ -6704,7 +6693,7 @@
       "high": 32.4,
       "low": 31.88,
       "close": 32.27,
-      "adj_close": 32.27,
+      "adj_close": 30.72,
       "volume": 70224645
     },
     {
@@ -6713,7 +6702,7 @@
       "high": 32.44,
       "low": 32.13,
       "close": 32.16,
-      "adj_close": 32.16,
+      "adj_close": 30.61,
       "volume": 67731303
     },
     {
@@ -6722,7 +6711,7 @@
       "high": 32.25,
       "low": 32.0,
       "close": 32.06,
-      "adj_close": 32.06,
+      "adj_close": 30.52,
       "volume": 54405832
     },
     {
@@ -6731,7 +6720,7 @@
       "high": 31.94,
       "low": 31.76,
       "close": 31.83,
-      "adj_close": 31.83,
+      "adj_close": 30.3,
       "volume": 82696165
     },
     {
@@ -6740,7 +6729,7 @@
       "high": 32.18,
       "low": 31.86,
       "close": 31.88,
-      "adj_close": 31.88,
+      "adj_close": 30.34,
       "volume": 54073302
     },
     {
@@ -6749,7 +6738,7 @@
       "high": 32.04,
       "low": 31.86,
       "close": 31.88,
-      "adj_close": 31.88,
+      "adj_close": 30.34,
       "volume": 53862601
     },
     {
@@ -6758,7 +6747,7 @@
       "high": 31.73,
       "low": 31.41,
       "close": 31.63,
-      "adj_close": 31.63,
+      "adj_close": 30.11,
       "volume": 142663923
     },
     {
@@ -6767,7 +6756,7 @@
       "high": 31.6,
       "low": 31.47,
       "close": 31.55,
-      "adj_close": 31.55,
+      "adj_close": 30.03,
       "volume": 70104658
     },
     {
@@ -6776,7 +6765,7 @@
       "high": 31.86,
       "low": 31.6,
       "close": 31.63,
-      "adj_close": 31.63,
+      "adj_close": 30.11,
       "volume": 66451657
     },
     {
@@ -6785,7 +6774,7 @@
       "high": 31.83,
       "low": 31.63,
       "close": 31.8,
-      "adj_close": 31.8,
+      "adj_close": 30.27,
       "volume": 44102142
     },
     {
@@ -6794,7 +6783,7 @@
       "high": 32.01,
       "low": 31.81,
       "close": 31.94,
-      "adj_close": 31.94,
+      "adj_close": 30.4,
       "volume": 34121429
     },
     {
@@ -6803,7 +6792,7 @@
       "high": 31.91,
       "low": 31.65,
       "close": 31.65,
-      "adj_close": 31.65,
+      "adj_close": 30.13,
       "volume": 80359178
     },
     {
@@ -6812,7 +6801,7 @@
       "high": 32.32,
       "low": 31.65,
       "close": 32.23,
-      "adj_close": 32.23,
+      "adj_close": 30.68,
       "volume": 84033633
     },
     {
@@ -6821,7 +6810,7 @@
       "high": 32.54,
       "low": 31.98,
       "close": 32.4,
-      "adj_close": 32.4,
+      "adj_close": 30.84,
       "volume": 107461275
     },
     {
@@ -6830,7 +6819,7 @@
       "high": 32.5,
       "low": 32.27,
       "close": 32.49,
-      "adj_close": 32.49,
+      "adj_close": 30.93,
       "volume": 46783189
     },
     {
@@ -6839,7 +6828,7 @@
       "high": 32.51,
       "low": 32.17,
       "close": 32.38,
-      "adj_close": 32.38,
+      "adj_close": 30.82,
       "volume": 81741954
     },
     {
@@ -6848,7 +6837,7 @@
       "high": 33.07,
       "low": 32.5,
       "close": 32.74,
-      "adj_close": 32.74,
+      "adj_close": 31.16,
       "volume": 104781585
     },
     {
@@ -6857,7 +6846,7 @@
       "high": 32.55,
       "low": 32.31,
       "close": 32.45,
-      "adj_close": 32.45,
+      "adj_close": 30.89,
       "volume": 70901918
     },
     {
@@ -6866,7 +6855,7 @@
       "high": 32.34,
       "low": 32.01,
       "close": 32.09,
-      "adj_close": 32.09,
+      "adj_close": 30.54,
       "volume": 73360893
     },
     {
@@ -6875,7 +6864,7 @@
       "high": 32.61,
       "low": 32.27,
       "close": 32.53,
-      "adj_close": 32.53,
+      "adj_close": 30.96,
       "volume": 50957417
     },
     {
@@ -6884,7 +6873,7 @@
       "high": 32.67,
       "low": 32.4,
       "close": 32.42,
-      "adj_close": 32.42,
+      "adj_close": 30.86,
       "volume": 37404096
     },
     {
@@ -6893,7 +6882,7 @@
       "high": 32.42,
       "low": 32.42,
       "close": 32.42,
-      "adj_close": 32.42,
+      "adj_close": 30.86,
       "volume": 0
     },
     {
@@ -6902,7 +6891,7 @@
       "high": 32.82,
       "low": 32.4,
       "close": 32.75,
-      "adj_close": 32.75,
+      "adj_close": 31.17,
       "volume": 54778464
     },
     {
@@ -6911,7 +6900,7 @@
       "high": 33.1,
       "low": 32.82,
       "close": 32.9,
-      "adj_close": 32.9,
+      "adj_close": 31.32,
       "volume": 46054368
     },
     {
@@ -6920,7 +6909,7 @@
       "high": 32.99,
       "low": 32.78,
       "close": 32.87,
-      "adj_close": 32.87,
+      "adj_close": 31.29,
       "volume": 36790594
     },
     {
@@ -6929,7 +6918,7 @@
       "high": 32.67,
       "low": 32.16,
       "close": 32.59,
-      "adj_close": 32.59,
+      "adj_close": 31.02,
       "volume": 73887271
     },
     {
@@ -6938,7 +6927,7 @@
       "high": 32.65,
       "low": 32.34,
       "close": 32.48,
-      "adj_close": 32.48,
+      "adj_close": 30.92,
       "volume": 55003695
     },
     {
@@ -6947,7 +6936,7 @@
       "high": 32.48,
       "low": 31.6,
       "close": 31.72,
-      "adj_close": 31.72,
+      "adj_close": 30.19,
       "volume": 104878503
     },
     {
@@ -6956,7 +6945,7 @@
       "high": 31.89,
       "low": 30.96,
       "close": 31.26,
-      "adj_close": 31.26,
+      "adj_close": 29.75,
       "volume": 132093480
     },
     {
@@ -6965,7 +6954,7 @@
       "high": 31.85,
       "low": 31.18,
       "close": 31.19,
-      "adj_close": 31.19,
+      "adj_close": 29.69,
       "volume": 72360548
     },
     {
@@ -6974,7 +6963,7 @@
       "high": 30.57,
       "low": 28.62,
       "close": 30.14,
-      "adj_close": 30.14,
+      "adj_close": 28.69,
       "volume": 181365856
     },
     {
@@ -6983,7 +6972,7 @@
       "high": 31.26,
       "low": 30.34,
       "close": 30.98,
-      "adj_close": 30.98,
+      "adj_close": 29.49,
       "volume": 71626337
     },
     {
@@ -6992,7 +6981,7 @@
       "high": 31.39,
       "low": 30.74,
       "close": 30.9,
-      "adj_close": 30.9,
+      "adj_close": 29.41,
       "volume": 76343976
     },
     {
@@ -7001,7 +6990,7 @@
       "high": 31.22,
       "low": 30.55,
       "close": 31.22,
-      "adj_close": 31.22,
+      "adj_close": 29.72,
       "volume": 58371532
     },
     {
@@ -7010,7 +6999,7 @@
       "high": 31.38,
       "low": 30.94,
       "close": 30.95,
-      "adj_close": 30.95,
+      "adj_close": 29.46,
       "volume": 53345885
     },
     {
@@ -7019,7 +7008,7 @@
       "high": 31.64,
       "low": 31.07,
       "close": 31.53,
-      "adj_close": 31.53,
+      "adj_close": 30.01,
       "volume": 61620572
     },
     {
@@ -7028,7 +7017,7 @@
       "high": 31.7,
       "low": 30.5,
       "close": 30.5,
-      "adj_close": 30.5,
+      "adj_close": 29.03,
       "volume": 82197205
     },
     {
@@ -7037,7 +7026,7 @@
       "high": 30.82,
       "low": 29.59,
       "close": 30.39,
-      "adj_close": 30.39,
+      "adj_close": 28.93,
       "volume": 65948532
     },
     {
@@ -7046,7 +7035,7 @@
       "high": 30.88,
       "low": 29.8,
       "close": 29.99,
-      "adj_close": 29.99,
+      "adj_close": 28.55,
       "volume": 110804488
     },
     {
@@ -7055,7 +7044,7 @@
       "high": 29.99,
       "low": 28.98,
       "close": 29.15,
-      "adj_close": 29.15,
+      "adj_close": 27.75,
       "volume": 109621010
     },
     {
@@ -7064,7 +7053,7 @@
       "high": 28.69,
       "low": 27.23,
       "close": 27.49,
-      "adj_close": 27.49,
+      "adj_close": 26.17,
       "volume": 203520135
     },
     {
@@ -7073,7 +7062,7 @@
       "high": 27.59,
       "low": 26.45,
       "close": 27.12,
-      "adj_close": 27.12,
+      "adj_close": 25.81,
       "volume": 179712500
     },
     {
@@ -7082,7 +7071,7 @@
       "high": 29.83,
       "low": 29.3,
       "close": 29.5,
-      "adj_close": 29.5,
+      "adj_close": 28.08,
       "volume": 180662623
     },
     {
@@ -7091,7 +7080,7 @@
       "high": 28.37,
       "low": 27.06,
       "close": 27.87,
-      "adj_close": 27.87,
+      "adj_close": 26.53,
       "volume": 116144142
     },
     {
@@ -7100,7 +7089,7 @@
       "high": 28.85,
       "low": 28.05,
       "close": 28.82,
-      "adj_close": 28.82,
+      "adj_close": 27.43,
       "volume": 51965612
     },
     {
@@ -7109,7 +7098,7 @@
       "high": 29.0,
       "low": 28.53,
       "close": 28.72,
-      "adj_close": 28.72,
+      "adj_close": 27.34,
       "volume": 35667664
     },
     {
@@ -7118,7 +7107,7 @@
       "high": 29.37,
       "low": 28.72,
       "close": 28.92,
-      "adj_close": 28.92,
+      "adj_close": 27.53,
       "volume": 67667195
     },
     {
@@ -7127,7 +7116,7 @@
       "high": 29.06,
       "low": 28.8,
       "close": 28.93,
-      "adj_close": 28.93,
+      "adj_close": 27.54,
       "volume": 226860347
     },
     {
@@ -7136,7 +7125,7 @@
       "high": 29.24,
       "low": 28.59,
       "close": 28.63,
-      "adj_close": 28.63,
+      "adj_close": 27.25,
       "volume": 195311177
     },
     {
@@ -7145,7 +7134,7 @@
       "high": 28.8,
       "low": 28.22,
       "close": 28.65,
-      "adj_close": 28.65,
+      "adj_close": 27.27,
       "volume": 136903466
     },
     {
@@ -7154,7 +7143,7 @@
       "high": 28.58,
       "low": 28.05,
       "close": 28.05,
-      "adj_close": 28.05,
+      "adj_close": 26.7,
       "volume": 188249977
     },
     {
@@ -7163,7 +7152,7 @@
       "high": 27.67,
       "low": 27.19,
       "close": 27.19,
-      "adj_close": 27.19,
+      "adj_close": 25.88,
       "volume": 201613657
     },
     {
@@ -7172,7 +7161,7 @@
       "high": 27.56,
       "low": 27.02,
       "close": 27.4,
-      "adj_close": 27.4,
+      "adj_close": 26.08,
       "volume": 83213450
     },
     {
@@ -7181,7 +7170,7 @@
       "high": 27.35,
       "low": 26.98,
       "close": 27.13,
-      "adj_close": 27.13,
+      "adj_close": 25.82,
       "volume": 134533878
     },
     {
@@ -7190,7 +7179,7 @@
       "high": 27.56,
       "low": 27.25,
       "close": 27.31,
-      "adj_close": 27.31,
+      "adj_close": 25.99,
       "volume": 92296205
     },
     {
@@ -7199,7 +7188,7 @@
       "high": 26.93,
       "low": 26.45,
       "close": 26.49,
-      "adj_close": 26.49,
+      "adj_close": 25.21,
       "volume": 330997952
     },
     {
@@ -7208,7 +7197,7 @@
       "high": 26.71,
       "low": 26.4,
       "close": 26.5,
-      "adj_close": 26.5,
+      "adj_close": 25.22,
       "volume": 188594706
     },
     {
@@ -7217,8 +7206,26 @@
       "high": 26.37,
       "low": 25.96,
       "close": 25.96,
-      "adj_close": 25.96,
+      "adj_close": 24.71,
       "volume": 320592052
+    },
+    {
+      "date": "2026-12-16",
+      "open": 24.5,
+      "high": 24.92,
+      "low": 23.63,
+      "close": 24.82,
+      "adj_close": 24.82,
+      "volume": 222519822
+    },
+    {
+      "date": "2026-12-17",
+      "open": 25.1,
+      "high": 25.59,
+      "low": 25.05,
+      "close": 25.57,
+      "adj_close": 25.57,
+      "volume": 72959162
     }
   ]
 }

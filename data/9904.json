@@ -12,8 +12,8 @@
     "dividend_frequency": "年配息",
     "type": "stock",
     "warning": null,
-    "updated_at": "2026-12-18 22:15:11",
-    "total_records": 1212
+    "updated_at": "2026-12-22 01:04:31",
+    "total_records": 1211
   },
   "quote": {
     "price": 24.05,
@@ -23,12 +23,12 @@
     "open": 24.05,
     "high": 24.3,
     "low": 24.0,
-    "volume_shares": 8471331,
-    "trade_value_ntd": 202630696,
+    "volume_shares": 10849472,
+    "trade_value_ntd": 261471989,
     "high_52w": 32.4,
     "low_52w": 23.3,
-    "dividend_yield": "5.45",
-    "pe": "5.05",
+    "dividend_yield": "5.41",
+    "pe": "5.10",
     "pb": "0.34",
     "nav": 24.05,
     "prev_nav": 24.05,
@@ -39,28 +39,28 @@
     "creation_redemption_shares": 0
   },
   "institutional": {
-    "date": "2026-12-18",
-    "foreign_lots": 838,
-    "trust_lots": -556,
-    "dealer_self_lots": 220,
-    "dealer_hedge_lots": 55,
-    "dealer_total_lots": 275,
-    "total_lots": 557,
-    "foreign_shares": 837583,
-    "trust_shares": -555896,
-    "dealer_total_shares": 275096,
-    "total_shares": 556783
+    "date": "2026-12-21",
+    "foreign_lots": -80,
+    "trust_lots": -569,
+    "dealer_self_lots": 98,
+    "dealer_hedge_lots": 298,
+    "dealer_total_lots": 396,
+    "total_lots": -254,
+    "foreign_shares": -80467,
+    "trust_shares": -569000,
+    "dealer_total_shares": 395812,
+    "total_shares": -253655
   },
   "margin": {
-    "date": "2026-12-18",
-    "margin_balance": 17744,
-    "margin_change": 58,
-    "margin_buy": 214,
-    "margin_sell": 146,
+    "date": "2026-12-21",
+    "margin_balance": 17599,
+    "margin_change": -145,
+    "margin_buy": 75,
+    "margin_sell": 212,
     "short_balance": 4,
-    "short_change": 3,
+    "short_change": 0,
     "short_buy": 0,
-    "short_sell": 3,
+    "short_sell": 0,
     "short_margin_ratio": 0.02
   },
   "returns": {
@@ -69,7 +69,7 @@
     "6M": -2.99,
     "1Y": -18.03,
     "3Y": -7.46,
-    "5Y": -6.46
+    "5Y": -7.14
   },
   "dividends": [
     {
@@ -6989,7 +6989,7 @@
       "low": 24.0,
       "close": 24.05,
       "adj_close": 24.05,
-      "volume": 10587752
+      "volume": 10573720
     }
   ],
   "screener_analysis": {

@@ -12,7 +12,7 @@
     "dividend_frequency": "季配息 (每年 1, 4, 7, 10 月)",
     "type": "etf",
     "warning": null,
-    "updated_at": "2026-12-24 23:00:09",
+    "updated_at": "2026-12-25 23:01:21",
     "total_records": 1212
   },
   "quote": {
@@ -23,20 +23,20 @@
     "open": 44.75,
     "high": 44.84,
     "low": 44.27,
-    "volume_shares": 44230182,
-    "trade_value_ntd": 1973688057,
+    "volume_shares": 21515142,
+    "trade_value_ntd": 959519230,
     "high_52w": 59.7,
     "low_52w": 36.5,
     "dividend_yield": 0,
     "pe": null,
     "pb": null,
-    "nav": 44.83,
-    "prev_nav": 44.3,
-    "discount_percent": -0.16,
-    "market_cap_billion_ntd": 7177.97,
-    "market_cap_display": "7,178 億",
-    "shares_units": 16011534000,
-    "creation_redemption_shares": 5000000
+    "nav": 44.76,
+    "prev_nav": 44.76,
+    "discount_percent": 0.0,
+    "market_cap_billion_ntd": 0,
+    "market_cap_display": "--",
+    "shares_units": 0,
+    "creation_redemption_shares": 0
   },
   "institutional": {
     "date": "2026-12-24",
@@ -198,19 +198,19 @@
       "name": "聯發科",
       "sector": "半導體業",
       "weight": 4.12,
-      "close": 3510.0,
-      "pe": "56.46",
+      "close": 3515.0,
+      "pe": "56.54",
       "yield": "1.52",
-      "pb": "12.04"
+      "pb": "12.06"
     },
     {
       "code": "2603",
       "name": "長榮",
       "sector": "航運業",
       "weight": 3.85,
-      "close": 256.5,
-      "pe": "6.99",
-      "yield": "6.24",
+      "close": 256.0,
+      "pe": "6.97",
+      "yield": "6.25",
       "pb": "0.91"
     },
     {
@@ -218,29 +218,29 @@
       "name": "廣達",
       "sector": "電腦及週邊",
       "weight": 3.65,
-      "close": 289.5,
-      "pe": "11.81",
-      "yield": "5.39",
-      "pb": "3.45"
+      "close": 296.0,
+      "pe": "12.08",
+      "yield": "5.27",
+      "pb": "3.53"
     },
     {
       "code": "3034",
       "name": "聯詠",
       "sector": "半導體業",
       "weight": 3.42,
-      "close": 438.5,
-      "pe": "13.50",
-      "yield": "5.25",
-      "pb": "3.57"
+      "close": 437.0,
+      "pe": "13.45",
+      "yield": "5.26",
+      "pb": "3.56"
     },
     {
       "code": "2303",
       "name": "聯電",
       "sector": "半導體業",
       "weight": 3.35,
-      "close": 82.1,
-      "pe": "12.13",
-      "yield": "3.18",
+      "close": 82.3,
+      "pe": "12.16",
+      "yield": "3.17",
       "pb": "2.19"
     },
     {
@@ -248,50 +248,50 @@
       "name": "瑞昱",
       "sector": "半導體業",
       "weight": 3.2,
-      "close": 856.0,
-      "pe": "29.59",
-      "yield": "2.92",
-      "pb": "8.07"
+      "close": 830.0,
+      "pe": "28.69",
+      "yield": "3.01",
+      "pb": "7.82"
     },
     {
       "code": "3231",
       "name": "緯創",
       "sector": "電腦及週邊",
       "weight": 3.15,
-      "close": 143.5,
-      "pe": "9.64",
-      "yield": "3.83",
-      "pb": "1.85"
+      "close": 147.0,
+      "pe": "9.88",
+      "yield": "3.74",
+      "pb": "1.89"
     },
     {
       "code": "4938",
       "name": "和碩",
       "sector": "電腦及週邊",
       "weight": 2.95,
-      "close": 83.1,
-      "pe": "14.53",
-      "yield": "4.83",
-      "pb": "1.00"
+      "close": 83.8,
+      "pe": "14.65",
+      "yield": "4.79",
+      "pb": "1.01"
     },
     {
       "code": "2357",
       "name": "華碩",
       "sector": "電腦及週邊",
       "weight": 2.8,
-      "close": 781.0,
-      "pe": "9.37",
-      "yield": "5.38",
-      "pb": "1.65"
+      "close": 785.0,
+      "pe": "9.42",
+      "yield": "5.35",
+      "pb": "1.66"
     },
     {
       "code": "2301",
       "name": "光寶科",
       "sector": "電腦及週邊",
       "weight": 2.75,
-      "close": 201.0,
-      "pe": "20.55",
-      "yield": "2.49",
-      "pb": "4.68"
+      "close": 215.0,
+      "pe": "21.98",
+      "yield": "2.33",
+      "pb": "5.01"
     }
   ],
   "all_constituents": [
@@ -300,19 +300,19 @@
       "name": "聯發科",
       "sector": "半導體業",
       "weight": 4.12,
-      "close": 3510.0,
-      "pe": "56.46",
+      "close": 3515.0,
+      "pe": "56.54",
       "yield": "1.52",
-      "pb": "12.04"
+      "pb": "12.06"
     },
     {
       "code": "2603",
       "name": "長榮",
       "sector": "航運業",
       "weight": 3.85,
-      "close": 256.5,
-      "pe": "6.99",
-      "yield": "6.24",
+      "close": 256.0,
+      "pe": "6.97",
+      "yield": "6.25",
       "pb": "0.91"
     },
     {
@@ -320,29 +320,29 @@
       "name": "廣達",
       "sector": "電腦及週邊",
       "weight": 3.65,
-      "close": 289.5,
-      "pe": "11.81",
-      "yield": "5.39",
-      "pb": "3.45"
+      "close": 296.0,
+      "pe": "12.08",
+      "yield": "5.27",
+      "pb": "3.53"
     },
     {
       "code": "3034",
       "name": "聯詠",
       "sector": "半導體業",
       "weight": 3.42,
-      "close": 438.5,
-      "pe": "13.50",
-      "yield": "5.25",
-      "pb": "3.57"
+      "close": 437.0,
+      "pe": "13.45",
+      "yield": "5.26",
+      "pb": "3.56"
     },
     {
       "code": "2303",
       "name": "聯電",
       "sector": "半導體業",
       "weight": 3.35,
-      "close": 82.1,
-      "pe": "12.13",
-      "yield": "3.18",
+      "close": 82.3,
+      "pe": "12.16",
+      "yield": "3.17",
       "pb": "2.19"
     },
     {
@@ -350,50 +350,50 @@
       "name": "瑞昱",
       "sector": "半導體業",
       "weight": 3.2,
-      "close": 856.0,
-      "pe": "29.59",
-      "yield": "2.92",
-      "pb": "8.07"
+      "close": 830.0,
+      "pe": "28.69",
+      "yield": "3.01",
+      "pb": "7.82"
     },
     {
       "code": "3231",
       "name": "緯創",
       "sector": "電腦及週邊",
       "weight": 3.15,
-      "close": 143.5,
-      "pe": "9.64",
-      "yield": "3.83",
-      "pb": "1.85"
+      "close": 147.0,
+      "pe": "9.88",
+      "yield": "3.74",
+      "pb": "1.89"
     },
     {
       "code": "4938",
       "name": "和碩",
       "sector": "電腦及週邊",
       "weight": 2.95,
-      "close": 83.1,
-      "pe": "14.53",
-      "yield": "4.83",
-      "pb": "1.00"
+      "close": 83.8,
+      "pe": "14.65",
+      "yield": "4.79",
+      "pb": "1.01"
     },
     {
       "code": "2357",
       "name": "華碩",
       "sector": "電腦及週邊",
       "weight": 2.8,
-      "close": 781.0,
-      "pe": "9.37",
-      "yield": "5.38",
-      "pb": "1.65"
+      "close": 785.0,
+      "pe": "9.42",
+      "yield": "5.35",
+      "pb": "1.66"
     },
     {
       "code": "2301",
       "name": "光寶科",
       "sector": "電腦及週邊",
       "weight": 2.75,
-      "close": 201.0,
-      "pe": "20.55",
-      "yield": "2.49",
-      "pb": "4.68"
+      "close": 215.0,
+      "pe": "21.98",
+      "yield": "2.33",
+      "pb": "5.01"
     }
   ],
   "prices": [
@@ -7199,7 +7199,7 @@
       "low": 44.27,
       "close": 44.76,
       "adj_close": 44.76,
-      "volume": 21468652
+      "volume": 20725480
     }
   ]
 }

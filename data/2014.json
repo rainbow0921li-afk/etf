@@ -22,7 +22,7 @@
         "均線極度收斂：5MA/10MA/20MA/60MA 均線糾結於 16.9 元附近，成交量處於窒息量階段。"
       ]
     },
-    "updated_at": "2026-12-24 23:00:09",
+    "updated_at": "2026-12-25 23:01:21",
     "total_records": 1212
   },
   "quote": {
@@ -33,13 +33,13 @@
     "open": 12.7,
     "high": 12.75,
     "low": 12.4,
-    "volume_shares": 918057,
-    "trade_value_ntd": 11736034,
+    "volume_shares": 1441353,
+    "trade_value_ntd": 18136164,
     "high_52w": 20.9,
     "low_52w": 12.25,
     "dividend_yield": "",
     "pe": "",
-    "pb": "1.48",
+    "pb": "1.49",
     "nav": 12.7,
     "prev_nav": 12.7,
     "discount_percent": 0.0,
@@ -6997,7 +6997,7 @@
       "low": 12.4,
       "close": 12.7,
       "adj_close": 12.7,
-      "volume": 1439343
+      "volume": 1435010
     }
   ],
   "screener_analysis": {

@@ -22,8 +22,8 @@
         "均線多頭排列：5MA > 10MA > 20MA > 60MA，均線金叉發散，突破年線與季線強支撐。"
       ]
     },
-    "updated_at": "2026-12-25 23:01:21",
-    "total_records": 1212
+    "updated_at": "2026-12-29 02:03:24",
+    "total_records": 1210
   },
   "quote": {
     "price": 17.35,
@@ -49,29 +49,29 @@
     "creation_redemption_shares": 0
   },
   "institutional": {
-    "date": "2026-12-24",
-    "foreign_lots": -222,
-    "trust_lots": 0,
-    "dealer_self_lots": 31,
-    "dealer_hedge_lots": 15,
-    "dealer_total_lots": 46,
-    "total_lots": -176,
-    "foreign_shares": -222482,
-    "trust_shares": 0,
-    "dealer_total_shares": 46310,
-    "total_shares": -176172
+    "date": "2026-12-28",
+    "foreign_lots": -1986,
+    "trust_lots": -18,
+    "dealer_self_lots": 25,
+    "dealer_hedge_lots": 51,
+    "dealer_total_lots": 76,
+    "total_lots": -1928,
+    "foreign_shares": -1986005,
+    "trust_shares": -18000,
+    "dealer_total_shares": 76192,
+    "total_shares": -1927813
   },
   "margin": {
-    "date": "2026-12-24",
-    "margin_balance": 34659,
-    "margin_change": 296,
-    "margin_buy": 585,
-    "margin_sell": 41,
-    "short_balance": 84,
-    "short_change": -6,
-    "short_buy": 6,
+    "date": "2026-12-28",
+    "margin_balance": 34819,
+    "margin_change": 160,
+    "margin_buy": 191,
+    "margin_sell": 30,
+    "short_balance": 75,
+    "short_change": -9,
+    "short_buy": 9,
     "short_sell": 0,
-    "short_margin_ratio": 0.24
+    "short_margin_ratio": 0.22
   },
   "returns": {
     "1M": 0.0,
@@ -79,7 +79,7 @@
     "6M": -8.2,
     "1Y": -4.72,
     "3Y": -26.45,
-    "5Y": -41.64
+    "5Y": -41.4
   },
   "dividends": [
     {

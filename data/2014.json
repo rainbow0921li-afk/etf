@@ -22,8 +22,8 @@
         "均線極度收斂：5MA/10MA/20MA/60MA 均線糾結於 16.9 元附近，成交量處於窒息量階段。"
       ]
     },
-    "updated_at": "2026-12-25 23:01:21",
-    "total_records": 1212
+    "updated_at": "2026-12-29 02:03:24",
+    "total_records": 1210
   },
   "quote": {
     "price": 12.7,
@@ -49,24 +49,24 @@
     "creation_redemption_shares": 0
   },
   "institutional": {
-    "date": "2026-12-24",
-    "foreign_lots": 127,
+    "date": "2026-12-28",
+    "foreign_lots": -118,
     "trust_lots": 0,
-    "dealer_self_lots": 0,
+    "dealer_self_lots": 4,
     "dealer_hedge_lots": 0,
-    "dealer_total_lots": 0,
-    "total_lots": 127,
-    "foreign_shares": 126744,
+    "dealer_total_lots": 4,
+    "total_lots": -114,
+    "foreign_shares": -117684,
     "trust_shares": 0,
-    "dealer_total_shares": 0,
-    "total_shares": 126744
+    "dealer_total_shares": 4000,
+    "total_shares": -113684
   },
   "margin": {
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "margin_balance": 499,
-    "margin_change": -3,
+    "margin_change": 0,
     "margin_buy": 0,
-    "margin_sell": 2,
+    "margin_sell": 0,
     "short_balance": 0,
     "short_change": 0,
     "short_buy": 0,
@@ -79,7 +79,7 @@
     "6M": -28.65,
     "1Y": -13.61,
     "3Y": -39.81,
-    "5Y": -66.3
+    "5Y": -65.1
   },
   "dividends": [
     {

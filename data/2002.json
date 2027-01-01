@@ -22,7 +22,7 @@
         "均線多頭排列：5MA > 10MA > 20MA > 60MA，均線金叉發散，突破年線與季線強支撐。"
       ]
     },
-    "updated_at": "2026-12-31 23:37:05",
+    "updated_at": "2027-01-01 23:58:10",
     "total_records": 1211
   },
   "quote": {
@@ -33,13 +33,13 @@
     "open": 17.2,
     "high": 17.3,
     "low": 17.15,
-    "volume_shares": 9901303,
-    "trade_value_ntd": 171686488,
+    "volume_shares": 11795344,
+    "trade_value_ntd": 202874252,
     "high_52w": 21.6,
     "low_52w": 16.7,
-    "dividend_yield": "0.86",
-    "pe": "435.00",
-    "pb": "0.88",
+    "dividend_yield": "0.87",
+    "pe": "430.00",
+    "pb": "0.87",
     "nav": 17.2,
     "prev_nav": 17.2,
     "discount_percent": 0.0,
@@ -7023,7 +7023,7 @@
       "low": 17.15,
       "close": 17.2,
       "adj_close": 17.2,
-      "volume": 11781356
+      "volume": 11701988
     }
   ],
   "screener_analysis": {

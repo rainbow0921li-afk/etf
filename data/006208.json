@@ -12,7 +12,7 @@
     "dividend_frequency": "半年配 (通常每年 7 月及 11 月)",
     "type": "etf",
     "warning": null,
-    "updated_at": "2026-12-31 23:37:05",
+    "updated_at": "2027-01-01 23:58:10",
     "total_records": 1212
   },
   "quote": {
@@ -23,19 +23,19 @@
     "open": 204.05,
     "high": 205.45,
     "low": 202.8,
-    "volume_shares": 1699975,
-    "trade_value_ntd": 346728203,
+    "volume_shares": 1276325,
+    "trade_value_ntd": 260693789,
     "high_52w": 266.65,
-    "low_52w": 150.1,
+    "low_52w": 150.5,
     "dividend_yield": 0,
     "pe": null,
     "pb": null,
-    "nav": 204.51,
-    "prev_nav": 206.2,
-    "discount_percent": -0.18,
-    "market_cap_billion_ntd": 4059.61,
-    "market_cap_display": "4,060 億",
-    "shares_units": 1985040000,
+    "nav": 204.15,
+    "prev_nav": 204.15,
+    "discount_percent": 0.0,
+    "market_cap_billion_ntd": 0,
+    "market_cap_display": "--",
+    "shares_units": 0,
     "creation_redemption_shares": 0
   },
   "institutional": {
@@ -167,29 +167,29 @@
       "name": "台積電",
       "sector": "半導體業",
       "weight": 55.1,
-      "close": 2175.0,
-      "pe": "22.14",
-      "yield": "1.01",
-      "pb": "8.06"
+      "close": 2150.0,
+      "pe": "21.88",
+      "yield": "1.02",
+      "pb": "7.97"
     },
     {
       "code": "2454",
       "name": "聯發科",
       "sector": "半導體業",
       "weight": 4.5,
-      "close": 3720.0,
-      "pe": "59.84",
-      "yield": "1.44",
-      "pb": "12.77"
+      "close": 3740.0,
+      "pe": "60.16",
+      "yield": "1.43",
+      "pb": "12.83"
     },
     {
       "code": "2317",
       "name": "鴻海",
       "sector": "其他電子業",
       "weight": 4.25,
-      "close": 225.5,
-      "pe": "13.64",
-      "yield": "3.18",
+      "close": 224.5,
+      "pe": "13.58",
+      "yield": "3.19",
       "pb": "1.60"
     },
     {
@@ -197,20 +197,20 @@
       "name": "廣達",
       "sector": "電腦及週邊",
       "weight": 2.1,
-      "close": 289.0,
-      "pe": "11.79",
-      "yield": "5.40",
-      "pb": "3.44"
+      "close": 283.5,
+      "pe": "11.57",
+      "yield": "5.50",
+      "pb": "3.38"
     },
     {
       "code": "2308",
       "name": "台達電",
       "sector": "電子零組件",
       "weight": 1.85,
-      "close": 1090.0,
-      "pe": "32.73",
-      "yield": "1.06",
-      "pb": "8.90"
+      "close": 1115.0,
+      "pe": "33.48",
+      "yield": "1.04",
+      "pb": "9.10"
     }
   ],
   "all_constituents": [
@@ -219,29 +219,29 @@
       "name": "台積電",
       "sector": "半導體業",
       "weight": 55.1,
-      "close": 2175.0,
-      "pe": "22.14",
-      "yield": "1.01",
-      "pb": "8.06"
+      "close": 2150.0,
+      "pe": "21.88",
+      "yield": "1.02",
+      "pb": "7.97"
     },
     {
       "code": "2454",
       "name": "聯發科",
       "sector": "半導體業",
       "weight": 4.5,
-      "close": 3720.0,
-      "pe": "59.84",
-      "yield": "1.44",
-      "pb": "12.77"
+      "close": 3740.0,
+      "pe": "60.16",
+      "yield": "1.43",
+      "pb": "12.83"
     },
     {
       "code": "2317",
       "name": "鴻海",
       "sector": "其他電子業",
       "weight": 4.25,
-      "close": 225.5,
-      "pe": "13.64",
-      "yield": "3.18",
+      "close": 224.5,
+      "pe": "13.58",
+      "yield": "3.19",
       "pb": "1.60"
     },
     {
@@ -249,20 +249,20 @@
       "name": "廣達",
       "sector": "電腦及週邊",
       "weight": 2.1,
-      "close": 289.0,
-      "pe": "11.79",
-      "yield": "5.40",
-      "pb": "3.44"
+      "close": 283.5,
+      "pe": "11.57",
+      "yield": "5.50",
+      "pb": "3.38"
     },
     {
       "code": "2308",
       "name": "台達電",
       "sector": "電子零組件",
       "weight": 1.85,
-      "close": 1090.0,
-      "pe": "32.73",
-      "yield": "1.06",
-      "pb": "8.90"
+      "close": 1115.0,
+      "pe": "33.48",
+      "yield": "1.04",
+      "pb": "9.10"
     }
   ],
   "prices": [
@@ -7068,7 +7068,7 @@
       "low": 202.8,
       "close": 204.15,
       "adj_close": 204.15,
-      "volume": 1269045
+      "volume": 1073280
     }
   ]
 }

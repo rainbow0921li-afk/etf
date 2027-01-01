@@ -22,7 +22,7 @@
         "提醒：切勿落入「只看高配息、忽視淨值虧損」的陷阱，請以『含息總報酬率』與『實質填息力』為核心評估指標！"
       ]
     },
-    "updated_at": "2026-12-31 23:37:05",
+    "updated_at": "2027-01-01 23:58:10",
     "total_records": 1023
   },
   "quote": {
@@ -33,19 +33,19 @@
     "open": 26.21,
     "high": 26.27,
     "low": 26.15,
-    "volume_shares": 37712366,
-    "trade_value_ntd": 990831588,
+    "volume_shares": 37356249,
+    "trade_value_ntd": 978744381,
     "high_52w": 33.19,
     "low_52w": 22.0,
     "dividend_yield": 0,
     "pe": null,
     "pb": null,
-    "nav": 26.09,
-    "prev_nav": 26.37,
-    "discount_percent": 0.42,
-    "market_cap_billion_ntd": 5658.96,
-    "market_cap_display": "5,659 億",
-    "shares_units": 21690135000,
+    "nav": 26.2,
+    "prev_nav": 26.2,
+    "discount_percent": 0.0,
+    "market_cap_billion_ntd": 0,
+    "market_cap_display": "--",
+    "shares_units": 0,
     "creation_redemption_shares": 0
   },
   "institutional": {
@@ -224,9 +224,9 @@
       "name": "長榮",
       "sector": "航運業",
       "weight": 11.2,
-      "close": 269.5,
-      "pe": "7.34",
-      "yield": "5.94",
+      "close": 271.0,
+      "pe": "7.38",
+      "yield": "5.90",
       "pb": "0.96"
     },
     {
@@ -234,19 +234,19 @@
       "name": "聯發科",
       "sector": "半導體業",
       "weight": 9.5,
-      "close": 3720.0,
-      "pe": "59.84",
-      "yield": "1.44",
-      "pb": "12.77"
+      "close": 3740.0,
+      "pe": "60.16",
+      "yield": "1.43",
+      "pb": "12.83"
     },
     {
       "code": "2609",
       "name": "陽明",
       "sector": "航運業",
       "weight": 6.8,
-      "close": 62.5,
-      "pe": "7.79",
-      "yield": "3.20",
+      "close": 62.7,
+      "pe": "7.82",
+      "yield": "3.19",
       "pb": "0.63"
     },
     {
@@ -254,59 +254,59 @@
       "name": "聯詠",
       "sector": "半導體業",
       "weight": 5.9,
-      "close": 439.5,
-      "pe": "13.53",
-      "yield": "5.23",
-      "pb": "3.58"
+      "close": 443.5,
+      "pe": "13.65",
+      "yield": "5.19",
+      "pb": "3.61"
     },
     {
       "code": "2891",
       "name": "中信金",
       "sector": "金融保險業",
       "weight": 5.4,
-      "close": 58.3,
-      "pe": "14.15",
-      "yield": "4.29",
-      "pb": "1.61"
+      "close": 57.9,
+      "pe": "14.05",
+      "yield": "4.32",
+      "pb": "1.60"
     },
     {
       "code": "2404",
       "name": "漢唐",
       "sector": "其他電子業",
       "weight": 4.8,
-      "close": 944.0,
-      "pe": "12.68",
-      "yield": "4.24",
-      "pb": "7.91"
+      "close": 946.0,
+      "pe": "12.71",
+      "yield": "4.23",
+      "pb": "7.93"
     },
     {
       "code": "2303",
       "name": "聯電",
       "sector": "半導體業",
       "weight": 4.5,
-      "close": 84.0,
-      "pe": "12.41",
-      "yield": "3.11",
-      "pb": "2.24"
+      "close": 83.0,
+      "pe": "12.26",
+      "yield": "3.14",
+      "pb": "2.21"
     },
     {
       "code": "3702",
       "name": "大聯大",
       "sector": "電子通路業",
       "weight": 4.2,
-      "close": 88.6,
-      "pe": "5.66",
-      "yield": "4.11",
-      "pb": "1.43"
+      "close": 89.1,
+      "pe": "5.69",
+      "yield": "4.09",
+      "pb": "1.44"
     },
     {
       "code": "5871",
       "name": "中租-KY",
       "sector": "其他業",
       "weight": 3.9,
-      "close": 95.3,
-      "pe": "8.75",
-      "yield": "6.30",
+      "close": 94.9,
+      "pe": "8.71",
+      "yield": "6.32",
       "pb": "0.94"
     },
     {
@@ -314,10 +314,10 @@
       "name": "健鼎",
       "sector": "電子零組件",
       "weight": 3.5,
-      "close": 500.0,
-      "pe": "16.86",
+      "close": 499.5,
+      "pe": "16.84",
       "yield": "2.54",
-      "pb": "4.22"
+      "pb": "4.21"
     }
   ],
   "all_constituents": [
@@ -326,9 +326,9 @@
       "name": "長榮",
       "sector": "航運業",
       "weight": 11.2,
-      "close": 269.5,
-      "pe": "7.34",
-      "yield": "5.94",
+      "close": 271.0,
+      "pe": "7.38",
+      "yield": "5.90",
       "pb": "0.96"
     },
     {
@@ -336,19 +336,19 @@
       "name": "聯發科",
       "sector": "半導體業",
       "weight": 9.5,
-      "close": 3720.0,
-      "pe": "59.84",
-      "yield": "1.44",
-      "pb": "12.77"
+      "close": 3740.0,
+      "pe": "60.16",
+      "yield": "1.43",
+      "pb": "12.83"
     },
     {
       "code": "2609",
       "name": "陽明",
       "sector": "航運業",
       "weight": 6.8,
-      "close": 62.5,
-      "pe": "7.79",
-      "yield": "3.20",
+      "close": 62.7,
+      "pe": "7.82",
+      "yield": "3.19",
       "pb": "0.63"
     },
     {
@@ -356,59 +356,59 @@
       "name": "聯詠",
       "sector": "半導體業",
       "weight": 5.9,
-      "close": 439.5,
-      "pe": "13.53",
-      "yield": "5.23",
-      "pb": "3.58"
+      "close": 443.5,
+      "pe": "13.65",
+      "yield": "5.19",
+      "pb": "3.61"
     },
     {
       "code": "2891",
       "name": "中信金",
       "sector": "金融保險業",
       "weight": 5.4,
-      "close": 58.3,
-      "pe": "14.15",
-      "yield": "4.29",
-      "pb": "1.61"
+      "close": 57.9,
+      "pe": "14.05",
+      "yield": "4.32",
+      "pb": "1.60"
     },
     {
       "code": "2404",
       "name": "漢唐",
       "sector": "其他電子業",
       "weight": 4.8,
-      "close": 944.0,
-      "pe": "12.68",
-      "yield": "4.24",
-      "pb": "7.91"
+      "close": 946.0,
+      "pe": "12.71",
+      "yield": "4.23",
+      "pb": "7.93"
     },
     {
       "code": "2303",
       "name": "聯電",
       "sector": "半導體業",
       "weight": 4.5,
-      "close": 84.0,
-      "pe": "12.41",
-      "yield": "3.11",
-      "pb": "2.24"
+      "close": 83.0,
+      "pe": "12.26",
+      "yield": "3.14",
+      "pb": "2.21"
     },
     {
       "code": "3702",
       "name": "大聯大",
       "sector": "電子通路業",
       "weight": 4.2,
-      "close": 88.6,
-      "pe": "5.66",
-      "yield": "4.11",
-      "pb": "1.43"
+      "close": 89.1,
+      "pe": "5.69",
+      "yield": "4.09",
+      "pb": "1.44"
     },
     {
       "code": "5871",
       "name": "中租-KY",
       "sector": "其他業",
       "weight": 3.9,
-      "close": 95.3,
-      "pe": "8.75",
-      "yield": "6.30",
+      "close": 94.9,
+      "pe": "8.71",
+      "yield": "6.32",
       "pb": "0.94"
     },
     {
@@ -416,10 +416,10 @@
       "name": "健鼎",
       "sector": "電子零組件",
       "weight": 3.5,
-      "close": 500.0,
-      "pe": "16.86",
+      "close": 499.5,
+      "pe": "16.84",
       "yield": "2.54",
-      "pb": "4.22"
+      "pb": "4.21"
     }
   ],
   "prices": [
@@ -7225,7 +7225,7 @@
       "low": 26.15,
       "close": 26.2,
       "adj_close": 26.2,
-      "volume": 36998549
+      "volume": 36087349
     }
   ]
 }

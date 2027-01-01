@@ -12,7 +12,7 @@
     "dividend_frequency": "年配息",
     "type": "stock",
     "warning": null,
-    "updated_at": "2026-12-31 23:37:05",
+    "updated_at": "2027-01-01 23:58:10",
     "total_records": 1211
   },
   "quote": {
@@ -23,13 +23,13 @@
     "open": 147.0,
     "high": 150.5,
     "low": 146.5,
-    "volume_shares": 17891984,
-    "trade_value_ntd": 2651311141,
+    "volume_shares": 14096699,
+    "trade_value_ntd": 2101330585,
     "high_52w": 206.0,
     "low_52w": 122.5,
-    "dividend_yield": "3.68",
-    "pe": "10.05",
-    "pb": "1.92",
+    "dividend_yield": "3.65",
+    "pe": "10.11",
+    "pb": "1.94",
     "nav": 150.5,
     "prev_nav": 150.5,
     "discount_percent": 0.0,
@@ -7013,7 +7013,7 @@
       "low": 146.5,
       "close": 150.5,
       "adj_close": 150.5,
-      "volume": 14088457
+      "volume": 14012242
     }
   ],
   "screener_analysis": {
